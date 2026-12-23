@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Job Radar</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --ink: #15171a; --muted: #5d6470; --line: #e3e6ea;
+    --strong: #0f7b5f; --strong-bg: #e6f4ef; --stretch: #a35f00; --stretch-bg: #fbf0dd;
+    --look: #4f5866; --look-bg: #eef0f3; --accent: #1f5bd8; --accent-bg: #e8effc;
+    --warn: #b42318; --warn-bg: #fdeceb; --new: #6941c6; --new-bg: #f0ebfc;
+    --radius: 12px; --shadow: 0 1px 2px rgba(16,24,40,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --panel: #171a20; --ink: #eceef1; --muted: #9aa3af; --line: #2a2f38;
+      --strong: #4cc79f; --strong-bg: #11302a; --stretch: #f0b458; --stretch-bg: #36280f;
+      --look: #aeb6c2; --look-bg: #232831; --accent: #7aa5ff; --accent-bg: #1a2640;
+      --warn: #ff8a80; --warn-bg: #3a1a1a; --new: #b69cff; --new-bg: #2a2142;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  a { color: var(--accent); }
+  button, select, input { font: inherit; color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 80px; }
+  header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; }
+  h1 { font-size: 28px; margin: 0; letter-spacing: -.02em; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .alert { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: var(--warn-bg);
+           color: var(--warn); font-size: 13px; }
+  .kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 20px 0 16px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+         padding: 12px 14px; box-shadow: var(--shadow); cursor: pointer; text-align: left; }
+  .kpi:hover { border-color: var(--accent); }
+  .kpi b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .kpi span { color: var(--muted); font-size: 12.5px; }
+  nav.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 14px; overflow-x: auto; }
+  nav.tabs button { background: none; border: 0; padding: 10px 14px; cursor: pointer; color: var(--muted);
+                    border-bottom: 2px solid transparent; white-space: nowrap; font-weight: 500; }
+  nav.tabs button.on { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.tabs .count { font-size: 12px; background: var(--look-bg); padding: 1px 7px; border-radius: 99px; margin-left: 6px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .filters input[type=search] { flex: 1 1 240px; padding: 9px 12px; border: 1px solid var(--line);
+                                border-radius: 10px; background: var(--panel); }
+  .filters select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  .chip { border: 1px solid var(--line); background: var(--panel); border-radius: 99px; padding: 6px 12px;
+          cursor: pointer; font-size: 13px; }
+  .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .toggle { font-size: 13px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .shown { color: var(--muted); font-size: 13px; margin: -4px 0 10px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+          padding: 16px 18px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .card.done { opacity: .55; }
+  .top { display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .pill { font-size: 11.5px; font-weight: 600; letter-spacing: .02em; padding: 2px 8px; border-radius: 99px; }
+  .p-strong { color: var(--strong); background: var(--strong-bg); }
+  .p-stretch { color: var(--stretch); background: var(--stretch-bg); }
+  .p-look { color: var(--look); background: var(--look-bg); }
+  .p-new { color: var(--new); background: var(--new-bg); }
+  .p-warn { color: var(--warn); background: var(--warn-bg); }
+  .p-warm { color: var(--accent); background: var(--accent-bg); }
+  .title { font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
+  .title:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+  .why { margin-top: 10px; display: grid; gap: 4px; font-size: 13px; }
+  .why .lbl { color: var(--muted); display: inline-block; min-width: 108px; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 6px; margin: 2px 4px 2px 0; font-size: 12.5px; }
+  .t-core { background: var(--strong-bg); color: var(--strong); }
+  .t-stretch { background: var(--stretch-bg); color: var(--stretch); }
+  .actions { display: flex; flex-direction: column; gap: 8px; align-items: stretch; min-width: 168px; }
+  .btn { display: inline-flex; justify-content: center; align-items: center; gap: 6px; padding: 8px 14px;
+         border-radius: 9px; border: 1px solid var(--line); background: var(--panel); cursor: pointer;
+         text-decoration: none; color: var(--ink); font-size: 13.5px; font-weight: 500; white-space: nowrap; }
+  .btn:hover { border-color: var(--muted); }
+  .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+  .btn.small { padding: 4px 10px; font-size: 12.5px; }
+  .actions select { padding: 7px 8px; border-radius: 9px; border: 1px solid var(--line); background: var(--panel); font-size: 13px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .link { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-size: 13.5px; }
+  .drawer { margin-top: 12px; border-top: 1px dashed var(--line); padding-top: 12px; font-size: 13.5px; }
+  .drawer h4 { margin: 0 0 6px; font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  .people, .searches { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 6px; }
+  .people li, .searches li { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+  .hint { color: var(--muted); font-size: 12.5px; }
+  .desc { white-space: pre-wrap; color: var(--muted); font-size: 13.5px; max-height: 340px; overflow: auto; }
+  .nudge { margin-top: 10px; padding: 8px 12px; border-radius: 9px; background: var(--accent-bg);
+           display: flex; gap: 10px; align-items: center; font-size: 13.5px; flex-wrap: wrap; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: var(--radius); overflow: hidden; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin-bottom: 14px; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 10px; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg);
+           padding: 9px 16px; border-radius: 10px; font-size: 13.5px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.on { opacity: 1; }
+  .stage-h { margin: 18px 0 8px; font-size: 14px; }
+  @media (max-width: 760px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters input[type=search] { flex-basis: 100%; }
+    .wrap { padding: 18px 14px 60px; }
+    .top { flex-direction: column; }
+    .actions { flex-direction: row; flex-wrap: wrap; min-width: 0; width: 100%; }
+    .why .lbl { min-width: 0; display: block; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Job Radar</h1>
+      <div class="sub" id="sub"></div>
+    </div>
+  </header>
+  <div id="alerts"></div>
+  <section class="kpis" id="kpis"></section>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="main"></main>
+</div>
+<div class="toast" id="toast"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const STAGES = ["", "saved", "reaching out", "applied", "interviewing", "offer", "passed"];
+const STAGE_LABEL = {"": "Not started", "saved": "Saved", "reaching out": "Reaching out", "applied": "Applied",
+  "interviewing": "Interviewing", "offer": "Offer", "passed": "Not for me"};
+const BAND_LABEL = {strong: "Strong match", stretch: "Stretch", look: "Worth a look"};
+const SECTOR_LABEL = {ai: "AI", fintech: "Fintech", startup: "Top startup", investing: "Investing"};
+const NEW_DAYS = 3;
+const LS = {status: "jobradar.status.v1", conns: "jobradar.connections.v1", ui: "jobradar.ui.v1"};
+
+// ------------------------------------------------------------ state
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const save = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+let status = load(LS.status, {});
+let conns = load(LS.conns, []);
+const ui = Object.assign({tab: "today", q: "", bands: ["strong", "stretch", "look"], sectors: [],
+  place: "", sort: "fit", warmOnly: false, hideDone: true}, load(LS.ui, {}));
+const saveUi = () => save(LS.ui, ui);
+const qsTab = new URLSearchParams(location.search).get("tab");
+if (qsTab) ui.tab = qsTab;
+const open = new Set();          // card drawers currently expanded
+const nudged = new Set();        // cards showing "did you apply?"
+
+// ------------------------------------------------------------ helpers
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (k === "class") el.className = v;
+    else if (k === "href") el.setAttribute("href", safeUrl(v));
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : String(kid));
+  return el;
+}
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+const ext = (href, text, cls) => h("a", {href, target: "_blank", rel: "noopener", class: cls}, text);
+const days = iso => iso ? (Date.now() - new Date(iso)) / 864e5 : Infinity;
+function ago(iso) {
+  const d = days(iso);
+  if (!isFinite(d)) return "";
+  if (d < 1) return "today"; if (d < 2) return "yesterday";
+  if (d < 30) return `${Math.floor(d)}d ago`; if (d < 365) return `${Math.floor(d / 30)}mo ago`;
+  return `${Math.floor(d / 365)}y ago`;
+}
+const money = j => {
+  const k = v => `$${Math.round(v / 1000)}K`;
+  if (j.salary_min && j.salary_max && j.salary_min !== j.salary_max) return `${k(j.salary_min)}–${k(j.salary_max)}`;
+  return (j.salary_min || j.salary_max) ? k(j.salary_min || j.salary_max) : "";
+};
+function toast(msg) {
+  const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 1800);
+}
+async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); toast(msg || "Copied"); }
+  catch { prompt("Copy this:", text); }
+}
+const isNew = j => days(j.first_seen) <= NEW_DAYS;
+const stageOf = id => (status[id] || {}).stage || "";
+function setStage(j, stage) {
+  if (!stage) delete status[j.id];
+  else status[j.id] = {stage, at: new Date().toISOString(), title: j.title, company: j.company,
+                       url: j.apply_url || j.url, band: j.band};
+  save(LS.status, status); render();
+}
+
+// ------------------------------------------------------------ connections
+const SUFFIX = new Set(D.suffixes);
+function normCompany(name) {
+  let w = (name || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+  if (w[0] === "the") w = w.slice(1);
+  while (w.length > 1 && SUFFIX.has(w[w.length - 1])) w.pop();
+  return w.join(" ");
+}
+const KEYS = {};   // company name -> Set of normalized keys
+for (const c of [...D.companies, ...D.manual]) KEYS[c.name] = new Set(c.keys);
+function rankPerson(p) {
+  const pos = (p.position || "").toLowerCase();
+  const team = /data|machine learning|\bml\b|\bai\b|scien|analytics|quant|research|engineer/.test(pos);
+  const lead = /head|director|manager|lead|vp|principal|founder|partner/.test(pos);
+  if (/recruit|talent|people partner|sourcer/.test(pos)) return [2, "recruiter"];
+  if (team && lead) return [0, "likely hiring manager"];
+  if (team) return [1, "on a data/ML team"];
+  return [3, "at the company"];
+}
+const peopleCache = {};
+function peopleAt(company) {
+  if (peopleCache[company]) return peopleCache[company];
+  const keys = KEYS[company] || new Set([normCompany(company)]);
+  const out = conns.filter(p => p.key && keys.has(p.key))
+    .map(p => { const [r, why] = rankPerson(p); return {...p, r, why}; })
+    .sort((a, b) => a.r - b.r || a.name.localeCompare(b.name));
+  return (peopleCache[company] = out);
+}
+function parseCsvLine(line) {
+  const out = []; let cur = "", q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true; else if (c === ",") { out.push(cur); cur = ""; } else cur += c;
+  }
+  out.push(cur); return out.map(s => s.trim());
+}
+function importConnections(text) {
+  const lines = text.replace(/^﻿/, "").split(/\r?\n/);
+  const start = lines.findIndex(l => /^first name/i.test(l));
+  if (start < 0) throw new Error("This doesn't look like LinkedIn's Connections.csv (no 'First Name' header).");
+  const head = parseCsvLine(lines[start]).map(s => s.toLowerCase());
+  const col = n => head.indexOf(n);
+  const rows = [];
+  for (const line of lines.slice(start + 1)) {
+    if (!line.trim()) continue;
+    const f = parseCsvLine(line);
+    const name = `${f[col("first name")] || ""} ${f[col("last name")] || ""}`.trim();
+    if (!name) continue;
+    const company = f[col("company")] || "";
+    rows.push({name, company, position: f[col("position")] || "", url: f[col("url")] || "", key: normCompany(company)});
+  }
+  return rows;
+}
+
+// ------------------------------------------------------------ outreach note
+function note(j, person) {
+  const first = person ? person.name.split(" ")[0] : "[Name]";
+  const school = (D.profile.schools[0] || "").split(" ")[0];
+  const hook = !person && school ? ` Fellow ${school} alum here.` : "";
+  const skills = (j.core || []).slice(0, 2).join(", ") || "data science";
+  const sign = D.profile.name ? `\n${D.profile.name}` : "";
+  return `Hi ${first},${hook} I saw ${j.company} is hiring a ${j.title}. ${D.profile.pitch}, so ${skills} lines up closely. ` +
+         `Would you be open to a quick chat about the team, or pointing me to the right person?${sign}`;
+}
+
+// ------------------------------------------------------------ filtering
+function matches(j, ignoreTabFilters) {
+  if (!ui.bands.includes(j.band)) return false;
+  if (ui.sectors.length && !ui.sectors.includes(j.sector)) return false;
+  if (ui.place && j.place !== ui.place) return false;
+  if (ui.warmOnly && !peopleAt(j.company).length) return false;
+  if (ui.hideDone && !ignoreTabFilters && stageOf(j.id) === "passed") return false;
+  if (ui.q) {
+    const hay = `${j.title} ${j.company} ${j.locations.join(" ")} ${j.core.join(" ")} ${j.stretch.join(" ")} ${j.department || ""}`.toLowerCase();
+    if (!ui.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+function sortJobs(list) {
+  const by = {
+    fit: (a, b) => b.score - a.score || a.company.localeCompare(b.company),
+    newest: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || b.score - a.score,
+    posted: (a, b) => (b.posted || "").localeCompare(a.posted || ""),
+    company: (a, b) => a.company.localeCompare(b.company) || b.score - a.score,
+  }[ui.sort] || ((a, b) => b.score - a.score);
+  return list.sort(by);
+}
+
+// ------------------------------------------------------------ rendering
+function card(j) {
+  const stage = stageOf(j.id);
+  const people = peopleAt(j.company);
+  const pills = [
+    h("span", {class: `pill p-${j.band}`}, BAND_LABEL[j.band]),
+    isNew(j) && h("span", {class: "pill p-new"}, "NEW"),
+    people.length > 0 && h("span", {class: "pill p-warm"}, `${people.length} connection${people.length > 1 ? "s" : ""}`),
+    j.reach && h("span", {class: "pill p-warn"}, `asks ${j.years_required}+ yrs`),
+    j.salary_flag && h("span", {class: "pill p-warn"}, "below pay floor"),
+  ];
+  const meta = [j.company, SECTOR_LABEL[j.sector], j.place === "NYC" ? "NYC" : j.place,
+                money(j), j.posted ? `posted ${ago(j.posted)}` : ""].filter(Boolean).join("  ·  ");
+  const locTitle = j.locations.join(" · ");
+
+  const select = h("select", {"aria-label": "Pipeline status", onchange: e => setStage(j, e.target.value)},
+    STAGES.map(s => h("option", {value: s, selected: s === stage}, STAGE_LABEL[s])));
+
+  const applyBtn = ext(j.apply_url || j.url, "Apply  ↗", "btn primary");
+  applyBtn.addEventListener("click", () => { if (!["applied", "interviewing", "offer"].includes(stage)) { nudged.add(j.id); setTimeout(render, 300); } });
+
+  const drawerKey = k => `${j.id}:${k}`;
+  const toggle = (k, label) => h("button", {class: "link", onclick: () => {
+    open.has(drawerKey(k)) ? open.delete(drawerKey(k)) : open.add(drawerKey(k)); render(); }},
+    `${open.has(drawerKey(k)) ? "▾" : "▸"} ${label}`);
+
+  const el = h("article", {class: `card${stage === "passed" ? " done" : ""}`},
+    h("div", {class: "top"},
+      h("div", {style: "min-width:0;flex:1"},
+        h("div", {class: "pills"}, pills),
+        ext(j.url, j.title, "title"),
+        h("div", {class: "meta", title: locTitle}, meta),
+        h("div", {class: "why"},
+          j.core.length > 0 && h("div", {}, h("span", {class: "lbl"}, "You've done"),
+            j.core.slice(0, 8).map(t => h("span", {class: "tag t-core"}, t))),
+          j.stretch.length > 0 && h("div", {}, h("span", {class: "lbl"}, "You'd grow into"),
+            j.stretch.slice(0, 6).map(t => h("span", {class: "tag t-stretch"}, t)))),
+      ),
+      h("div", {class: "actions"}, applyBtn, select),
+    ),
+    nudged.has(j.id) && h("div", {class: "nudge"}, "Did you submit an application?",
+      h("button", {class: "btn small primary", onclick: () => { nudged.delete(j.id); setStage(j, "applied"); toast("Marked as applied"); }}, "Yes, mark applied"),
+      h("button", {class: "btn small", onclick: () => { nudged.delete(j.id); render(); }}, "Not yet")),
+    h("div", {class: "row"},
+      toggle("intro", people.length ? `Get an in · ${people.length} you know` : "Get an in"),
+      toggle("desc", "Job description"),
+      h("button", {class: "link", onclick: () => copy(note(j, people[0]), "Outreach note copied")}, "Copy outreach note")),
+  );
+  if (open.has(drawerKey("intro"))) el.append(introDrawer(j, people));
+  if (open.has(drawerKey("desc"))) el.append(h("div", {class: "drawer"},
+    h("div", {class: "desc"}, j.body || "No description provided by the board."),
+    h("div", {style: "margin-top:8px"}, ext(j.url, "Read the full posting ↗"))));
+  return el;
+}
+
+function introDrawer(j, people) {
+  return h("div", {class: "drawer"},
+    people.length ? [h("h4", {}, "People you know there"),
+      h("ul", {class: "people"}, people.slice(0, 8).map(p => h("li", {},
+        h("div", {}, ext(p.url, p.name), h("div", {class: "hint"}, `${p.position} · ${p.why}`)),
+        h("button", {class: "btn small", onclick: () => copy(note(j, p), `Note to ${p.name.split(" ")[0]} copied`)}, "Copy note"))))]
+    : !conns.length && h("p", {class: "hint"}, "Import your LinkedIn connections (Network tab) to see who you already know here."),
+    h("h4", {}, "Find someone to ask"),
+    h("ul", {class: "searches"}, j.outreach.map(o => h("li", {},
+      h("div", {}, ext(o.url, o.label), h("div", {class: "hint"}, o.hint))))),
+  );
+}
+
+function filterBar(showSort = true) {
+  const chips = (all, picked, labels, key) => all.map(v => h("button", {class: `chip${picked.includes(v) ? " on" : ""}`,
+    onclick: () => { const s = new Set(ui[key]); s.has(v) ? s.delete(v) : s.add(v); ui[key] = [...s]; saveUi(); render(); }}, labels[v]));
+  const search = h("input", {type: "search", placeholder: "Search title, company, skill…", value: ui.q,
+    oninput: e => { ui.q = e.target.value; saveUi(); renderList(); }});
+  return h("div", {class: "filters"}, search,
+    chips(["strong", "stretch", "look"], ui.bands, BAND_LABEL, "bands"),
+    chips(["ai", "fintech", "startup", "investing"], ui.sectors, SECTOR_LABEL, "sectors"),
+    h("select", {"aria-label": "Location", onchange: e => { ui.place = e.target.value; saveUi(); render(); }},
+      [["", "Any location"], ["NYC", "NYC"], ["Remote US", "Remote (US)"], ["US", "Other US office"]]
+        .map(([v, t]) => h("option", {value: v, selected: ui.place === v}, t))),
+    showSort && h("select", {"aria-label": "Sort", onchange: e => { ui.sort = e.target.value; saveUi(); render(); }},
+      [["fit", "Best fit"], ["newest", "Newest found"], ["posted", "Recently posted"], ["company", "Company"]]
+        .map(([v, t]) => h("option", {value: v, selected: ui.sort === v}, t))),
+    h("label", {class: "toggle"}, h("input", {type: "checkbox", checked: ui.warmOnly,
+      onchange: e => { ui.warmOnly = e.target.checked; saveUi(); render(); }}), "Only where I know someone"),
+    h("label", {class: "toggle"}, h("input", {type: "checkbox", checked: ui.hideDone,
+      onchange: e => { ui.hideDone = e.target.checked; saveUi(); render(); }}), "Hide “not for me”"),
+  );
+}
+
+let listEl = null;
+function currentList() {
+  let jobs = D.jobs.filter(j => matches(j));
+  if (ui.tab === "today") jobs = jobs.filter(isNew);
+  return sortJobs(jobs);
+}
+function renderList() {
+  if (!listEl) return;
+  const jobs = currentList();
+  listEl.replaceChildren(
+    h("div", {class: "shown"}, `${jobs.length} role${jobs.length === 1 ? "" : "s"}`),
+    ...(jobs.length ? jobs.slice(0, 400).map(card)
+      : [h("div", {class: "empty"}, ui.tab === "today"
+          ? "Nothing new in the last 3 days matches these filters. Check “All matches”."
+          : "No roles match these filters.")]));
+}
+
+function viewJobs() {
+  listEl = h("div");
+  const frag = [filterBar(), listEl];
+  setTimeout(renderList);
+  return frag;
+}
+
+function viewPipeline() {
+  listEl = null;
+  const byId = Object.fromEntries(D.jobs.map(j => [j.id, j]));
+  const entries = Object.entries(status).filter(([, s]) => s.stage);
+  const io = h("div", {class: "row", style: "margin:0 0 12px"},
+    h("button", {class: "btn small", onclick: () => {
+      const blob = new Blob([JSON.stringify(status, null, 1)], {type: "application/json"});
+      const a = h("a", {download: "jobradar-pipeline.json"}); a.href = URL.createObjectURL(blob); a.click(); }}, "Export pipeline"),
+    h("label", {class: "btn small"}, "Import pipeline",
+      h("input", {type: "file", accept: ".json", style: "display:none", onchange: async e => {
+        try { Object.assign(status, JSON.parse(await e.target.files[0].text())); save(LS.status, status); render(); toast("Pipeline imported"); }
+        catch { toast("That file couldn't be read"); } }})),
+    h("span", {class: "hint"}, "Your pipeline lives in this browser. Export it to move it to another device."));
+  if (!entries.length) return [io, h("div", {class: "empty"}, "Nothing in your pipeline yet. Set a status on any role and it shows up here.")];
+  const out = [io];
+  for (const stage of ["offer", "interviewing", "applied", "reaching out", "saved", "passed"]) {
+    const group = entries.filter(([, s]) => s.stage === stage);
+    if (!group.length) continue;
+    out.push(h("h3", {class: "stage-h"}, `${STAGE_LABEL[stage]} (${group.length})`));
+    for (const [id, s] of group.sort((a, b) => (b[1].at || "").localeCompare(a[1].at || ""))) {
+      const j = byId[id];
+      if (j) { out.push(card(j)); continue; }
+      out.push(h("article", {class: "card"},
+        h("div", {class: "pills"}, h("span", {class: "pill p-look"}, "No longer listed")),
+        ext(s.url, s.title, "title"),
+        h("div", {class: "meta"}, `${s.company} · ${STAGE_LABEL[s.stage]} ${ago(s.at)}`),
+        h("div", {class: "row"}, h("button", {class: "link", onclick: () => { delete status[id]; save(LS.status, status); render(); }}, "Remove"))));
+    }
+  }
+  return out;
+}
+
+function viewCompanies() {
+  listEl = null;
+  const counts = {};
+  for (const j of D.jobs) {
+    const c = counts[j.company] ||= {strong: 0, stretch: 0, look: 0, fresh: 0};
+    c[j.band]++; if (isNew(j)) c.fresh++;
+  }
+  const rows = D.companies.map(c => ({...c, ...(counts[c.name] || {strong: 0, stretch: 0, look: 0, fresh: 0})}))
+    .sort((a, b) => (b.strong * 3 + b.stretch * 2 + b.look) - (a.strong * 3 + a.stretch * 2 + a.look));
+  const boardUrl = c => ({greenhouse: `https://job-boards.greenhouse.io/${c.slug}`,
+    lever: `https://jobs.lever.co/${c.slug}`, ashby: `https://jobs.ashbyhq.com/${c.slug}`})[c.ats];
+  const filterTo = name => { ui.tab = "all"; ui.q = name; ui.bands = ["strong", "stretch", "look"]; saveUi(); render(); };
+  const table = h("table", {},
+    h("thead", {}, h("tr", {}, ["Company", "Sector", "Strong", "Stretch", "Look", "New", "You know", "Links"].map(t => h("th", {}, t)))),
+    h("tbody", {}, rows.map(c => h("tr", {},
+      h("td", {}, h("button", {class: "link", onclick: () => filterTo(c.name)}, c.name)),
+      h("td", {}, SECTOR_LABEL[c.sector] || ""), h("td", {}, c.strong || ""), h("td", {}, c.stretch || ""),
+      h("td", {}, c.look || ""), h("td", {}, c.fresh || ""), h("td", {}, peopleAt(c.name).length || ""),
+      h("td", {}, ext(boardUrl(c), "All jobs"), " · ", ext(D.outreach[c.name], "Hiring posts"))))));
+  const manual = h("table", {},
+    h("thead", {}, h("tr", {}, ["Check by hand", "Sector", "You know", "Links"].map(t => h("th", {}, t)))),
+    h("tbody", {}, D.manual.map(m => h("tr", {},
+      h("td", {}, m.name), h("td", {}, SECTOR_LABEL[m.sector] || ""), h("td", {}, peopleAt(m.name).length || ""),
+      h("td", {}, ext(m.url, "Careers page"), " · ", ext(D.outreach[m.name], "Hiring posts"))))));
+  return [table, h("p", {class: "hint", style: "margin:18px 0 8px"},
+    "These firms have no public job feed, so the radar can't watch them. Check their careers pages weekly."), manual];
+}
+
+function viewNetwork() {
+  listEl = null;
+  const watched = new Set([...D.companies, ...D.manual].flatMap(c => c.keys));
+  const atTargets = conns.filter(p => watched.has(p.key));
+  const file = h("input", {type: "file", accept: ".csv", onchange: async e => {
+    try {
+      conns = importConnections(await e.target.files[0].text());
+      save(LS.conns, conns); for (const k in peopleCache) delete peopleCache[k];
+      toast(`${conns.length} connections imported`); render();
+    } catch (err) { alert(err.message); } }});
+  return [
+    h("div", {class: "panel"},
+      h("h3", {style: "margin-top:0"}, "Your LinkedIn connections"),
+      h("p", {}, conns.length
+        ? `${conns.length} connections loaded. ${atTargets.length} of them work at companies on your radar.`
+        : "Load your connections once and every role shows who you already know there, ranked by who's most likely to help."),
+      h("ol", {class: "hint"},
+        h("li", {}, "On LinkedIn: Me → Settings & Privacy → Data privacy → Get a copy of your data."),
+        h("li", {}, "Choose “Connections” only, request the archive (it usually arrives within ~10 minutes)."),
+        h("li", {}, "Unzip it and choose Connections.csv below.")),
+      h("div", {class: "row"}, file,
+        conns.length > 0 && h("button", {class: "btn small", onclick: () => { conns = []; localStorage.removeItem(LS.conns);
+          for (const k in peopleCache) delete peopleCache[k]; render(); }}, "Remove from this browser")),
+      h("p", {class: "hint"}, "The file is read in your browser and stored only on this device. It is never uploaded.")),
+    atTargets.length ? h("table", {},
+      h("thead", {}, h("tr", {}, ["Person", "Role", "Company", "Open matches there", ""].map(t => h("th", {}, t)))),
+      h("tbody", {}, atTargets.map(p => ({...p, n: D.jobs.filter(j => (KEYS[j.company] || new Set()).has(p.key)).length, r: rankPerson(p)}))
+        .sort((a, b) => b.n - a.n || a.r[0] - b.r[0]).map(p => h("tr", {},
+          h("td", {}, ext(p.url, p.name)), h("td", {}, p.position), h("td", {}, p.company), h("td", {}, p.n || ""),
+          h("td", {class: "hint"}, p.r[1]))))) : null,
+  ];
+}
+
+const TABS = [
+  ["today", "New", () => D.jobs.filter(j => isNew(j) && matches(j)).length],
+  ["all", "All matches", () => D.jobs.filter(j => matches(j)).length],
+  ["pipeline", "My pipeline", () => Object.values(status).filter(s => s.stage && s.stage !== "passed").length],
+  ["companies", "Companies", () => D.companies.length + D.manual.length],
+  ["network", "Network", () => conns.length || ""],
+];
+
+function render() {
+  const nNew = D.jobs.filter(isNew).length;
+  const st = s => Object.values(status).filter(x => x.stage === s).length;
+  const warm = D.jobs.filter(j => peopleAt(j.company).length).length;
+  const kpi = (n, label, act) => h("button", {class: "kpi", onclick: act}, h("b", {}, n), h("span", {}, label));
+  const go = (tab, patch) => () => { Object.assign(ui, {tab}, patch || {}); saveUi(); render(); };
+  document.getElementById("kpis").replaceChildren(
+    kpi(nNew, `new in ${NEW_DAYS} days`, go("today", {bands: ["strong", "stretch", "look"]})),
+    kpi(D.jobs.filter(j => j.band === "strong").length, "strong matches", go("all", {bands: ["strong"]})),
+    kpi(D.jobs.filter(j => j.band === "stretch").length, "stretch roles", go("all", {bands: ["stretch"]})),
+    kpi(st("applied") + st("interviewing") + st("offer"), "applied / interviewing", go("pipeline")),
+    kpi(conns.length ? warm : "–", conns.length ? "roles where you know someone" : "import connections for warm intros",
+        conns.length ? go("all", {warmOnly: true}) : go("network")),
+  );
+  document.getElementById("tabs").replaceChildren(...TABS.map(([id, label, n]) =>
+    h("button", {class: ui.tab === id ? "on" : "", onclick: go(id)}, label, n() !== "" && h("span", {class: "count"}, n()))));
+  const view = {today: viewJobs, all: viewJobs, pipeline: viewPipeline, companies: viewCompanies, network: viewNetwork}[ui.tab] || viewJobs;
+  document.getElementById("main").replaceChildren(...[view()].flat().filter(Boolean));
+}
+
+// ------------------------------------------------------------ header
+(function header() {
+  const when = new Date(D.generated_at);
+  document.getElementById("sub").textContent =
+    `Updated ${when.toLocaleString(undefined, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"})}` +
+    ` · ${D.boards_ok}/${D.boards} career boards · ${D.postings_scanned.toLocaleString()} postings scanned · ${D.jobs.length} matches`;
+  const alerts = [];
+  if (days(D.generated_at) > 1.5) alerts.push(`This data is ${Math.floor(days(D.generated_at))} days old. Check that the daily job is running.`);
+  if (D.errors.length) alerts.push(`${D.errors.length} board(s) failed this run: ${D.errors.map(e => e.company).join(", ")}.`);
+  document.getElementById("alerts").replaceChildren(...alerts.map(a => h("div", {class: "alert"}, a)));
+})();
+render();
+</script>
+</body>
+</html>

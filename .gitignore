@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Personal: never commit these
+data/Connections.csv
+data/*.csv
+data/status.json
+
+# Built output (the GitHub Action builds and publishes it)
+site/
+
+# v1 state files (v2 keeps state in data/)
+/jobs.json
+/seen.json
+/status.json

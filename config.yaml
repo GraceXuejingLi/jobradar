@@ -1,0 +1,111 @@
+# Companies to watch. Every board below was verified to return live jobs.
+#   name    display name (also used to match your LinkedIn connections)
+#   ats     greenhouse | lever | ashby
+#   slug    the board id from the careers URL:
+#             job-boards.greenhouse.io/SLUG · jobs.lever.co/SLUG · jobs.ashbyhq.com/SLUG
+#   sector  ai | fintech | startup | investing   (dashboard filter)
+#   aliases optional: other names this company goes by on LinkedIn profiles
+#
+# Not sure of a slug?  python radar.py --find "Company Name" guess1 guess2
+# Any board that errors is listed at the top of the dashboard.
+
+companies:
+  # --- AI-forward
+  - {name: Anthropic,     ats: greenhouse, slug: anthropic,     sector: ai}
+  - {name: OpenAI,        ats: ashby,      slug: openai,        sector: ai}
+  - {name: Harvey,        ats: ashby,      slug: harvey,        sector: ai}
+  - {name: Scale AI,      ats: greenhouse, slug: scaleai,       sector: ai}
+  - {name: Sierra,        ats: ashby,      slug: sierra,        sector: ai}
+  - {name: Perplexity,    ats: ashby,      slug: perplexity,    sector: ai}
+  - {name: Cohere,        ats: ashby,      slug: cohere,        sector: ai}
+  - {name: Glean,         ats: greenhouse, slug: gleanwork,     sector: ai}
+  - {name: Rogo,          ats: ashby,      slug: rogo,          sector: ai}
+  - {name: Decagon,       ats: ashby,      slug: decagon,       sector: ai}
+  - {name: Writer,        ats: ashby,      slug: writer,        sector: ai}
+  - {name: Cognition,     ats: ashby,      slug: cognition,     sector: ai}
+  - {name: ElevenLabs,    ats: ashby,      slug: elevenlabs,    sector: ai}
+  - {name: Mercor,        ats: ashby,      slug: mercor,        sector: ai}
+  - {name: Clay,          ats: ashby,      slug: claylabs,      sector: ai}
+  - {name: Abridge,       ats: ashby,      slug: abridge,       sector: ai}
+  - {name: Together AI,   ats: greenhouse, slug: togetherai,    sector: ai}
+  - {name: Snorkel AI,    ats: greenhouse, slug: snorkelai,     sector: ai}
+  - {name: Labelbox,      ats: greenhouse, slug: labelbox,      sector: ai}
+  - {name: Character.AI,  ats: ashby,      slug: character,     sector: ai}
+  - {name: AlphaSense,    ats: greenhouse, slug: alphasense,    sector: ai}
+
+  # --- fintech
+  - {name: Ramp,          ats: ashby,      slug: ramp,          sector: fintech}
+  - {name: Stripe,        ats: greenhouse, slug: stripe,        sector: fintech}
+  - {name: Brex,          ats: greenhouse, slug: brex,          sector: fintech}
+  - {name: Plaid,         ats: ashby,      slug: plaid,         sector: fintech}
+  - {name: Mercury,       ats: greenhouse, slug: mercury,       sector: fintech}
+  - {name: Chime,         ats: greenhouse, slug: chime,         sector: fintech}
+  - {name: Affirm,        ats: greenhouse, slug: affirm,        sector: fintech}
+  - {name: Robinhood,     ats: greenhouse, slug: robinhood,     sector: fintech}
+  - {name: Coinbase,      ats: greenhouse, slug: coinbase,      sector: fintech}
+  - {name: SoFi,          ats: greenhouse, slug: sofi,          sector: fintech}
+  - {name: Nubank,        ats: ashby,      slug: nubank,        sector: fintech}
+  - {name: Kalshi,        ats: ashby,      slug: kalshi,        sector: fintech}
+  - {name: Polymarket,    ats: ashby,      slug: polymarket,    sector: fintech}
+  - {name: Clear Street,  ats: greenhouse, slug: clearstreet,   sector: fintech}
+  - {name: Addepar,       ats: greenhouse, slug: addepar1,      sector: fintech}
+  - {name: Carta,         ats: greenhouse, slug: carta,         sector: fintech}
+  - {name: Socure,        ats: ashby,      slug: socure,        sector: fintech}
+  - {name: Sardine,       ats: ashby,      slug: sardine,       sector: fintech}
+  - {name: Alloy,         ats: greenhouse, slug: alloy,         sector: fintech}
+  - {name: Persona,       ats: ashby,      slug: persona,       sector: fintech}
+  - {name: Paxos,         ats: ashby,      slug: paxos,         sector: fintech}
+  - {name: Circle,        ats: ashby,      slug: circle,        sector: fintech}
+  - {name: Upgrade,       ats: greenhouse, slug: upgrade,       sector: fintech}
+  - {name: Betterment,    ats: greenhouse, slug: betterment,    sector: fintech}
+  - {name: Wealthfront,   ats: lever,      slug: wealthfront,   sector: fintech}
+  - {name: Public.com,    ats: greenhouse, slug: public,        sector: fintech, aliases: [Public]}
+  - {name: Navan,         ats: greenhouse, slug: tripactions,   sector: fintech, aliases: [TripActions]}
+  - {name: Gusto,         ats: greenhouse, slug: gusto,         sector: fintech}
+
+  # --- top startups / data platforms
+  - {name: Databricks,    ats: greenhouse, slug: databricks,    sector: startup}
+  - {name: Datadog,       ats: greenhouse, slug: datadog,       sector: startup}
+  - {name: Figma,         ats: greenhouse, slug: figma,         sector: startup}
+  - {name: Notion,        ats: ashby,      slug: notion,        sector: startup}
+  - {name: Hex,           ats: ashby,      slug: hex,           sector: startup, aliases: [Hex Technologies]}
+  - {name: Vercel,        ats: greenhouse, slug: vercel,        sector: startup}
+  - {name: Airtable,      ats: greenhouse, slug: airtable,      sector: startup}
+
+  # --- investment firms / trading / alt data
+  - {name: Jane Street,   ats: greenhouse, slug: janestreet,    sector: investing}
+  - {name: Point72,       ats: greenhouse, slug: point72,       sector: investing, aliases: [Cubist Systematic Strategies]}
+  - {name: Tower Research Capital, ats: greenhouse, slug: towerresearchcapital, sector: investing}
+  - {name: PDT Partners,  ats: greenhouse, slug: pdtpartners,   sector: investing}
+  - {name: Voleon,        ats: ashby,      slug: voleon,        sector: investing, aliases: [The Voleon Group]}
+  - {name: Schonfeld,     ats: greenhouse, slug: schonfeld,     sector: investing, aliases: [Schonfeld Strategic Advisors]}
+  - {name: AQR,           ats: greenhouse, slug: aqr,           sector: investing}
+  - {name: Bridgewater,   ats: greenhouse, slug: bridgewater89, sector: investing, aliases: [Bridgewater Associates]}
+  - {name: Man Group,     ats: greenhouse, slug: mangroup,      sector: investing}
+  - {name: WorldQuant,    ats: greenhouse, slug: worldquant,    sector: investing}
+  - {name: Squarepoint,   ats: greenhouse, slug: squarepointcapital, sector: investing}
+  - {name: Jump Trading,  ats: greenhouse, slug: jumptrading,   sector: investing}
+  - {name: DRW,           ats: greenhouse, slug: drweng,        sector: investing}
+  - {name: Five Rings,    ats: greenhouse, slug: fiveringsllc,  sector: investing}
+  - {name: Engineers Gate, ats: greenhouse, slug: engineersgate, sector: investing}
+  - {name: ExodusPoint,   ats: greenhouse, slug: exoduspoint,   sector: investing}
+  - {name: Graham Capital, ats: greenhouse, slug: grahamcapitalmanagement, sector: investing}
+  - {name: Akuna Capital, ats: greenhouse, slug: akunacapital,  sector: investing}
+  - {name: IMC,           ats: greenhouse, slug: imc,           sector: investing}
+  - {name: Optiver,       ats: greenhouse, slug: optiverus,     sector: investing}
+  - {name: Virtu,         ats: greenhouse, slug: virtu,         sector: investing, aliases: [Virtu Financial]}
+  - {name: YipitData,     ats: greenhouse, slug: yipitdata,     sector: investing}
+  - {name: a16z,          ats: greenhouse, slug: a16z,          sector: investing, aliases: [Andreessen Horowitz]}
+
+# No public feed (Workday or bespoke sites). Shown on the dashboard with a
+# careers link and a LinkedIn "who's hiring" search, to check by hand.
+manual:
+  - {name: Citadel / Citadel Securities, url: "https://www.citadel.com/careers/open-opportunities/", sector: investing}
+  - {name: Two Sigma,             url: "https://careers.twosigma.com/careers/SearchJobs", sector: investing}
+  - {name: Hudson River Trading,  url: "https://www.hudsonrivertrading.com/careers/", sector: investing}
+  - {name: Millennium,            url: "https://www.mlp.com/job-openings/", sector: investing}
+  - {name: Balyasny (BAM),        url: "https://bambusdev.my.site.com/s/", sector: investing}
+  - {name: D. E. Shaw,            url: "https://www.deshaw.com/careers", sector: investing}
+  - {name: Bloomberg,             url: "https://bloomberg.avature.net/careers", sector: fintech}
+  - {name: Mistral AI,            url: "https://mistral.ai/careers", sector: ai}
+  - {name: Cursor (Anysphere),    url: "https://cursor.com/careers", sector: ai}
