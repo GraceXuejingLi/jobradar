@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T00:11:10+00:00",
+ "generated_at": "2026-12-24T18:15:51+00:00",
  "boards": 79,
  "boards_ok": 79,
- "postings_scanned": 9772,
+ "postings_scanned": 9771,
  "errors": [],
  "companies": [
   {
@@ -230,7 +230,7 @@
    "sector": "fintech",
    "ats": "greenhouse",
    "slug": "stripe",
-   "matches": 5,
+   "matches": 4,
    "keys": [
     "stripe"
    ]
@@ -2811,7 +2811,7 @@
     "gh:mercury:6270152004"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data strategy"
   },
   {
@@ -3082,7 +3082,7 @@
     "gh:gusto:8244953"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -3432,7 +3432,7 @@
     "gh:robinhood:8469457"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -4730,7 +4730,7 @@
     "gh:robinhood:8502577"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -4908,48 +4908,6 @@
    "first_seen": "2026-05-27T17:06:00+00:00",
    "is_new": false,
    "team": "machine learning"
-  },
-  {
-   "id": "gh:stripe:8112448",
-   "title": "Fraud Strategist",
-   "locations": [
-    "Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro",
-    "US"
-   ],
-   "remote": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8112448",
-   "apply_url": "https://stripe.com/jobs/search?gh_jid=8112448",
-   "body": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career. About the team Fraud Strategy is responsible for building scaled fraud mitigation systems that prevent fraud and protect the financial ecosystem, while minimizing disruption to good users. The fraud team\u2019s mission is to protect Stripe, our users, and the broader financial ecosystem from actors who abuse Stripe accounts for financial gain. What you\u2019ll do As a Fraud Strategist, you will be responsible for building strategies to mitigate fraud (buyer fraud, seller fraud and account fraud) on new and existing Stripe products. You will enable safer money movement for our users and help Stripe manage fraud risks intelligently. The stakes are high, and you will be up against ever-evolving challenges. You will face some of the most complex and dynamic problems at the company, and the nature of your work will evolve rapidly to combat new and more sophisticated challenges to Stripe's integrity in the financial ecosystem. You'll partner closely with Product, Engineering, Data Science, Operations and other Risk Strategy functions to ensure fraud controls are embedded in every Stripe product. Beyond protecting against fraud risk, you'll drive innovation in how Stripe approaches fraud management\u2014 staying ahead of emerging fraud trends and pushing the boundaries of what effective, scalable fraud risk management looks like at a global payments company. Responsibilities Monitor portfolio to identify, mitigate and predict risky behavior that could result in losses for Stripe, our users, and the financial ecosystem Collaborate with internal partners like Product, Engineering, Data Science, Risk Partnerships, and Operations, to tailor fraud risk management techniques to various products and payment methods across the globe Continually evaluate products for gaps and propose risk controls to enhance the product while enabling growth Scale risk processes to cover a large and complex landscape of fraud risks. Effectively design, outsource and automate manual/repetitive workflows Work with Stripe users to educate them and guide them on how to prevent potential fraud risks to their business Effectively and clearly communicate with other Stripes, Stripe's users, and Stripe's financial and regulatory partners Who you are We\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 6+ years of relevant experience, preferably in Financial Services, Payments or FinTech Curiosity and passion for risk management - you dig into anomalies and solve root causes Decisiveness and openness to learning, with comfort making high-impact calls daily Data-driven judgment - skilled at using quantitative analysis to drive and defend decisions Empathy for early-stage businesses and the ability to balance enforcement with user experience Strong analytical skills, including the ability to frame complex t",
-   "posted": "2026-08-21T22:30:07+00:00",
-   "department": "3134 Fraud Risk Strategy",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 19,
-   "band": "strong",
-   "core": [
-    "fraud / AML",
-    "payments",
-    "risk",
-    "anomaly detection",
-    "stakeholders",
-    "python",
-    "sql"
-   ],
-   "stretch": [],
-   "core_pts": 17,
-   "stretch_pts": 0,
-   "years_required": 6,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Stripe",
-   "sector": "fintech",
-   "ids": [
-    "gh:stripe:8112448"
-   ],
-   "first_seen": "2026-08-21T22:30:07+00:00",
-   "is_new": false,
-   "team": "data strategy"
   },
   {
    "id": "gh:anthropic:5437172008",
@@ -5380,7 +5338,7 @@
     "gh:robinhood:8469677"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -5466,7 +5424,7 @@
     "gh:schonfeld:8511406"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -5601,7 +5559,7 @@
     "ab:socure:095be3e2-8fbc-49c6-84cb-1d765d0a8576"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -6228,7 +6186,7 @@
     "ab:openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data engineering"
   },
   {
@@ -6315,7 +6273,7 @@
     "gh:robinhood:8464636"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data strategy"
   },
   {
@@ -6529,7 +6487,7 @@
     "gh:anthropic:5472099008"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -7496,7 +7454,7 @@
     "gh:stripe:8506653"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -8501,7 +8459,7 @@
     "gh:robinhood:8502582"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -8793,7 +8751,7 @@
     "gh:anthropic:5512426008"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -9043,8 +9001,8 @@
    "sector": "ai",
    "ids": [
     "gh:gleanwork:4659412005",
-    "gh:gleanwork:4651990005",
-    "gh:gleanwork:4651991005"
+    "gh:gleanwork:4651991005",
+    "gh:gleanwork:4651990005"
    ],
    "first_seen": "2026-01-21T19:55:52+00:00",
    "is_new": false,
@@ -9422,7 +9380,7 @@
     "ab:openai:1f9c3666-82c8-45a7-8d4b-633a265ce996"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -9707,7 +9665,7 @@
     "gh:robinhood:8477149"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data strategy"
   },
   {
@@ -10179,16 +10137,16 @@
    "id": "gh:databricks:8592942002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
    "locations": [
-    "Central - United States",
-    "Remote - California",
-    "Washington, D.C.",
-    "Charlotte, North Carolina",
-    "New York City, New York",
-    "Philadelphia, Pennsylvania",
     "Chicago, Illinois",
+    "Remote - California",
     "Boston, Massachusetts",
     "Dallas, Texas",
-    "Atlanta, Georgia"
+    "Philadelphia, Pennsylvania",
+    "Atlanta, Georgia",
+    "New York City, New York",
+    "Charlotte, North Carolina",
+    "Washington, D.C.",
+    "Central - United States"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
@@ -10219,15 +10177,15 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8438791002",
-    "gh:databricks:8592952002",
-    "gh:databricks:8592951002",
-    "gh:databricks:8592942002",
-    "gh:databricks:8592939002",
     "gh:databricks:8592938002",
     "gh:databricks:8592937002",
     "gh:databricks:8592928002",
-    "gh:databricks:8592908002"
+    "gh:databricks:8592939002",
+    "gh:databricks:8592908002",
+    "gh:databricks:8592942002",
+    "gh:databricks:8592951002",
+    "gh:databricks:8592952002",
+    "gh:databricks:8438791002"
    ],
    "first_seen": "2026-06-22T15:56:16+00:00",
    "is_new": false,
@@ -11652,6 +11610,49 @@
    "team": "quantitative research"
   },
   {
+   "id": "gh:point72:7825863002",
+   "title": "Quantitative Software Developer",
+   "locations": [
+    "New York",
+    "New York, New York, United States"
+   ],
+   "remote": null,
+   "url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "apply_url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "body": "About Cubist: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. About our Team: KEPL is a fast-growing team at Cubist Systematic Strategies. We are specialized in medium-frequency statistical arbitrage strategies with high Sharpe. The team is made up of people from top universities and top tier trading and tech firms, including: D.E. Shaw, Two Sigma, Citadel, Meta, Google, etc. We have an open and collaborative culture, and we value rigorous research and innovative technologies. Please send CVs to kepl-talent@cubistsystematic.com with \u201c2026 KEPL QD Application\u201d in the subject line. Role: We are looking for a quantitative software developer to join our team and contribute to multiple initiatives that aim to expand our business. The candidate should be passionate about financial market, data and technology. In this team, the candidate will gain full-stack exposure and build expertise in multiple aspects of quantitative trading. Responsibilities: Improve data ETL pipeline and build tools to analyze new data efficiently. Build technologies to bolster research & trading efficiency. Expand to new markets and asset classes. Manage day-to-day operations in a fast-paced environment. Requirements Master/PhD degree in math, computer science, engineering, or other related fields. 1-3 years of professional experience in software development or data science/analytics. Strong combination of quantitative skills and programming skills. Proficiency in Python; knowledge of common data analytics tools (e.g., SQL, pandas) is a plus. Familiarity with the Linux environment. Excellent written and verbal communication skills. Willing to work in a fast-paced start-up environment. Commitment to the highest ethical standards.",
+   "posted": "2025-01-22T22:03:37+00:00",
+   "department": "Quant Management",
+   "salary_min": null,
+   "salary_max": null,
+   "place": "NYC",
+   "score": 13,
+   "band": "look",
+   "core": [
+    "anomaly detection",
+    "pipelines",
+    "python",
+    "sql"
+   ],
+   "stretch": [
+    "portfolio math",
+    "alpha research"
+   ],
+   "core_pts": 7,
+   "stretch_pts": 4,
+   "years_required": 1,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Point72",
+   "sector": "investing",
+   "ids": [
+    "gh:point72:7825863002",
+    "gh:point72:8032153002"
+   ],
+   "first_seen": "2025-01-22T22:03:37+00:00",
+   "is_new": false,
+   "team": "quantitative research"
+  },
+  {
    "id": "ab:sardine:5a6411d4-455f-48d5-a282-7bec2bec3494",
    "title": "Forward Deployed Engineer, Integrations",
    "locations": [
@@ -11774,7 +11775,7 @@
     "ab:writer:2236b10d-5bd1-4968-89b9-9a1c3d17857a"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -11815,7 +11816,7 @@
     "ab:writer:f46621ab-1532-402f-9cd6-96b03f9eaec5"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12019,7 +12020,7 @@
     "gh:anthropic:5345085008"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12140,7 +12141,7 @@
     "gh:anthropic:5446014008"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12391,7 +12392,7 @@
     "gh:gleanwork:4530062005"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12433,7 +12434,7 @@
     "gh:gusto:8417534"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12554,7 +12555,7 @@
     "ab:notion:f1c9385c-3be2-4f91-afdf-dadf302b5fe5"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -12755,7 +12756,7 @@
     "ab:openai:4948533f-1df6-49f7-af9e-a2da0e02ebca"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -13042,48 +13043,6 @@
    "first_seen": "2026-09-03T00:40:25+00:00",
    "is_new": false,
    "team": "data engineering"
-  },
-  {
-   "id": "gh:point72:8032153002",
-   "title": "Quantitative Software Developer",
-   "locations": [
-    "New York",
-    "New York, New York, United States"
-   ],
-   "remote": null,
-   "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "apply_url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "body": "ABOUT CUBIST: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. RESPONSIBILITIES: Building components for both live trading and simulation Refining and increasing automation and robustness of the research infrastructure including alpha estimation, risk modeling, and backtesting components Building tools for signal blending, simulation, portfolio construction, the research framework, and dashboards Maintaining and updating the platform, ensuring its stability, robustness, and security Developing robust data checking and storage procedures Troubleshooting and resolving any systems related issues and handle the release of code fixes and enhancements REQUIREMENTS: Bachelor\u2019s degree or higher in computer science or other STEM discipline Advanced proficiency in Python and its ecosystem (numpy, pandas, polars, scikit-learn), with an understanding of Python and library internals Experience contributing to core Python numerical libraries is a huge plus (numpy, tensorflow, torch, jax) Proficiency with Linux Hands-on experience with software architecture and engineering best practices (testing, CI/CD, monitoring, profiling, version control) Strong quantitative and analytical skills; command of linear algebra, statistics, and machine learning would be helpful Proficiency with C/C++ is a plus Experience with designing and implementing trading systems is a plus Commitment to the highest ethical standards",
-   "posted": "2025-01-22T22:03:37+00:00",
-   "department": "Quant Management",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 12,
-   "band": "look",
-   "core": [
-    "risk",
-    "anomaly detection",
-    "python"
-   ],
-   "stretch": [
-    "portfolio math",
-    "alpha research"
-   ],
-   "core_pts": 6,
-   "stretch_pts": 4,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Point72",
-   "sector": "investing",
-   "ids": [
-    "gh:point72:8032153002",
-    "gh:point72:7825863002"
-   ],
-   "first_seen": "2025-01-22T22:03:37+00:00",
-   "is_new": false,
-   "team": "quantitative research"
   },
   {
    "id": "gh:robinhood:8356065",
@@ -13558,7 +13517,7 @@
     "gh:anthropic:5515594008"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -13682,20 +13641,20 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:brex:8735070002",
+   "id": "gh:brex:8783482002",
    "title": "Data Scientist II, Applied ML",
    "locations": [
-    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-    "San Francisco, California, United States"
+    "San Francisco, California, United States",
+    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil"
    ],
    "remote": null,
-   "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "apply_url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "apply_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Compensation The expected salary range for this role is $152,000 - $190,000 + equity. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Brex LLC is a wholly owned subsidiary of Capital One, N.A. Please be aware, job-seekers may be at r",
    "posted": "2026-08-21T03:09:34+00:00",
    "department": "Engineering",
-   "salary_min": null,
-   "salary_max": null,
+   "salary_min": 152000,
+   "salary_max": 190000,
    "place": "US",
    "score": 11,
    "band": "look",
@@ -13717,8 +13676,8 @@
    "company": "Brex",
    "sector": "fintech",
    "ids": [
-    "gh:brex:8735070002",
-    "gh:brex:8783482002"
+    "gh:brex:8783482002",
+    "gh:brex:8735070002"
    ],
    "first_seen": "2026-08-21T03:09:34+00:00",
    "is_new": false,
@@ -13969,7 +13928,7 @@
     "gh:databricks:8984921002"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -14102,14 +14061,14 @@
    "id": "gh:databricks:8823788002",
    "title": "Sr. Forward Deployed Engineer - Public Sector",
    "locations": [
-    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
+    "United States",
     "Remote - California",
-    "United States"
+    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
-   "body": "CSQ327R87 Please note: this role requires the eligibility to obtain an active Public Trust, Secret or Top Secret clearance. This role is part of the Professional Services team and requires 25% travel to customer sites as needed. As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs. Work with Engineering and Databricks Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues. Customer Immersion: Embed with customer teams, engaging with stakeholders from technical ICs to executives to deeply understand challenges and deliver impact. Reusable Assets & Scale: Contribute accelerators, frameworks, and best practices that scale impact across accounts and influence the Databricks product roadmap. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor\u2019s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience building production systems that combine data, AI, and applications, designed for reliability, security, and scale Ability to scope a loosely defined business problem with the customer and deliver against an agreed plan Demonstrated ability to collaborate closely with internal tea",
+   "body": "CSQ427R88 PLEASE NOTE: Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U.S. government secret clearance are required to access classified information. Candidates with an active Secret or higher clearance are strongly encouraged to apply. About Databricks At Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers, and customer obsessed, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started. The Role As a Sr. Forward Deployed Engineer (FDE), you will work with federal government customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. Please note: this role is hybrid and has a requirement to travel to customer locations 20-25% of the time The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Deliver Technical Components: Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs Cross-Collaborate: Work with Engineers and Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues Customer Immersion: Embed with customer teams, en",
    "posted": "2026-08-14T20:47:20+00:00",
    "department": "Professional Services Operations",
    "salary_min": 182000,
@@ -14119,6 +14078,7 @@
    "band": "look",
    "core": [
     "agents",
+    "pipelines",
     "stakeholders",
     "python",
     "snowflake/spark"
@@ -14126,16 +14086,16 @@
    "stretch": [
     "customer-facing AI"
    ],
-   "core_pts": 5,
+   "core_pts": 7,
    "stretch_pts": 4,
-   "years_required": 5,
+   "years_required": 6,
    "reach": false,
    "salary_flag": false,
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8823788002",
-    "gh:databricks:8657468002"
+    "gh:databricks:8657468002",
+    "gh:databricks:8823788002"
    ],
    "first_seen": "2026-08-14T20:47:20+00:00",
    "is_new": false,
@@ -14181,7 +14141,7 @@
     "gh:databricks:8927380002"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -15183,7 +15143,7 @@
     "ab:voleon:100efb93-0b3e-43fb-991a-3ebe8374b443"
    ],
    "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
