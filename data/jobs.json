@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:16:38+00:00",
+ "generated_at": "2026-12-26T00:52:00+00:00",
  "boards": 79,
  "boards_ok": 79,
  "postings_scanned": 9758,
@@ -8966,11 +8966,11 @@
    "id": "gh:gleanwork:4659412005",
    "title": "Founding Forward Deployed Engineer",
    "locations": [
-    "New York, NY",
+    "Mountain View, CA",
     "Mountain View, California, United States",
     "Remote - US",
     "San Francisco, California, United States",
-    "Mountain View, CA"
+    "New York, NY"
    ],
    "remote": null,
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4659412005",
@@ -9000,9 +9000,9 @@
    "company": "Glean",
    "sector": "ai",
    "ids": [
-    "gh:gleanwork:4659412005",
+    "gh:gleanwork:4651990005",
     "gh:gleanwork:4651991005",
-    "gh:gleanwork:4651990005"
+    "gh:gleanwork:4659412005"
    ],
    "first_seen": "2026-01-21T19:55:52+00:00",
    "is_new": false,
@@ -10139,12 +10139,12 @@
    "locations": [
     "Central - United States",
     "Remote - California",
-    "Washington, D.C.",
     "Charlotte, North Carolina",
-    "New York City, New York",
     "Philadelphia, Pennsylvania",
+    "New York City, New York",
     "Chicago, Illinois",
     "Boston, Massachusetts",
+    "Washington, D.C.",
     "Dallas, Texas",
     "Atlanta, Georgia"
    ],
@@ -10178,12 +10178,12 @@
    "sector": "startup",
    "ids": [
     "gh:databricks:8438791002",
-    "gh:databricks:8592952002",
     "gh:databricks:8592951002",
-    "gh:databricks:8592942002",
     "gh:databricks:8592939002",
+    "gh:databricks:8592942002",
     "gh:databricks:8592938002",
     "gh:databricks:8592937002",
+    "gh:databricks:8592952002",
     "gh:databricks:8592928002",
     "gh:databricks:8592908002"
    ],
@@ -13641,20 +13641,20 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:brex:8735070002",
+   "id": "gh:brex:8783482002",
    "title": "Data Scientist II, Applied ML",
    "locations": [
-    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-    "San Francisco, California, United States"
+    "San Francisco, California, United States",
+    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil"
    ],
    "remote": null,
-   "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "apply_url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "apply_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Compensation The expected salary range for this role is $152,000 - $190,000 + equity. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Brex LLC is a wholly owned subsidiary of Capital One, N.A. Please be aware, job-seekers may be at r",
    "posted": "2026-08-21T03:09:34+00:00",
    "department": "Engineering",
-   "salary_min": null,
-   "salary_max": null,
+   "salary_min": 152000,
+   "salary_max": 190000,
    "place": "US",
    "score": 11,
    "band": "look",
@@ -13676,8 +13676,8 @@
    "company": "Brex",
    "sector": "fintech",
    "ids": [
-    "gh:brex:8735070002",
-    "gh:brex:8783482002"
+    "gh:brex:8783482002",
+    "gh:brex:8735070002"
    ],
    "first_seen": "2026-08-21T03:09:34+00:00",
    "is_new": false,
@@ -14348,15 +14348,15 @@
    "team": "quantitative research"
   },
   {
-   "id": "gh:janestreet:4276720002",
+   "id": "gh:janestreet:8576928002",
    "title": "Machine Learning Researcher",
    "locations": [
     "New York, New York, United States"
    ],
    "remote": null,
-   "url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
-   "apply_url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
-   "body": "About the position We\u2019re looking for smart and curious individuals to join our growing team and drive our ML work. On our Machine Learning team, you'll build the deep learning models that power our trading strategies, supported by our rapidly growing computing cluster with tens of thousands of high-end GPUs. Trading poses unusual challenges\u2014large models and nonstationary datasets in a competitive multi-agent environment\u2014that force us to search for novel techniques. At Jane Street, our researchers, engineers, and traders sit a few feet away from each other and work together to train models, architect systems, and run trading strategies. Depending on the day, we might be diving deep into market data, tuning hyperparameters, debugging distributed training performance, or studying how our model likes to trade in production. We\u2019ll rely on your in-depth knowledge of the machine learning landscape and understanding of a variety of approaches\u2014drawn from LLMs, image models, RL agents, recommendation systems, or classical ML methods\u2014to shape the future of ML at Jane Street. You\u2019ll train models for the next generation of our deep learning-based trading strategies, and build the fundamental understanding we need to tackle new markets and situations. You\u2019ll also be hiring new colleagues, attending conferences, and teaching techniques to teammates\u2014all of which we consider to be real and impactful parts of the job. About you If you\u2019ve never thought about a career in finance, you\u2019re in good company. Many of us were in the same position before working here. If you have a curious mind and a passion for solving interesting problems, we have a feeling you\u2019ll fit right in. There\u2019s no fixed set of skills we are looking for, but you should bring: Practical experience working on empirical ML problems An ability to apply logical and mathematical thinking to all kinds of problems Intellectual curiosity and excitement about state-of-the-art research across many ML problem domains Fluency with a versatile set of models and tricks The hands-on coding skills needed to rapidly implement and iterate on your ideas in Python and your favorite ML framework An eagerness to ask questions, admit mistakes, and learn new things If you're a recruiting agency and want to partner with us, please reach out to agency-partnerships@janestreet.com .",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
+   "apply_url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
+   "body": "About the Position We\u2019re looking for smart and curious individuals to join our growing team and drive our ML work. On our Machine Learning team, you'll build the deep learning models that power our trading strategies, supported by our rapidly growing computing cluster with tens of thousands of high-end GPUs. Trading poses unusual challenges\u2014large models and nonstationary datasets in a competitive multi-agent environment\u2014that force us to search for novel techniques. At Jane Street, our researchers, engineers, and traders sit a few feet away from each other and work together to train models, architect systems, and run trading strategies. Depending on the day, we might be diving deep into market data, tuning hyperparameters, debugging distributed training performance, or studying how our model likes to trade in production. We\u2019ll rely on your in-depth knowledge of the machine learning landscape and understanding of a variety of approaches\u2014drawn from LLMs, image models, RL agents, recommendation systems, or classical ML methods\u2014to shape the future of ML at Jane Street. You\u2019ll train models for the next generation of our deep learning-based trading strategies, and build the fundamental understanding we need to tackle new markets and situations. You\u2019ll also be hiring new colleagues, attending conferences, and teaching techniques to teammates\u2014all of which we consider to be real and impactful parts of the job. About You If you\u2019ve never thought about a career in finance, you\u2019re in good company. Many of us were in the same position before working here. If you have a curious mind and a passion for solving interesting problems, we have a feeling you\u2019ll fit right in. There\u2019s no fixed set of skills we are looking for, but you should bring: Practical experience working on empirical ML problems The ability to apply logical and mathematical thinking to all kinds of problems Intellectual curiosity and excitement about state-of-the-art research across many ML problem domains Fluency with a versatile set of models and tricks The hands-on coding skills needed to rapidly implement and iterate on your ideas, in Python and your favorite ML framework An eagerness to ask questions, admit mistakes, and learn new things If you\u2019d like to learn more, you can read about our interview process and meet some of the team . If you're a recruiting agency and want to partner with us, please reach out to agency-partnerships@janestreet.com.",
    "posted": "2019-05-02T20:55:45+00:00",
    "department": "Machine Learning",
    "salary_min": null,
@@ -14378,8 +14378,8 @@
    "company": "Jane Street",
    "sector": "investing",
    "ids": [
-    "gh:janestreet:4276720002",
-    "gh:janestreet:8576928002"
+    "gh:janestreet:8576928002",
+    "gh:janestreet:4276720002"
    ],
    "first_seen": "2019-05-02T20:55:45+00:00",
    "is_new": false,
