@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T21:21:10+00:00",
+ "generated_at": "2026-12-27T03:26:26+00:00",
  "boards": 79,
  "boards_ok": 79,
- "postings_scanned": 9758,
+ "postings_scanned": 9757,
  "errors": [],
  "companies": [
   {
@@ -10137,14 +10137,14 @@
    "id": "gh:databricks:8592942002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
    "locations": [
-    "Central - United States",
+    "Boston, Massachusetts",
     "Remote - California",
-    "Washington, D.C.",
     "Charlotte, North Carolina",
-    "New York City, New York",
+    "Washington, D.C.",
     "Philadelphia, Pennsylvania",
     "Chicago, Illinois",
-    "Boston, Massachusetts",
+    "Central - United States",
+    "New York City, New York",
     "Dallas, Texas",
     "Atlanta, Georgia"
    ],
@@ -10177,13 +10177,13 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8438791002",
-    "gh:databricks:8592952002",
+    "gh:databricks:8592937002",
     "gh:databricks:8592951002",
-    "gh:databricks:8592942002",
+    "gh:databricks:8592952002",
     "gh:databricks:8592939002",
     "gh:databricks:8592938002",
-    "gh:databricks:8592937002",
+    "gh:databricks:8438791002",
+    "gh:databricks:8592942002",
     "gh:databricks:8592928002",
     "gh:databricks:8592908002"
    ],
@@ -10195,9 +10195,9 @@
    "id": "gh:databricks:8341313002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
    "locations": [
-    "Boston, Massachusetts",
+    "New York City, New York",
     "Remote - Texas",
-    "New York City, New York"
+    "Boston, Massachusetts"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
@@ -10228,8 +10228,8 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8494154002",
-    "gh:databricks:8341313002"
+    "gh:databricks:8341313002",
+    "gh:databricks:8494154002"
    ],
    "first_seen": "2025-12-17T18:09:09+00:00",
    "is_new": false,
@@ -14061,14 +14061,14 @@
    "id": "gh:databricks:8823788002",
    "title": "Sr. Forward Deployed Engineer - Public Sector",
    "locations": [
-    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
+    "United States",
     "Remote - California",
-    "United States"
+    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
-   "body": "CSQ327R87 Please note: this role requires the eligibility to obtain an active Public Trust, Secret or Top Secret clearance. This role is part of the Professional Services team and requires 25% travel to customer sites as needed. As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs. Work with Engineering and Databricks Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues. Customer Immersion: Embed with customer teams, engaging with stakeholders from technical ICs to executives to deeply understand challenges and deliver impact. Reusable Assets & Scale: Contribute accelerators, frameworks, and best practices that scale impact across accounts and influence the Databricks product roadmap. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor\u2019s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience building production systems that combine data, AI, and applications, designed for reliability, security, and scale Ability to scope a loosely defined business problem with the customer and deliver against an agreed plan Demonstrated ability to collaborate closely with internal tea",
+   "body": "CSQ427R88 PLEASE NOTE: Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U.S. government secret clearance are required to access classified information. Candidates with an active Secret or higher clearance are strongly encouraged to apply. About Databricks At Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers, and customer obsessed, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started. The Role As a Sr. Forward Deployed Engineer (FDE), you will work with federal government customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. Please note: this role is hybrid and has a requirement to travel to customer locations 20-25% of the time The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Deliver Technical Components: Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs Cross-Collaborate: Work with Engineers and Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues Customer Immersion: Embed with customer teams, en",
    "posted": "2026-08-14T20:47:20+00:00",
    "department": "Professional Services Operations",
    "salary_min": 182000,
@@ -14078,6 +14078,7 @@
    "band": "look",
    "core": [
     "agents",
+    "pipelines",
     "stakeholders",
     "python",
     "snowflake/spark"
@@ -14085,16 +14086,16 @@
    "stretch": [
     "customer-facing AI"
    ],
-   "core_pts": 5,
+   "core_pts": 7,
    "stretch_pts": 4,
-   "years_required": 5,
+   "years_required": 6,
    "reach": false,
    "salary_flag": false,
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8823788002",
-    "gh:databricks:8657468002"
+    "gh:databricks:8657468002",
+    "gh:databricks:8823788002"
    ],
    "first_seen": "2026-08-14T20:47:20+00:00",
    "is_new": false,
