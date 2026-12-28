@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T03:54:03+00:00",
+ "generated_at": "2026-12-28T21:56:45+00:00",
  "boards": 79,
  "boards_ok": 79,
- "postings_scanned": 9757,
+ "postings_scanned": 9726,
  "errors": [],
  "companies": [
   {
@@ -622,7 +622,7 @@
    "sector": "investing",
    "ats": "greenhouse",
    "slug": "schonfeld",
-   "matches": 3,
+   "matches": 2,
    "keys": [
     "schonfeld",
     "schonfeld strategic advisors"
@@ -5383,51 +5383,6 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:schonfeld:8511406",
-   "title": "Data Analyst",
-   "locations": [
-    "New York, New York, United States",
-    "London, England, United Kingdom"
-   ],
-   "remote": null,
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511406",
-   "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511406",
-   "body": "About Investment Sciences Investment Sciences aims to be one of the industry\u2019s leading quantitative investment teams. Our mission is to understand investing more deeply and comprehensively than any other market participant. We build that understanding through disciplined scientific research, and by turning the firm\u2019s proprietary data into a sustainable informational edge. The Role We are hiring a Data Analyst to join the operations function of a growing systematic strategy build-out. The team researches and implements strategies across systematic fundamental, sector-specific alternative data, alpha capture, and statistical arbitrage. Operations provides the data, talent processes, analytics and business management that allow that research to scale. The role is based in New York or London and reports to the Chief Operating Officer (COO). What you\u2019ll do You will work across four operations areas: Data Strategy: support alpha capture initiatives; cultivate and capture data through internal and external partnerships and liaison across the firm; maintain the team\u2019s data catalogue and case studies. Edge Institutionalization: support talent acquisition, development, scouting and retention; help institutionalize the team\u2019s Edge creation processes; document research process and best-practice standards. Business Analytics: track OKR progress; provide visibility into process effectiveness; produce performance attribution analysis. Business Management: support communications, budgeting and cost management, IP protection and entitlements, data governance and access, legal, compliance and corporate governance, and business continuity. Across these areas, you will build the data pipelines, analyses and dashboards that researchers, portfolio managers and leadership rely on. You will also improve the tooling and processes that keep operations efficient as the team grows. What you\u2019ll bring What you need: 2\u20134 years of experience in a data-focused role within quantitative finance, such as at a hedge fund, asset manager, bank or alternative data provider. Bachelor\u2019s or Master\u2019s degree in a quantitative or technical field; ideally mathematics, statistics, physics, engineering or computer science. Expert-level Python for data analysis (pandas, NumPy, Polars or similar). Strong SQL and experience with large, messy datasets. Hands-on experience with financial and alternative datasets, including point-in-time data, data lineage and quality controls. Solid grounding in statistics, applied to performance attribution, KPI tracking and data quality assessment. Experience turning data into reporting and presentations for senior stakeholders, including in Excel and PowerPoint. Rigorous and detail-oriented, with a habit of documenting and validating assumptions. Clear communicator, able to coordinate across researchers, portfolio managers, leadership and external vendors. Organized and self-motivated, able to manage several workstreams at once. Discretion with confidential information and high ethical standards. We\u2019d love it if you had: Experience with BI tools such as Tableau, Power BI or Streamlit. Familiarity with data governance, IP protection or compliance processes in a regulated investment environment. Familiarity with systematic investment research workflows, such as alpha capture, signal evaluation and backtesting. Experience with data engineering tooling, such as Airflow, Spark, dbt, or cloud platforms (AWS, GCP, Snowflake). Who we are Schonfeld is a global m",
-   "posted": "2026-12-23T14:55:19+00:00",
-   "department": "Investment Sciences",
-   "salary_min": 80000,
-   "salary_max": 120000,
-   "place": "NYC",
-   "score": 18,
-   "band": "strong",
-   "core": [
-    "risk",
-    "data quality",
-    "pipelines",
-    "alt / vendor data",
-    "stakeholders",
-    "python",
-    "sql",
-    "snowflake/spark"
-   ],
-   "stretch": [
-    "alpha research"
-   ],
-   "core_pts": 14,
-   "stretch_pts": 2,
-   "years_required": 2,
-   "reach": false,
-   "salary_flag": true,
-   "company": "Schonfeld",
-   "sector": "investing",
-   "ids": [
-    "gh:schonfeld:8511406"
-   ],
-   "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": false,
-   "team": "data science"
-  },
-  {
    "id": "gh:snorkelai:6009489004",
    "title": "Research Scientist - Frontier Benchmarks",
    "locations": [
@@ -10137,16 +10092,16 @@
    "id": "gh:databricks:8592942002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
    "locations": [
-    "Philadelphia, Pennsylvania",
-    "Remote - California",
-    "Dallas, Texas",
-    "Washington, D.C.",
     "Boston, Massachusetts",
-    "Chicago, Illinois",
+    "Remote - California",
+    "Washington, D.C.",
     "Charlotte, North Carolina",
-    "New York City, New York",
+    "Dallas, Texas",
     "Central - United States",
-    "Atlanta, Georgia"
+    "New York City, New York",
+    "Chicago, Illinois",
+    "Atlanta, Georgia",
+    "Philadelphia, Pennsylvania"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
@@ -10177,15 +10132,15 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8592939002",
-    "gh:databricks:8592928002",
-    "gh:databricks:8592952002",
     "gh:databricks:8592937002",
-    "gh:databricks:8592938002",
+    "gh:databricks:8592952002",
     "gh:databricks:8592951002",
-    "gh:databricks:8592942002",
+    "gh:databricks:8592928002",
     "gh:databricks:8438791002",
-    "gh:databricks:8592908002"
+    "gh:databricks:8592942002",
+    "gh:databricks:8592938002",
+    "gh:databricks:8592908002",
+    "gh:databricks:8592939002"
    ],
    "first_seen": "2026-06-22T15:56:16+00:00",
    "is_new": false,
@@ -10195,9 +10150,9 @@
    "id": "gh:databricks:8341313002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
    "locations": [
-    "New York City, New York",
+    "Boston, Massachusetts",
     "Remote - Texas",
-    "Boston, Massachusetts"
+    "New York City, New York"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
@@ -10228,8 +10183,8 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8341313002",
-    "gh:databricks:8494154002"
+    "gh:databricks:8494154002",
+    "gh:databricks:8341313002"
    ],
    "first_seen": "2025-12-17T18:09:09+00:00",
    "is_new": false,
@@ -14827,7 +14782,7 @@
    "remote": null,
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4282118005",
    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4282118005",
-   "body": "Scale\u2019s Generative AI business unit is currently seeing historic levels of growth. As a Strategic Projects Lead (SPL), you will leading initiatives that will drive $XXM+ in new revenue for the business. This is a demanding role, and as an SPL, you should be prepared to wear many hats such as Operator, Product Manager and customer-facing Engagement Manager. The ideal SPL should have a strong entrepreneurial mindset, be comfortable getting into the weeds, and be excited about intense, impactful work that leads to an accelerated career progression. You will: Lead cross-functional projects with diverse stakeholders (Engineering + Ops + Go-to-Market) Partner with product and engineering teams to enhance products to fulfill needs of strategic customers and initiatives Own the execution of our data labeling operations for strategic projects Give regular progress updates to Scale\u2019s executive team Work on some of the most impactful problems at the company Ideally, you\u2019d have: Strong technical background (a degree in computer science is ideal, and at minimum the role requires the ability to do data analytics using SQL or Python). 2+ years of experience leading a team, developing product or operational processes, or as a SWE. Strong problem solving capabilities (experience working on operational challenges or as a consultant is a plus). Entrepreneurial experience and mindset - you are excited about building things from scratch Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You'll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend. Please reference the job posting's subtitle for where this position will be located. For pay transparency purposes, the base salary range for this full-time position in the locations of San Francisco, New York, Seattle is: $121,600 \u2014 $190,000 USD PLEASE NOTE: Our policy requires a 90-day waiting period before reconsidering candidates for the same role. This allows us to ensure a fair and thorough evaluation of all applicants. About Us: At Scale, our mission is to develop reliable AI systems for the world's most important decisions. Our products provide the high-quality data and full-stack technologies that power the world's leading models, and help enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst & Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. We are expanding our team to accelerate the development of AI appl",
+   "body": "Scale\u2019s Generative AI business unit is currently seeing historic levels of growth. As a Strategic Projects Lead (SPL), you will leading initiatives that will drive $XXM+ in new revenue for the business. This is a demanding role, and as an SPL, you should be prepared to wear many hats such as Operator, Product Manager and customer-facing Engagement Manager. The ideal SPL should have a strong entrepreneurial mindset, be comfortable getting into the weeds, and be excited about intense, impactful work that leads to an accelerated career progression. You will: Lead cross-functional projects with diverse stakeholders (Engineering + Ops + Go-to-Market) Partner with product and engineering teams to enhance products to fulfill needs of strategic customers and initiatives Own the execution of our data labeling operations for strategic projects Give regular progress updates to Scale\u2019s executive team Work on some of the most impactful problems at the company Ideally, you\u2019d have: Strong technical background (a degree in computer science is ideal, and at minimum the role requires the ability to do data analytics using SQL or Python). 2+ years of experience leading a team, developing product or operational processes, or as a SWE. Strong problem solving capabilities (experience working on operational challenges or as a consultant is a plus). Entrepreneurial experience and mindset - you are excited about building things from scratch Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You'll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend. USD $121,600 - $190,000 PLEASE NOTE: Our policy requires a 90-day waiting period before reconsidering candidates for the same role. This allows us to ensure a fair and thorough evaluation of all applicants. About Us: At Scale, our mission is to develop reliable AI systems for the world's most important decisions. Our products provide the high-quality data and full-stack technologies that power the world's leading models, and help enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst & Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. We are expanding our team to accelerate the development of AI applications. We believe that everyone should be able to bring their whole selves to work, which is why we are proud to be an inclusive and equal opportunity workplace. We are committed to equal employment opportunity regardles",
    "posted": "2023-06-13T22:12:59+00:00",
    "department": "Gen AI Operations",
    "salary_min": 121600,
