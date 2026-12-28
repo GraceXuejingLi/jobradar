@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T21:51:36+00:00",
+ "generated_at": "2026-12-28T03:54:03+00:00",
  "boards": 79,
  "boards_ok": 79,
- "postings_scanned": 9762,
+ "postings_scanned": 9757,
  "errors": [],
  "companies": [
   {
@@ -10137,16 +10137,16 @@
    "id": "gh:databricks:8592942002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
    "locations": [
-    "Washington, D.C.",
+    "Philadelphia, Pennsylvania",
     "Remote - California",
-    "Boston, Massachusetts",
-    "New York City, New York",
-    "Atlanta, Georgia",
     "Dallas, Texas",
-    "Central - United States",
-    "Charlotte, North Carolina",
+    "Washington, D.C.",
+    "Boston, Massachusetts",
     "Chicago, Illinois",
-    "Philadelphia, Pennsylvania"
+    "Charlotte, North Carolina",
+    "New York City, New York",
+    "Central - United States",
+    "Atlanta, Georgia"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
@@ -10177,15 +10177,15 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
+    "gh:databricks:8592939002",
+    "gh:databricks:8592928002",
     "gh:databricks:8592952002",
     "gh:databricks:8592937002",
-    "gh:databricks:8592942002",
-    "gh:databricks:8592908002",
-    "gh:databricks:8592928002",
-    "gh:databricks:8438791002",
-    "gh:databricks:8592951002",
     "gh:databricks:8592938002",
-    "gh:databricks:8592939002"
+    "gh:databricks:8592951002",
+    "gh:databricks:8592942002",
+    "gh:databricks:8438791002",
+    "gh:databricks:8592908002"
    ],
    "first_seen": "2026-06-22T15:56:16+00:00",
    "is_new": false,
@@ -10195,9 +10195,9 @@
    "id": "gh:databricks:8341313002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
    "locations": [
-    "Boston, Massachusetts",
+    "New York City, New York",
     "Remote - Texas",
-    "New York City, New York"
+    "Boston, Massachusetts"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
@@ -10228,8 +10228,8 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8494154002",
-    "gh:databricks:8341313002"
+    "gh:databricks:8341313002",
+    "gh:databricks:8494154002"
    ],
    "first_seen": "2025-12-17T18:09:09+00:00",
    "is_new": false,
