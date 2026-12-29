@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T16:06:02+00:00",
+ "generated_at": "2026-12-29T23:37:14+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20731,
- "new_this_run": 20,
- "last_new_at": "2026-12-29T16:06:02+00:00",
- "posted_7d": 637,
- "matched_7d": 11,
+ "postings_scanned": 20733,
+ "new_this_run": 2,
+ "last_new_at": "2026-12-29T23:37:14+00:00",
+ "posted_7d": 500,
+ "matched_7d": 7,
  "errors": [
   {
    "company": "Adobe",
@@ -104,7 +104,7 @@
    "sector": "ai",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/alphasense",
-   "matches": 1,
+   "matches": 2,
    "keys": [
     "alphasense"
    ]
@@ -814,7 +814,7 @@
    "sector": "fintech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/alloy",
-   "matches": 1,
+   "matches": 0,
    "keys": [
     "alloy"
    ]
@@ -1526,7 +1526,7 @@
    "sector": "startup",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/databricks",
-   "matches": 16,
+   "matches": 14,
    "keys": [
     "databricks"
    ]
@@ -1666,7 +1666,7 @@
    "sector": "tech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/airbnb",
-   "matches": 8,
+   "matches": 6,
    "keys": [
     "airbnb"
    ]
@@ -1746,7 +1746,7 @@
    "sector": "tech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/faire",
-   "matches": 8,
+   "matches": 9,
    "keys": [
     "faire"
    ]
@@ -2318,7 +2318,7 @@
    "sector": "investing",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/point72",
-   "matches": 17,
+   "matches": 16,
    "keys": [
     "cubist systematic strategies",
     "point72"
@@ -5850,46 +5850,44 @@
    "team": "data science"
   },
   {
-   "id": "gh:airbnb:8411254",
-   "title": "Senior Machine Learning Engineer, Assistance Foundations",
+   "id": "ab:baseten:7dd86198-2132-4620-8c8d-af3dbcdb86e3",
+   "title": "Base Labs Foundation Post-Training Research Scientist",
    "locations": [
-    "United States"
+    "San Francisco"
    ],
-   "remote": null,
-   "url": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
-   "apply_url": "https://careers.airbnb.com/positions/8411254?gh_jid=8411254",
-   "body": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: The Assistance Engineering team builds world-class tools for Airbnb's global network of support agents, so guests and hosts get a great experience 24/7, 365 days a year. Airbnb's operational staff must scale with our user base, and we own the entire tech stack behind their success. Within Assistance Engineering, Assistance Foundations builds the shared platforms that support runs on: case management, the agent workspace, quality and coaching systems, money tooling, data services, agent routing, provisioning and training, and reliability. We are forming a dedicated Machine Learning Engineering group so that intelligence is built once on this foundation and reused across support, rather than rebuilt by each team. You will be one of its founding engineers. Some of what we are building and shipping: LLM-based quality evaluation that scores support cases against the quality standard, at scale AI coaching that turns quality evidence into coaching plans for team leads Simulation environments that train agents on realistic support scenarios Natural language search and chat tools that help agents and supervisors find answers faster The Difference You Will Make: As a Senior Machine Learning Engineer, you will design, build, and operate the LLM-based and agentic systems behind quality, coaching, case intelligence, and decision support for agents. The work spans prompt design, retrieval, fine-tuning, agent orchestration, dataset engineering, and evaluation. This is a product-building role: you will take systems from first experiment to production and own how they perform for real users. A Typical Day: Design, build, and ship LLM-based and agentic systems, from technical design through implementation, experimentation, and deployment. Build offline and online evaluation (human-labeled sets, LLM-as-judge, A/B tests) so that quality is measured, not assumed. Curate and engineer the datasets that prompts, fine-tuned models, and evaluations depend on. Turn one-off models and prompts into shared components that other Foundations teams can adopt. Collaborate with product, design, engineering, data science, and support operations and quality teams to find high-impact problems and quantify results. Participate in design and code reviews, and mentor other engineers. Your Expertise: 5+ years of industry experience building and shipping applied machine learning, or a PhD in a related field plus 2+ years in industry Recent, hands-on experience building LLM-based systems that shipped to production Expertise in designing and iterating on prompts, fine-tuning, and LLM evaluation Expertise in RAG patterns, memory, tool use, and agent planning Experience integrating LLMs with APIs, vector databases, and orchestration frameworks A solid foundation in machine learning: modeling, evaluation design, experimentation, and A/B testing A track record of shipping AI products used by real users, not only research prototypes or offline models Strong programming (Python, Java, or Kotlin) and the engineering skills to productionize your own work: model serving, monitoring, data pipelines, and saf",
-   "posted": "2026-11-23T20:18:00+00:00",
-   "department": "Engineering",
-   "salary_min": 196000,
-   "salary_max": 227000,
-   "place": "US",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3",
+   "apply_url": "https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3/application",
+   "body": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in \u2013 from controls designed to protect data and secure workloads to setting boundaries for agents \u2013 Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors. ABOUT BASE LABS Base Labs is Baseten\u2019s research lab, working to advance and democratize open-source intelligence. We publish our research, methods, and results so others can inspect, reproduce, and build on them. Baseten\u2019s training and inference infrastructure gives us a place to test ideas at scale, while our work with companies deploying models keeps us close to the problems those models need to solve. THE ROLE Models learn from the environments we give them. If a reward is easier to exploit than a task is to solve, a model can learn the shortcut. If a task measures the wrong capability, a higher score tells us little about progress. Building good environments requires decisions about what to teach, how to measure it, and how to establish whether it transfers. As a Research Scientist at Base Labs specializing in RL environments, you will create open environments and study how models learn from them. You will design tasks and rewards, develop methods for generating and calibrating environments at scale, and run the training experiments needed to understand their effects. There is substantial reinforcement learning research in this work. We want to understand how task diversity affects generalization, how curricula should change as models improve, and which reward structures produce reliable learning. Your findings will inform both the environments we release and the broader lab\u2019s training research. RESPONSIBILITIES - Identify capabilities and failure modes worth studying, informed by real model use. These may include software development, tool use, scientific reasoning, and following complex instructions. - Design task distributions, interactions, rewards, and verifiers together. Establish that tasks are solvable and that success depends on the intended capability. Investigate shortcuts, ambiguous instructions, and weaknesses in grading. - Build methods that scale environment creation without weakening the quality standard. Study how to generate diverse tasks, calibrate difficulty, and detect defects before they spread through a large training pool. - Run RL experiments to measure learning and transfer. Compare curricula, task mixtures, and reward designs; investigate failed runs and unexpected behavior; test whether improvements hold on unseen tasks. - Develop evaluation methods that distinguish capability differences from sampling noise, grader errors, or artifacts of the agent\u2019s tools and execution setup. Preserve the evidence needed to reproduce and challenge your conclusions. - Work with safety researchers on environments that reveal reward hacking and misalignment, and test ways to teach more reliable behavior. - Release environments, datasets, training recipes, and research findings that other teams can use. Make their assumptions, limitations, and ",
+   "posted": "2026-11-20T23:51:36+00:00",
+   "department": "Post-Training",
+   "salary_min": 210000,
+   "salary_max": 285000,
+   "place": "Remote US",
    "score": 25,
-   "band": "strong",
+   "band": "stretch",
    "core": [
-    "payments",
     "LLM work",
-    "agents",
-    "RAG",
-    "NLP",
-    "pipelines",
-    "python"
+    "agents"
    ],
    "stretch": [
     "experimentation",
-    "evals"
+    "post-training",
+    "synthetic data",
+    "evals",
+    "model quality"
    ],
-   "core_pts": 18,
-   "stretch_pts": 7,
-   "years_required": 2,
+   "core_pts": 6,
+   "stretch_pts": 19,
+   "years_required": null,
    "reach": false,
    "salary_flag": false,
-   "company": "Airbnb",
-   "sector": "tech",
+   "company": "Baseten",
+   "sector": "ai",
    "ids": [
-    "gh:airbnb:8411254"
+    "ab:baseten:7dd86198-2132-4620-8c8d-af3dbcdb86e3"
    ],
-   "first_seen": "2026-11-23T20:18:00+00:00",
+   "first_seen": "2026-11-20T23:51:36+00:00",
    "is_new": false,
    "team": "machine learning"
   },
@@ -7594,48 +7592,6 @@
    "first_seen": "2026-10-19T01:24:02+00:00",
    "is_new": false,
    "team": "data science"
-  },
-  {
-   "id": "gh:point72:8939660002",
-   "title": "Post-Training Research Scientist - Forecasting and Reasoning",
-   "locations": [
-    "New York",
-    "New York, New York, United States"
-   ],
-   "remote": null,
-   "url": "https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002",
-   "apply_url": "https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002",
-   "body": "POST-TRAINING RESEARCH SCIENTIST - FORECASTING AND REASONING We develop and use LLMs for forecasting and decision-making in financial markets. Our research combines structured time series, unstructured information, and computational tools to study how models acquire useful evidence, make calibrated predictions, and revise their beliefs as new information arrives. We rely on proprietary datasets, domain expertise, and real investment applications to evaluate these capabilities. We deal with rich, challenging, noisy, non-stationary data. Our work focuses on advances in training environments, reward design, policy optimization, post-training and evaluation. WHAT YOU'LL DO We are looking for an exceptional post-training research scientist to develop methodologies across environment and state construction, data generation and mixing, training, and evaluation. Working closely with other researchers, you will help shape the research agenda and translate successful methods into production. Specifically, you will: Develop post-training methods for forecasting and reasoning. Design and execute supervised fine-tuning, reinforcement learning, on-policy distillation, and related methods to improve accuracy and calibration. Build environments and task distributions. Construct point-in-time environments combining historical observations, documents, prior predictions, and tools. Define tasks that require information gathering, belief updating, and forecasting across multiple horizons. Develop reward modeling and credit assignment methods, combining verifiable intermediate outcomes, expert supervision, preference data, and delayed feedback. Build efficient, reliable training systems. Collaborate with engineers to develop synchronous and asynchronous learning pipelines on multi-node GPU clusters. Establish rigorous evaluations that measure forecasting accuracy, uncertainty calibration, reasoning quality, robustness, and downstream utility. Design temporal holdouts and controlled ablations that distinguish generalization from leakage, distribution shifts, and evaluator noise. Productionize research. Collaborate with quantitative researchers to identify valuable model capabilities and deploy successful methods into reliable production systems. WHAT'S REQUIRED Bachelor\u2019s degree or higher in a quantitative or technical discipline, or equivalent practical experience developing advanced learning systems. Demonstrated expertise in large language model (LLM) post-training, reinforcement learning, environment design, or preference learning. Experience working in non-fully verifiable domains is preferred. Hands-on experience with distributed GPU training, including performance optimization, numerical stability, checkpointing, and reproducibility. Strong implementation skills in Python and PyTorch or JAX for research and production model training. Experience using distributed training and inference frameworks, including FSDP, DeepSpeed, SGLang, Megatron, verl, or Slime. Ability to design rigorous evaluations for forecasting accuracy, calibration, reasoning quality, robustness, temporal holdouts, and leakage detection. Experience with probabilistic forecasting, time-series modeling, asynchronous reinforcement learning (RL), tool-using agents, or production post-training systems from academic research, frontier AI labs, or teams developing advanced learning systems. Commitment to the highest ethical standards. WE TAKE CARE OF OUR PEOPLE We invest in our people, their",
-   "posted": "2026-11-12T16:56:34+00:00",
-   "department": "Quant Management",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 24,
-   "band": "strong",
-   "core": [
-    "LLM work",
-    "agents",
-    "unstructured text",
-    "python"
-   ],
-   "stretch": [
-    "post-training",
-    "time series"
-   ],
-   "core_pts": 12,
-   "stretch_pts": 10,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Point72",
-   "sector": "investing",
-   "ids": [
-    "gh:point72:8939660002"
-   ],
-   "first_seen": "2026-11-12T16:56:34+00:00",
-   "is_new": false,
-   "team": "machine learning"
   },
   {
    "id": "ab:reflectionai:075f746b-df26-4738-a44a-82e6d1d615dc",
@@ -10141,7 +10097,7 @@
    "remote": null,
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6260926004?gh_jid=6260926004",
    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6260926004?gh_jid=6260926004",
-   "body": "About Snorkel Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes. Excited to help us redefine how AI is built? Apply to be the newest Snorkeler! About Open Benchmarks Grants Open Benchmarks Grants is Snorkel\u2019s $30M commitment to fund and support researchers and independent builders developing new AI evaluations. We support the teams behind Terminal-Bench, OSWorld 2.0, and Senior SWE-bench, and run a Research Fellows program for PhD students and postdocs. The program funds work in areas including physical AI, scientific discovery, cybersecurity, safety, and alignment, and helps teams test and strengthen their benchmarks before and after public release. About the Role Snorkel AI is hiring researchers to support the Open Benchmarks Red Team program. Frontier AI benchmarks can contain grading failures, exploitable shortcuts, and task errors that make results unreliable. We\u2019re looking for a Research Scientist / Research Engineer to identify benchmark weaknesses, help develop and validate fixes, and create reusable methods to improve benchmark quality across tasks and datasets. This is a hands-on research role combining AI evaluation, adversarial testing, practical benchmark repairs, and close collaboration with benchmark authors. You'll share findings with benchmark authors, work together on fixes, and help get improved benchmark versions adopted. What You'll Do Red-team frontier benchmarks: Identify and reproduce issues such as reward hacking, grader failures, task ambiguity, shortcuts, and environment vulnerabilities. Develop benchmark repairs: Propose next steps for validated issues, implement selected fixes with benchmark authors, and verify fixes without breaking valid solutions. Develop reusable methods: Reuse existing tools where possible and develop new checks to detect recurring benchmark weaknesses. Collaborate with benchmark authors: Review findings with benchmark authors before publication, collaborate on repairs, and support official improved releases. Drive research impact: Contribute to technical reports, open-source tools, publications, and new approaches to benchmark evaluation and improvement. What We're Looking For Strong research or engineering background in machine learning, LLMs, AI agents, and evaluation. Strong Python programming skills and experience building, running, and debugging AI agents or evaluation systems. Ability to identify weaknesses in existing evaluation methods, develop new approaches, and rigorously test whether they work. Experience designing rigorous experiments, analyzing model behavior, and investigating unexpected failures. Familiarity with LLM/agent benchmarks, evaluation frameworks, or automated grading systems. Experience independently driving research and engineering projects from problem identification through implementation and validation. Strong communication and collaboration skills. Nice to Have Experience with adversarial testing, red teaming, reward hacking, or specification gaming. Experience developing or evaluating benchmarks for coding agents, computer use, professional workflows, etc. Familiarity with RL environment",
+   "body": "About Snorkel Snorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes. Excited to help us redefine how AI is built? Apply to be the newest Snorkeler! About Open Benchmarks Grants Open Benchmarks Grants is Snorkel\u2019s $30M commitment to fund and support researchers and independent builders developing new AI evaluations. We support the teams behind Terminal-Bench, OSWorld 2.0, and Senior SWE-bench, and run a Research Fellows program for PhD students and postdocs. The program funds work in areas including physical AI, scientific discovery, cybersecurity, safety, and alignment, and helps teams test and strengthen their benchmarks before and after public release. About the Role Snorkel AI is hiring researchers to support the Open Benchmarks Red Team program. Frontier AI benchmarks can contain grading failures, exploitable shortcuts, and task errors that make results unreliable. We\u2019re looking for a Research Scientist / Research Engineer to identify benchmark weaknesses, help develop and validate fixes, and create reusable methods to improve benchmark quality across tasks and datasets. This is a hands-on research role combining AI evaluation, adversarial testing, practical benchmark repairs, and close collaboration with benchmark authors. You'll share findings with benchmark authors, work together on fixes, and help get improved benchmark versions adopted. What You'll Do Red-team frontier benchmarks: Identify and reproduce issues such as reward hacking, grader failures, task ambiguity, shortcuts, and environment vulnerabilities. Develop benchmark repairs: Propose next steps for validated issues, implement selected fixes with benchmark authors, and verify fixes without breaking valid solutions. Develop reusable methods: Reuse existing tools where possible and develop new checks to detect recurring benchmark weaknesses. Collaborate with benchmark authors: Review findings with benchmark authors before publication, collaborate on repairs, and support official improved releases. Drive research impact: Contribute to technical reports, open-source tools, publications, and new approaches to benchmark evaluation and improvement. What We're Looking For PhD in a relevant field with 2+ years of post-PhD research or industry experience, or MS with 4+ years of post-PhD research or industry experience Strong research or engineering background in machine learning, LLMs, AI agents, and evaluation. Strong Python programming skills and experience building, running, and debugging AI agents or evaluation systems. Ability to identify weaknesses in existing evaluation methods, develop new approaches, and rigorously test whether they work. Experience designing rigorous experiments, analyzing model behavior, and investigating unexpected failures. Familiarity with LLM/agent benchmarks, evaluation frameworks, or automated grading systems. Experience independently driving research and engineering projects from problem identification through implementation and validation. Strong communication and collaboration skills. Nice to Have Experience with adversarial testing, red teaming, reward hacking, or specification g",
    "posted": "2026-11-13T19:06:47+00:00",
    "department": "316 - Research",
    "salary_min": 200000,
@@ -10162,7 +10118,7 @@
    ],
    "core_pts": 5,
    "stretch_pts": 15,
-   "years_required": null,
+   "years_required": 2,
    "reach": false,
    "salary_flag": false,
    "company": "Snorkel AI",
@@ -10846,49 +10802,6 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:airbnb:7826337",
-   "title": "Machine Learning Engineer, Assistance Engineering",
-   "locations": [
-    "Remote-USA",
-    "California, United States"
-   ],
-   "remote": null,
-   "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
-   "apply_url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
-   "body": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: Machine Learning and Artificial Intelligence are at the heart of the Airbnb product. From Trust to Payments, and from Customer Service to Marketing we rely on ML to ensure that guests and hosts have the best possible experience with Airbnb. The Core ML team in Assistance Engineering is the team responsible for adopting the Agentic AI technologies to enable an intelligent, scalable and exceptional customer service experience. We are responsible for developing the Chat AI assistant, Voice AI Assistant and more! The team is constantly exploring the SOTA Agentic architecture, develops and enhances various AI models, ML services and leverages tools including SFT, Reinforcement learning, Distillation, RAG/Search, LLM evaluation and testing automation, feedback-based learning and guardrail for a wide range of applications in Airbnb. The Difference You Will Make: We believe our current customer experiences in these domains are only scratching the surface of the innovations that are possible, and that science is at the heart of delivering a step-function change for our Guest and and Host on Airbnb. You will build and leverage cutting edge AI technologies to transform Airbnb\u2019s customer service by delivering personalized, easy-to-use and proactive customer service experience. Many of the initiatives you\u2019ll tackle are in their early conceptual stages. You will have the opportunity to shape these ideas from inception to production, turning visionary concepts into impactful realities. A Typical Day: Champion the development of novel ML systems, product integrations, and performance optimizations to solve real-world problems Work cross-functionally with product, design, and other engineering counterparts to design and build efficient AI solutions for Airbnb CS products Learn and share the latest AI/ML technologies with the team. Your Expertise: PhD or Master's degree w/ 3+ YOE in Computer Science, Machine Learning, Artificial Intelligence, or a related technical field \u2014 or equivalent industry experience Hands-on expertise in LLM, including pretraining, fine-tuning (SFT, RLHF, GRPO), prompt engineering, RAG architectures, and LLM evaluation frameworks Experience building Agentic AI systems \u2014 including multi-agent orchestration, tool-use, planning, memory, and autonomous reasoning pipelines (e.g., ReAct, LangGraph, AutoGen, or similar) Experience of shipping production-grade ML/AI systems at scale, with deep understanding of ML infrastructure, model serving, and MLOps best practices Excellent communication skills with the ability to collaborate effectively across Engineering, Product, and Design organizations Your Location: This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list. If your position is ",
-   "posted": "2026-04-20T23:45:42+00:00",
-   "department": "Engineering",
-   "salary_min": 162000,
-   "salary_max": 186000,
-   "place": "Remote US",
-   "score": 20,
-   "band": "strong",
-   "core": [
-    "payments",
-    "LLM work",
-    "agents",
-    "RAG",
-    "stakeholders"
-   ],
-   "stretch": [
-    "post-training",
-    "evals"
-   ],
-   "core_pts": 13,
-   "stretch_pts": 7,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Airbnb",
-   "sector": "tech",
-   "ids": [
-    "gh:airbnb:7826337"
-   ],
-   "first_seen": "2026-04-20T23:45:42+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
    "id": "gh:airbnb:8301515",
    "title": "Senior Data Scientist, People Analytics & Research",
    "locations": [
@@ -11065,9 +10978,9 @@
    "id": "gh:block:5434325008",
    "title": "Senior Analytics Engineer, AI & DX Analytics",
    "locations": [
-    "Bay Area, CA, United States of America",
+    "New York, NY, United States of America",
     "US - NH - Remote",
-    "New York, NY, United States of America"
+    "Bay Area, CA, United States of America"
    ],
    "remote": null,
    "url": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
@@ -11101,8 +11014,8 @@
    "company": "Block",
    "sector": "fintech",
    "ids": [
-    "gh:block:5424561008",
-    "gh:block:5434325008"
+    "gh:block:5434325008",
+    "gh:block:5424561008"
    ],
    "first_seen": "2026-09-17T16:08:50+00:00",
    "is_new": false,
@@ -11965,20 +11878,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5318860007",
+   "id": "gh:andurilindustries:5318858007",
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
+    "Waltham, Massachusetts, United States",
+    "Broomfield, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril\u2019s Battlespace Awareness Command and Control Software team solves complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Our Research Scientists develop state-of-the-art algorithms and software that address scientific problems with real-world applications. Operating in small, innovative teams, we push the boundaries of what\u2019s possible to deliver advanced technologies with mission-critical applications. Our commitment doesn\u2019t end with a journal paper, conference paper, or proof-of-concept experiment. Our work is complete when our technology has been deployed in mission-critical systems and our customers in government and industry are successful. That work spans cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d We are seeking talented \u201cmagicians\u201d to join our common struggle of expanding the boundary of what\u2019s possible. ABOUT THE JOB We are looking for a Machine Learning Research Scientist to join our Battlespace Awareness team and help develop ML and AI capabilities for our software. You will combine statistical rigor with solid engineering to build real-time models that make reliable predictions under uncertainty and whose behavior people can understand and trust, taking your work from prototype through deployment in a collaborative and fast-paced engineering environment. WHAT YOU\u2019LL DO Implement and evaluate real-time ML models that quantify their own uncertainty and are understandable to the people who rely on them. Develop methods that learn from limited, noisy, or simulated data and generalize to new conditions. Evaluate model quality, including calibration, robustness, and regression testing. Use high-fidelity simulation and flexible compute clusters to measure model quality and the benefit of our technology. Apply anom",
    "posted": "2026-12-07T18:52:40+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 144000,
-   "salary_max": 192000,
+   "salary_min": 167000,
+   "salary_max": 222000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -12003,8 +11916,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5318860007",
-    "gh:andurilindustries:5318858007"
+    "gh:andurilindustries:5318858007",
+    "gh:andurilindustries:5318860007"
    ],
    "first_seen": "2026-12-07T18:52:40+00:00",
    "is_new": false,
@@ -12180,47 +12093,6 @@
     "gh:anthropic:5066977008"
    ],
    "first_seen": "2026-01-14T04:54:46+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
-   "id": "ab:baseten:7dd86198-2132-4620-8c8d-af3dbcdb86e3",
-   "title": "Base Labs Research Scientist - RL Environments",
-   "locations": [
-    "San Francisco"
-   ],
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3",
-   "apply_url": "https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3/application",
-   "body": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in \u2013 from controls designed to protect data and secure workloads to setting boundaries for agents \u2013 Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors. ABOUT BASE LABS Base Labs is Baseten\u2019s research lab, working to advance and democratize open-source intelligence. We publish our research, methods, and results so others can inspect, reproduce, and build on them. Baseten\u2019s training and inference infrastructure gives us a place to test ideas at scale, while our work with companies deploying models keeps us close to the problems those models need to solve. THE ROLE Models learn from the environments we give them. If a reward is easier to exploit than a task is to solve, a model can learn the shortcut. If a task measures the wrong capability, a higher score tells us little about progress. Building good environments requires decisions about what to teach, how to measure it, and how to establish whether it transfers. As a Research Scientist at Base Labs specializing in RL environments, you will create open environments and study how models learn from them. You will design tasks and rewards, develop methods for generating and calibrating environments at scale, and run the training experiments needed to understand their effects. There is substantial reinforcement learning research in this work. We want to understand how task diversity affects generalization, how curricula should change as models improve, and which reward structures produce reliable learning. Your findings will inform both the environments we release and the broader lab\u2019s training research. RESPONSIBILITIES - Identify capabilities and failure modes worth studying, informed by real model use. These may include software development, tool use, scientific reasoning, and following complex instructions. - Design task distributions, interactions, rewards, and verifiers together. Establish that tasks are solvable and that success depends on the intended capability. Investigate shortcuts, ambiguous instructions, and weaknesses in grading. - Build methods that scale environment creation without weakening the quality standard. Study how to generate diverse tasks, calibrate difficulty, and detect defects before they spread through a large training pool. - Run RL experiments to measure learning and transfer. Compare curricula, task mixtures, and reward designs; investigate failed runs and unexpected behavior; test whether improvements hold on unseen tasks. - Develop evaluation methods that distinguish capability differences from sampling noise, grader errors, or artifacts of the agent\u2019s tools and execution setup. Preserve the evidence needed to reproduce and challenge your conclusions. - Work with safety researchers on environments that reveal reward hacking and misalignment, and test ways to teach more reliable behavior. - Release environments, datasets, training recipes, and research findings that other teams can use. Make their assumptions, limitations, and ",
-   "posted": "2026-11-20T23:51:36+00:00",
-   "department": "Post-Training",
-   "salary_min": 210000,
-   "salary_max": 285000,
-   "place": "Remote US",
-   "score": 19,
-   "band": "stretch",
-   "core": [
-    "LLM work",
-    "agents"
-   ],
-   "stretch": [
-    "experimentation",
-    "synthetic data",
-    "evals",
-    "model quality"
-   ],
-   "core_pts": 6,
-   "stretch_pts": 13,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Baseten",
-   "sector": "ai",
-   "ids": [
-    "ab:baseten:7dd86198-2132-4620-8c8d-af3dbcdb86e3"
-   ],
-   "first_seen": "2026-11-20T23:51:36+00:00",
    "is_new": false,
    "team": "machine learning"
   },
@@ -13438,7 +13310,7 @@
     "gh:anthropic:5498585008"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -14709,7 +14581,7 @@
     "ab:openai:e1cc86e5-b56c-49c0-a4a6-8cf766c27281"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -14831,7 +14703,7 @@
     "ab:openai:99d92063-fe22-45ba-a5a1-1cca05b9ab88"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -15985,50 +15857,6 @@
    "team": "data science"
   },
   {
-   "id": "gh:databricks:8933544002",
-   "title": "Applied AI Architect",
-   "locations": [
-    "United States",
-    "Remote - Arizona"
-   ],
-   "remote": null,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002",
-   "body": "FEQ427R382 As an Applied AI Architect, you will lead the advanced AI/ML technical strategy for your customers \u2014 owning complex architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers\u2019 data and AI strategy. You are further developing a technical specialization and are recognized within the Field Engineering team for depth in the specific domain. This position can be remote. The Impact You Will Have Own the end-to-end AI/ML technical strategy for your accounts, from discovery through production deployment and consumption growth Lead complex architecture discussions \u2014 designing scalable, production-grade solutions spanning AI/ML, including Retrieval-Augmented Generation (RAG), tool calling, multi-agent orchestration, guardrails, AI evaluation, and observability systems Serve as a trusted technical advisor to customer architects, engineering leads, and Directors Drive technical wins in competitive scenarios by demonstrating Databricks\u2019 differentiation through custom-built solutions Develop and declare an emerging technical specialization (archetype) \u2014 becoming a go-to resource for your team in that domain Orchestrate cross-functional resources (DSAs, SAs, Partners) to deliver comprehensive solutions for complex customer needs Influence product direction by providing structured feedback on customer requirements and competitive gaps What We Look For 6+ years in solutions architecture, technical pre-sales, or a senior hands-on technical role in the following areas: ML Engineering: Building and maintaining cloud infrastructure (AWS, Azure, or GCP) supporting production ML applications and drift monitoring AI Engineering: Working with LLMs and agentic systems, including vector databases, fine-tuning, AI guardrails, and frameworks like LangChain, Hugging Face, or OpenAI APIs Strong coding proficiency in Python and SQL \u2014 you must demonstrate live coding, debugging, and solution-building skills Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations) Proven ability to lead architecture discussions with senior technical stakeholders \u2014 whiteboarding, design reviews, and trade-off analysis Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations Track record of driving platform adoption and consumption growth within accounts Excellent communication skills \u2014 able to translate complex architectures into business value for both technical and executive audiences Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience) Willingness to travel up to 30% as needed Nice to Have Databricks certifications (Data Engineer, ML, Platform) Experience with competitive platforms (Snowflake, AWS native services, Azure Synapse) \u2014 understanding the landscape you'll position against Background in a data/AI company or cloud provider Industry domain expertise (Financial Services, Healthcare, Retail, Media, etc.) Pay Range Tr",
-   "posted": "2026-11-06T17:57:55+00:00",
-   "department": "Field Engineering - FE Direct Regulated",
-   "salary_min": 180000,
-   "salary_max": 247500,
-   "place": "Remote US",
-   "score": 17,
-   "band": "look",
-   "core": [
-    "LLM work",
-    "agents",
-    "RAG",
-    "stakeholders",
-    "python",
-    "sql",
-    "snowflake/spark"
-   ],
-   "stretch": [
-    "evals"
-   ],
-   "core_pts": 13,
-   "stretch_pts": 4,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Databricks",
-   "sector": "startup",
-   "ids": [
-    "gh:databricks:8933544002"
-   ],
-   "first_seen": "2026-11-06T17:57:55+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
    "id": "ab:dave:dad18eae-0da9-4767-9656-e94de7f30a9c",
    "title": "Senior Machine Learning Scientist",
    "locations": [
@@ -16994,7 +16822,7 @@
     "ab:sardine:aabc3a3d-b468-4b08-bad5-11cb31175a09"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -17256,50 +17084,6 @@
     "gh:upstart:8360595"
    ],
    "first_seen": "2026-11-11T20:09:54+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
-   "id": "gh:alloy:8495229002",
-   "title": "Senior Machine Learning Engineer",
-   "locations": [
-    "New York City",
-    "New York, New York, United States"
-   ],
-   "remote": null,
-   "url": "https://www.alloy.com/about/jobs/detail?gh_jid=8495229002&gh_jid=8495229002",
-   "apply_url": "https://www.alloy.com/about/jobs/detail?gh_jid=8495229002&gh_jid=8495229002",
-   "body": "Alloy is where you belong! Alloy is the AI-powered identity and fraud prevention platform that accelerates onboarding, stops fraud, and scales compliance across the customer lifecycle so financial organizations can grow without limits. More than 900 of the world's leading financial institutions and fintechs trust Alloy for smarter risk management that drives growth. Through our values: Be Bold, Go Fast, Collaborate, and Celebrate Our Differences, we are creating a workplace where you can grow, thrive, and belong. See how we\u2019ve been continuously recognized and named one of Inc. Magazine\u2019s Best Workplaces , Forbes America\u2019s Best Startup Employers , Best Fintech to Work for by American Banker , year after year. Check out our investors and read more about us here . About the team The Signals team builds Alloy\u2019s real-time machine learning systems at scale. Our immediate focus is on fraud detection, where we believe machine learning can simplify and accelerate decision-making in ways traditional rule-based systems can\u2019t. Managing rules and policies to detect fraud is complex and constantly evolving; we use ML to make it smarter, faster, and more adaptive. Our approach is identity-centric, combining signals from a wide range of data sources to build a comprehensive understanding of risk. You will work on advancing our core models while also partnering directly with customers to drive strong outcomes from fraud studies. Alloy operates in a hybrid work environment. We look to foster collaboration and community by having our local employees onsite three days a week. What you'll be doing Contribute to the design, training, and evaluation of machine learning models that power Alloy\u2019s fraud detection capabilities. Develop testing plans, metrics, performance reports, and translate findings into actionable recommendations. Support production ML workflows, including feature generation, model training, and monitoring, to ensure models remain accurate and reliable at scale. Document findings and communicate insights to internal teams, contributing to shared learning and continuous improvement. Maintain up-to-date model documentation and support Alloy\u2019s model governance processes to ensure transparency and compliance. Stay current with industry trends in applied ML and fraud detection, and contribute to Alloy\u2019s mission of making financial services safer and more accessible. Who we\u2019re looking for Always building with end-solution in mind. Able to communicate complicated concepts to a non-technical audience without diluting the complexity of the work. Able to build strong cross-functional relationships within Alloy. Naturally curious with a knack for asking tough questions. Solid understanding of core ML concepts such as supervised learning, feature engineering, and model evaluation. A team player. You believe that big things happen when the right people are working together. A fast learner Humble. Mistakes happen and owning them helps us learn and move on quickly You have: 8+ years as an individual contributor in Applied Fraud Research, Data Science, or Machine Learning with a proven track record in a \u201cSolutions\u201d or client-facing capacity. Expertise in working with highly imbalanced datasets and building production-grade Machine Learning models with specific interest in tree-based models. Advanced proficiency in scripting languages like Python and querying languages like SQL Proven ability to wrangle and think thoughtfully about data at scale (processing b",
-   "posted": "2026-04-07T21:49:04+00:00",
-   "department": "Engineering",
-   "salary_min": 159000,
-   "salary_max": 230000,
-   "place": "NYC",
-   "score": 16,
-   "band": "look",
-   "core": [
-    "fraud / AML",
-    "risk",
-    "feature engineering",
-    "classification",
-    "stakeholders",
-    "python",
-    "sql"
-   ],
-   "stretch": [
-    "evals"
-   ],
-   "core_pts": 10,
-   "stretch_pts": 4,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Alloy",
-   "sector": "fintech",
-   "ids": [
-    "gh:alloy:8495229002"
-   ],
-   "first_seen": "2026-04-07T21:49:04+00:00",
    "is_new": false,
    "team": "machine learning"
   },
@@ -17842,6 +17626,49 @@
    ],
    "first_seen": "2024-05-02T16:19:01+00:00",
    "is_new": false,
+   "team": "machine learning"
+  },
+  {
+   "id": "gh:faire:8996138002",
+   "title": "GTM AI Engineer",
+   "locations": [
+    "San Francisco, CA",
+    "San Francisco, California, United States"
+   ],
+   "remote": null,
+   "url": "https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002",
+   "apply_url": "https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002",
+   "body": "About Faire Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite boutique in town \u2014 we help them discover the best products from around the world to sell in their stores. With the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive. We\u2019re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours. About this role GTM Engineering builds and runs the AI agents, integrations and automations behind Faire's go-to-market revenue org, and we're accountable for the reliability, adoption and continuous improvement of the GTM tech stack. As a GTM AI Engineer, you'll design, build and ship the agents and workflows that take manual work off Sales and Success and put Faire's data to work across the customer lifecycle. You'll work across Salesforce, our sales tools and a growing AI and MCP tooling layer, and every decision about what we build starts from one rule: agent before automation, automation before manual. What you'll do Design, build and ship AI agents and automations across the GTM motion: lead routing and scoring, account enrichment, outbound sequencing, deal support and customer lifecycle signals. In your first months, find a GTM use case where building beats buying or configuring, and take a working AI agent for it into production. Own and extend core parts of our Salesforce and GTM systems architecture with the rest of GTM Engineering, writing Apex and LWC where declarative tools fall short. Contribute to Salesforce governance and DevOps: GitHub-based deployments, sandbox testing, and AI-assisted delivery from Linear/Jira request to pull request to sandbox. Partner with our PAE team on the GTM data layer (Snowflake, Hightouch, Fivetran, Airflow) so usage and lifecycle signals reach the right system and trigger the right action automatically. Work with Sales, Success, RevOps and Program Management to find where AI and automation help most, and turn that into systems people actually use, not proofs of concept. Stand up evals, monitoring and guardrails so every AI capability we ship is observable, reversible and measured against a business number, such as pipeline influenced or rep time saved. Help pay down years of Salesforce tech debt: retire unused fields, clean up duplicate data and simplify outdated processes. Keep up with AI and automation tooling and bring the best of it into how Faire's GTM org works. Qualifications 5+ years of Salesforce development (Apex, Lightning Web Components or JavaScript), plus declarative tools and SOQL. 1+ years building production-grade GTM solutions with AI agents or coordinators that you shipped and still operate. 1+ years partnering with engineering teams to shape integrations or leverage building platforms. Production experience with integration and automation tooling such as Workato, Zapier, n8n, or similar iPaaS, MCP or agent-builder platforms. Salesforce DevOps experience with GitHub or a similar git workflow, including sandbox strategy and testing before production. Working fluency with A",
+   "posted": "2026-12-29T16:33:37+00:00",
+   "department": "GTM Operations",
+   "salary_min": 116000,
+   "salary_max": 159500,
+   "place": "US",
+   "score": 16,
+   "band": "look",
+   "core": [
+    "LLM work",
+    "agents",
+    "stakeholders",
+    "python",
+    "sql",
+    "snowflake/spark"
+   ],
+   "stretch": [
+    "evals"
+   ],
+   "core_pts": 12,
+   "stretch_pts": 4,
+   "years_required": null,
+   "reach": false,
+   "salary_flag": true,
+   "company": "Faire",
+   "sector": "tech",
+   "ids": [
+    "gh:faire:8996138002"
+   ],
+   "first_seen": "2026-12-29T23:37:14+00:00",
+   "is_new": true,
    "team": "machine learning"
   },
   {
@@ -19988,10 +19815,10 @@
    "id": "gh:intercom:8416797",
    "title": "Senior Forward Deployed Data Scientist",
    "locations": [
-    "New York, New York",
-    "New York, New York, United States",
     "Chicago, Illinois",
     "Chicago, IL, United States",
+    "New York, New York",
+    "New York, New York, United States",
     "San Francisco, California",
     "San Francisco, CA, United States"
    ],
@@ -20001,8 +19828,8 @@
    "body": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we\u2019re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword, it\u2019s a way of life. The world of work as we know it is changing, and we\u2019re looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading transformation in the agentic era? What\u2019s the opportunity? The Research, Analytics & Data Science (RAD) team at Intercom uses data and insights to drive evidence-based decision-making. We're a team of data scientists and product researchers who use data - both big and small - to unlock actionable insights about our customers, our products and our business. We generate insights that build customer empathy, drive product strategy and shape products that deliver real value to our customers. We\u2019re now seeing strong demand for data scientists who can apply their expertise directly with our most strategic customers. As a Forward Deployed Data Scientist, you\u2019ll embed with customers to build Enterprise-grade Fin deployments. You\u2019ll play a pivotal role in transforming how our most strategic customers scale customer support \u2014 working closely with them and our go-to-market teams to design, build, and implement data-driven solutions that unlock measurable impact. You\u2019ll also feed insights from these frontline deployments back into Intercom\u2019s product and strategy \u2014 helping shape the future of AI customer service. This is a high-ownership role for someone who thrives in ambiguous environments, is energized by solving complex, real-world problems with data, and is motivated by seeing their work translate into both customer impact and product evolution. What will I be doing? Drive the adoption of Fin by helping customers automate and scale their support operations. Embed with strategic customers to understand their support workflows, data, and business challenges \u2014 to identify and implement opportunities where AI can deliver measurable impact. Steer customers toward best practices in measurement and AI adoption to realize the full value of Fin. Partner closely with Sales, Success, and Product to deliver seamless customer experiences and successful deployments, and to create feedback loops that shape product development. Use AI to prototype, test, and scale data-driven solutions, building tools that make us faster and more effective in driving Fin adoption and customer impact. What skills do I need? Proven ability to apply data science in real-world business contexts to drive measurable outcomes. Strong collaboration mindset; skilled at working across Sales, Success, Product, and Engineering. High adaptability and ownership: able to shift between deep technical analysis and high-level strategic framing. Excellent communication skills, both technical ",
    "posted": "2026-09-14T12:57:04+00:00",
    "department": "Research, Analytics & Data Science",
-   "salary_min": 206000,
-   "salary_max": 229000,
+   "salary_min": 185000,
+   "salary_max": 205000,
    "place": "NYC",
    "score": 15,
    "band": "look",
@@ -20024,8 +19851,8 @@
    "company": "Intercom",
    "sector": "tech",
    "ids": [
-    "gh:intercom:8416797",
     "gh:intercom:8416775",
+    "gh:intercom:8416797",
     "gh:intercom:8185627"
    ],
    "first_seen": "2026-09-14T12:57:04+00:00",
@@ -21003,6 +20830,48 @@
    "team": "machine learning"
   },
   {
+   "id": "gh:alphasense:9002817002",
+   "title": "AI Deployment Lead, Investment Banking",
+   "locations": [
+    "New York, New York, United States",
+    "Remote - United States"
+   ],
+   "remote": null,
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/9002817002",
+   "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/9002817002",
+   "body": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents \u2014 including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit www.alpha-sense.com . Come join us. About the Team: AlphaSense\u2019s Product team stands at the forefront of innovation, developing AI-powered solutions that enable professionals to make smarter, faster, and more informed decisions. Our team, a diverse and global collective of operators, craftspeople, innovators, and visionaries, shares a passion for solving complex problems and delivering exceptional user experiences. Within Product, the SuperAnalyst team builds agentic finance capabilities, and our Forward Deployed team is how they reach customers\u2014ex-practitioners who embed with priority accounts as trusted partners, calibrate skills to each firm\u2019s methodology, and drive hands-on adoption. If you\u2019re passionate about creating industry-leading AI applications that shape the future of finance, we\u2019d love to meet you. About the Role: As an AI Deployment Lead, you are AlphaSense\u2019s industry professional defining and driving product roadmap by working directly with marquee financial services clients. You have front-office finance experience, intuition for how to use AI in your workflows, and interest in blending product development and forward deployed adoption of AI. You\u2019ll work cross-functionally across Product and GTM, leading AlphaSense\u2019s effort to reinvent the workflows of investment banks into agentic capabilities and applications on top of our platform. This means scoping core client processes & work product, building trusted client relationships, designing new AI use cases, and driving adoption. In marquee engagements, you drive towards the goal of having SuperAnalyst \u201cfully deployed\u201d for each bank by making SuperAnalyst core to how their teams research, pitch, model, and execute. What You\u2019ll Do: Be the trusted expert in the room: Lead forward-deployed client engagements to build bespoke AI applications and fine-tune our product for specific workflows and outcomes. Lead GTM demos that show clients what SuperAnalyst does for their real work (company research, financial modeling, valuation, and deliverables). Build the relationships that drive partnership and product adoption: As the domain voice in the earliest conversations, anticipate how bankers think and build the trusted, consultative relationships that establish AlphaSense\u2019s credibility and carry an evaluation toward a decision. Own the proof-of-value: Scope evaluations that feel bespoke to each bank, build and calibrate custom skills to their coverage groups, product areas, and deal workflows. Set success criteria with the prospect up front, tie them to the outcomes leadership cares about, and produce th",
+   "posted": "2026-12-29T19:21:43+00:00",
+   "department": "Product",
+   "salary_min": 145000,
+   "salary_max": 200000,
+   "place": "NYC",
+   "score": 14,
+   "band": "look",
+   "core": [
+    "fraud / AML",
+    "payments",
+    "agents",
+    "stakeholders"
+   ],
+   "stretch": [
+    "benchmarks",
+    "customer-facing AI"
+   ],
+   "core_pts": 8,
+   "stretch_pts": 4,
+   "years_required": 2,
+   "reach": false,
+   "salary_flag": false,
+   "company": "AlphaSense",
+   "sector": "ai",
+   "ids": [
+    "gh:alphasense:9002817002"
+   ],
+   "first_seen": "2026-12-29T23:37:14+00:00",
+   "is_new": true,
+   "team": "machine learning"
+  },
+  {
    "id": "gh:andurilindustries:5317629007",
    "title": "Quality Engineer, Analytics",
    "locations": [
@@ -21252,7 +21121,7 @@
     "gh:anthropic:5498583008"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -21293,7 +21162,7 @@
     "gh:anthropic:5498587008"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -22108,7 +21977,7 @@
     "gh:imc:4987748101"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -23060,7 +22929,7 @@
     "gh:point72:8989629002"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -23868,20 +23737,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5322234007",
+   "id": "gh:andurilindustries:5322230007",
    "title": "Senior Machine Learning Tracking Engineer",
    "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
+    "Waltham, Massachusetts, United States",
+    "Broomfield, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
-   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer- Infrastructure to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Pref",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualificat",
    "posted": "2026-12-09T22:29:46+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 190000,
-   "salary_max": 252000,
+   "salary_min": 220000,
+   "salary_max": 292000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23904,8 +23773,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5322234007",
-    "gh:andurilindustries:5322230007"
+    "gh:andurilindustries:5322230007",
+    "gh:andurilindustries:5322234007"
    ],
    "first_seen": "2026-12-09T22:29:46+00:00",
    "is_new": false,
@@ -24559,7 +24428,7 @@
     "gh:drweng:8258225"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -24650,9 +24519,9 @@
    "id": "gh:databricks:8341313002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
    "locations": [
-    "Boston, Massachusetts",
+    "New York City, New York",
     "Remote - Texas",
-    "New York City, New York"
+    "Boston, Massachusetts"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
@@ -24683,8 +24552,8 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8494154002",
-    "gh:databricks:8341313002"
+    "gh:databricks:8341313002",
+    "gh:databricks:8494154002"
    ],
    "first_seen": "2025-12-17T18:09:09+00:00",
    "is_new": false,
@@ -25260,7 +25129,7 @@
     "ab:openai:24f3c017-d844-4df1-bc52-71f95b6e731d"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -27579,7 +27448,7 @@
     "gh:imc:4823836101"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -27702,7 +27571,7 @@
     "gh:mercury:5803347004"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -27861,7 +27730,7 @@
     "ab:openai:6882c919-600e-43c8-92f9-803d4eb3bcd2"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -27988,7 +27857,7 @@
     "ab:openai:c4052d28-33e9-48d1-88f7-cb9c545b6f7a"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -28192,7 +28061,7 @@
     "gh:point72:7297643002"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
@@ -28644,7 +28513,7 @@
     "ab:abridge:5b686c75-410b-4a3d-be8a-a3772ea70ca5"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -29467,7 +29336,7 @@
     "ab:claylabs:f8d2a754-8ac4-4ba8-9c36-ed56184132a7"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -29726,14 +29595,14 @@
    "id": "gh:databricks:8823788002",
    "title": "Sr. Forward Deployed Engineer - Public Sector",
    "locations": [
-    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
+    "United States",
     "Remote - California",
-    "United States"
+    "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002",
-   "body": "CSQ327R87 Please note: this role requires the eligibility to obtain an active Public Trust, Secret or Top Secret clearance. This role is part of the Professional Services team and requires 25% travel to customer sites as needed. As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs. Work with Engineering and Databricks Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues. Customer Immersion: Embed with customer teams, engaging with stakeholders from technical ICs to executives to deeply understand challenges and deliver impact. Reusable Assets & Scale: Contribute accelerators, frameworks, and best practices that scale impact across accounts and influence the Databricks product roadmap. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor\u2019s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience building production systems that combine data, AI, and applications, designed for reliability, security, and scale Ability to scope a loosely defined business problem with the customer and deliver against an agreed plan Demonstrated ability to collaborate closely with internal tea",
+   "body": "CSQ427R88 PLEASE NOTE: Due to federal contract requirements and client site access obligations, U.S. citizenship and eligibility for a U.S. government secret clearance are required to access classified information. Candidates with an active Secret or higher clearance are strongly encouraged to apply. About Databricks At Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers, and customer obsessed, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started. The Role As a Sr. Forward Deployed Engineer (FDE), you will work with federal government customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. Please note: this role is hybrid and has a requirement to travel to customer locations 20-25% of the time The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Deliver Technical Components: Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs Cross-Collaborate: Work with Engineers and Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues Customer Immersion: Embed with customer teams, en",
    "posted": "2026-08-14T20:47:20+00:00",
    "department": "Professional Services Operations",
    "salary_min": 182000,
@@ -29743,6 +29612,7 @@
    "band": "look",
    "core": [
     "agents",
+    "pipelines",
     "stakeholders",
     "python",
     "snowflake/spark"
@@ -29750,63 +29620,20 @@
    "stretch": [
     "customer-facing AI"
    ],
-   "core_pts": 5,
+   "core_pts": 7,
    "stretch_pts": 4,
-   "years_required": 5,
+   "years_required": 6,
    "reach": false,
    "salary_flag": false,
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8823788002",
-    "gh:databricks:8657468002"
+    "gh:databricks:8657468002",
+    "gh:databricks:8823788002"
    ],
    "first_seen": "2026-08-14T20:47:20+00:00",
    "is_new": false,
    "team": "data science"
-  },
-  {
-   "id": "gh:databricks:8927380002",
-   "title": "Sr. Specialist Solutions Architect - AI Natives",
-   "locations": [
-    "Remote - California; San Francisco, California; West Coast - United States",
-    "Remote - California"
-   ],
-   "remote": null,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002",
-   "body": "FEQ128R158 As a Data Engineering Specialist Solutions Architect (SSA), you will lead the advanced technical strategy for high-growth AI-native software and companies \u2014 partnering directly with staff engineers, architects, and technical founders to solve hyper-scale data and AI challenges. Combining hands-on builder credibility with strategic architectural vision, you will design real-time, cloud-native data systems that power core customer-facing products and rapid growth. You will further deepen a specific technical specialization and be recognized across Field Engineering for your domain expertise. This position can be remote. The Impact You Will Have Own the end-to-end technical strategy for high-velocity accounts, guiding customers from rapid prototyping through hyper-scale production deployment and consumption growth Lead complex architecture discussions \u2014 designing low-latency, production-grade solutions spanning cloud-native data engineering, streaming, and real-time analytics Serve as a trusted technical advisor to customer staff engineers, founding architects, and engineering leaders Drive technical wins in competitive, developer-led environments by demonstrating Databricks\u2019 differentiation through custom-built prototypes and architectural benchmarks Develop and declare an emerging technical specialization (archetype) \u2014 becoming a go-to resource for your team in that domain Orchestrate cross-functional resources (DSAs, SAs, Partners) to deliver cohesive solutions for fast-moving, complex customer workloads Influence product direction by providing structured feedback on customer requirements and competitive gaps What We Look For 8+ years in solutions architecture, technical pre-sales, or a senior hands-on technical role Data and Software Engineering: Deep hands-on experience with the Apache Spark\u2122 ecosystem (Spark Core, Spark SQL, Spark Streaming), event-driven/streaming systems (e.g., Kafka), high-throughput ingestion, performance tuning, and troubleshooting complex distributed workloads Data Applications Engineering: Experience building or supporting data-intensive product features, predictive analytics pipelines, or real-time customer analytics platforms Strong coding proficiency in Python and SQL \u2014 you must demonstrate live coding, debugging, and solution-building skills Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms Proficient on the Databricks Platform with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations) Proven ability to lead architecture discussions with senior technical stakeholders \u2014 whiteboarding, design reviews, and trade-off analysis Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations Track record of driving platform adoption and consumption growth by helping engineering teams scale efficiently from MVP to production Excellent communication skills \u2014 able to translate complex architectures into business value for both technical and executive audiences Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience) Willingness to travel up to 30% as needed Nice to Have Databricks certifications (Data Engineer, ML, Platform) Experience with competitive platforms and cloud-native ecosystems (Snow",
-   "posted": "2026-11-23T18:54:47+00:00",
-   "department": "Field Engineering - FE Direct Enterprise",
-   "salary_min": 219100,
-   "salary_max": 301300,
-   "place": "Remote US",
-   "score": 11,
-   "band": "look",
-   "core": [
-    "segmentation",
-    "agents",
-    "stakeholders",
-    "python",
-    "sql",
-    "snowflake/spark"
-   ],
-   "stretch": [
-    "benchmarks"
-   ],
-   "core_pts": 9,
-   "stretch_pts": 2,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Databricks",
-   "sector": "startup",
-   "ids": [
-    "gh:databricks:8927380002"
-   ],
-   "first_seen": "2026-12-24T00:11:10+00:00",
-   "is_new": false,
-   "team": "machine learning"
   },
   {
    "id": "ab:distyl:f94707a5-3563-49f4-8414-ec3bb8918d03",
@@ -30610,7 +30437,7 @@
     "ab:perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -31045,7 +30872,7 @@
     "gh:schonfeld:7843959"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "data science"
   },
   {
@@ -31085,7 +30912,7 @@
     "gh:schonfeld:7402926"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "quantitative research"
   },
   {
