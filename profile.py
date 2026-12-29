@@ -13,6 +13,7 @@ TITLE_INCLUDE = [
     r"data engineer", r"applied data", r"member of technical staff", r"\bmts\b",
     r"forward.deployed", r"\bdata (product|partnerships|acquisition)",
     r"investment data", r"alternative data", r"\bfraud\b", r"\brisk (data|scien|model|analy)",
+    r"\bevals?\b", r"evaluation", r"model quality", r"modeling",
 ]
 
 # Title-only exclusions. These used to be checked against the description too,
@@ -32,8 +33,15 @@ TITLE_EXCLUDE = [
     r"\bc\+\+", r"\bkdb\b", r"low.?latency", r"\bfpga\b", r"kernel", r"compiler",
     r"hardware", r"firmware", r"silicon", r"front.?end", r"\bios\b", r"android",
     r"site reliability", r"\bsre\b", r"devops", r"security engineer", r"network engineer",
+    r"security analyst", r"offensive security", r"cyber", r"penetration", r"detection (&|and) response",
     r"infrastructure engineer",
 ]
+
+# Banks and asset managers use rank titles for individual contributors
+# ("Vice President, Data Science", "Senior Manager, Data Scientist" at Capital One).
+# For these sectors the words below are ignored before TITLE_EXCLUDE is applied.
+RANK_TITLE_SECTORS = {"finance"}
+BANK_RANK_TITLES = r"\b(senior |sr\.? )?(vice president|avp|vp|manager)\b"
 
 # Description-level exclusions: only things that unambiguously disqualify.
 BODY_EXCLUDE = [
@@ -74,6 +82,7 @@ CORE = {
     "python":             (r"\bpython\b", 1),
     "sql":                (r"\bsql\b", 1),
     "snowflake/spark":    (r"snowflake|\bspark\b", 1),
+    "statistical modeling": (r"statistical model|statistical analysis|regression", 2),
 }
 
 # Directions you want to grow. Desirable, and they mark a role as a stretch.
@@ -83,7 +92,12 @@ STRETCH = {
     "post-training":      (r"post.?training|rlhf|reward model|preference data", 3),
     "synthetic data":     (r"synthetic data", 3),
     "benchmarks":         (r"benchmark", 2),
-    "evals":              (r"\bevals?\b|eval(uation)?s? (design|framework|system|harness|pipeline)", 3),
+    # Your favourite direction (AI evaluation / applied research) weighs most.
+    "evals":              (r"\bevals?\b|eval(uation)?s? (design|framework|system|harness|pipeline)|"
+                           r"(model|llm|agent|ai) evaluation", 4),
+    "model quality":      (r"model quality|failure (analysis|modes?)|error analysis|red.?team", 3),
+    "agent evaluation":   (r"agent (evaluation|quality|reliability)|evaluat\w+ (ai )?agents", 3),
+    "pricing":            (r"\bpricing\b", 2),
     "portfolio math":     (r"portfolio construction|sharpe|factor model", 2),
     "alpha research":     (r"alpha (research|generation|signal)|systematic (trading|strateg)", 2),
     "product analytics":  (r"product analytics|instrumentation", 2),
@@ -114,6 +128,8 @@ US_MARKERS = [
     r"me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy)\b",
     r"san francisco|seattle|boston|chicago|austin|los angeles|denver|miami|palo alto|mountain view|"
     r"menlo park|washington|atlanta|philadelphia|salt lake|houston|dallas|stamford|greenwich",
+    r"north america|\bsf\b|bay area|silicon valley|mclean|richmond|plano|wilmington|charlotte|"
+    r"jersey|pittsburgh|columbus|tampa|phoenix|minneapolis|detroit|raleigh|nashville|st\.? louis",
 ]
 NON_US_MARKERS = [
     r"canada|toronto|vancouver|montreal|london|\buk\b|united kingdom|ireland|dublin|europe|emea|"
@@ -121,6 +137,13 @@ NON_US_MARKERS = [
     r"india|bangalore|bengaluru|hyderabad|singapore|hong kong|tokyo|japan|sydney|australia|"
     r"brazil|são paulo|sao paulo|mexico|poland|warsaw|tel aviv|israel|apac|latam|korea|seoul",
 ]
+
+# --------------------------------------------------------------- workday
+# Workday boards (banks, card networks, asset managers) can't list every job
+# with its description, so the radar searches them with these keywords.
+WORKDAY_SEARCHES = ["data scientist", "machine learning", "applied scientist", "quantitative",
+                    "analytics", "artificial intelligence", "fraud", "data engineer"]
+WORKDAY_MAX_PAGES = 5           # × 20 results per search
 
 # ----------------------------------------------------------- pay & bands
 SALARY_FLOOR = 180_000      # flagged (not hidden) if the TOP of the posted range is below this

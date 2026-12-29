@@ -1,11 +1,13 @@
 name: Job Radar
 
 # Scans every board, emails new matches, rebuilds the dashboard.
-# Runs at ~7am, 10am, 1pm, 4pm and 7pm New York time (GitHub may start it a few minutes late).
+# Runs at ~7am, 10am, 1pm, 4pm and 7pm New York time (an hour later in summer).
+# Minute 17 on purpose: GitHub delays or skips scheduled runs set for the top of
+# the hour, when everyone's jobs start at once.
 on:
   schedule:
-    - cron: "0 12,15,18,21 * * *"
-    - cron: "0 0 * * *"
+    - cron: "17 12,15,18,21 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -66,9 +68,10 @@ jobs:
           rm -f data/Connections.csv
           git config user.name "job-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/seen.json data/jobs.json
+          git add data/seen.json data/jobs.json data/details_cache.json
           git diff --cached --quiet || git commit -m "radar: scan $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          # If you pushed code while this ran, replay the scan commit on top of it.
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

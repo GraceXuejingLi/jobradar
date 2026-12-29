@@ -1,6 +1,7 @@
 # Job Radar
 
-Watches ~80 fintech, AI, top-startup and investment-firm career boards. It scores
+Watches ~230 career boards across AI labs and agentic startups, fintech, banks
+and asset managers, big tech, and hedge funds and trading firms. It scores
 every opening against your experience and growth goals and emails you when a
 matching role appears. It also publishes a daily dashboard where you can apply
 in one click, see who you know at the company, and copy a ready-to-send
@@ -8,7 +9,7 @@ outreach note.
 
 ```
  GitHub Action (5×/day)        data/seen.json      site/index.html  →  GitHub Pages
- radar.py ── scan 80 boards ──▶ remembers roles ──▶ build_site.py   →  your dashboard URL
+ radar.py ─ scan 230 boards ──▶ remembers roles ──▶ build_site.py   →  your dashboard URL
           └─ new matches ─────▶ email alert with Apply + "find an intro" links
 ```
 
@@ -118,20 +119,46 @@ Skills that appear in most of a company's postings ("LLM" at an AI lab, "risk"
 at a fraud vendor) count half at that company, so boilerplate doesn't inflate
 scores.
 
-Companies are in `config.yaml`. To add one, find its board:
+## Add a company
 
-```bash
-python radar.py --find "Hebbia" hebbia hebbiaai
+Companies are in `config.yaml`. The easiest way is to open the company's
+careers page, click into any job, and copy the job board's address from your
+browser. Then add one line:
+
+```yaml
+  - {name: Visa, board: https://visa.wd5.myworkdayjobs.com/Visa, sector: finance}
 ```
 
-and paste the printed line under `companies:`. Firms on Workday or custom
-sites (Citadel, Two Sigma, HRT, Millennium, …) have no public feed. They're
-listed under `manual:` and appear in the dashboard's Companies tab with
-careers and "hiring posts" links to check weekly.
+Readable boards are addresses containing `greenhouse.io`, `lever.co`,
+`ashbyhq.com`, `myworkdayjobs.com` or `smartrecruiters.com`. Check one first:
+
+```bash
+python radar.py --find "Visa" https://visa.wd5.myworkdayjobs.com/Visa
+python radar.py --find "Hebbia" hebbia hebbia-ai     # or guess slugs
+```
+
+Sectors: `ai`, `fintech`, `startup`, `tech`, `finance` (banks, card networks,
+asset managers) and `investing` (funds, trading, VC, alt data). In `finance`,
+bank titles like "Vice President" or "Senior Manager, Data Scientist" are
+treated as the mid-level individual roles they usually are there.
+
+A newly added company's existing roles are recorded quietly. You're only
+emailed about roles it posts after that, plus any posted in the last few days
+(they also appear under **New**).
+
+Workday boards can't list every job with its description, so the radar
+searches them with the keywords in `WORKDAY_SEARCHES` (`profile.py`). It
+fetches each description once and caches it in `data/details_cache.json`.
+
+Firms with fully custom sites (Citadel, Two Sigma, HRT, Goldman Sachs, …) have
+no readable feed. They're listed under `manual:` and appear in the dashboard's
+Companies tab with careers and "hiring posts" links to check weekly. The
+Companies tab also flags boards that suddenly show zero openings, which
+usually means the company switched job systems.
 
 ## What it doesn't do
 
-It reads public Greenhouse, Lever and Ashby job feeds. It does not log in to
+It reads public Greenhouse, Lever, Ashby, Workday and SmartRecruiters job feeds. It does not log in to
 LinkedIn, scrape profiles, or watch people's posts automatically; LinkedIn's
 terms forbid that. The "hiring posts" and people links open LinkedIn's own
 search in your logged-in browser instead. For person-level alerts, follow the

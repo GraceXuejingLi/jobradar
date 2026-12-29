@@ -116,6 +116,7 @@
     <div>
       <h1>Job Radar</h1>
       <div class="sub" id="sub"></div>
+      <div class="sub" id="fresh"></div>
     </div>
   </header>
   <div id="alerts"></div>
@@ -132,8 +133,10 @@ const STAGES = ["", "saved", "reaching out", "applied", "interviewing", "offer",
 const STAGE_LABEL = {"": "Not started", "saved": "Saved", "reaching out": "Reaching out", "applied": "Applied",
   "interviewing": "Interviewing", "offer": "Offer", "passed": "Not for me"};
 const BAND_LABEL = {strong: "Strong match", stretch: "Stretch", look: "Worth a look"};
-const SECTOR_LABEL = {ai: "AI", fintech: "Fintech", startup: "Top startup", investing: "Investing"};
-const NEW_DAYS = 3;
+const SECTOR_LABEL = {ai: "AI", fintech: "Fintech", startup: "Top startup", tech: "Big tech",
+  finance: "Banks & asset mgmt", investing: "Funds & trading"};
+const SECTORS = Object.keys(SECTOR_LABEL).filter(s => D.companies.some(c => c.sector === s));
+const NEW_DAYS = 7;
 const LS = {status: "jobradar.status.v1", conns: "jobradar.connections.v1", ui: "jobradar.ui.v1"};
 
 // ------------------------------------------------------------ state
@@ -358,7 +361,7 @@ function filterBar(showSort = true) {
     oninput: e => { ui.q = e.target.value; saveUi(); renderList(); }});
   return h("div", {class: "filters"}, search,
     chips(["strong", "stretch", "look"], ui.bands, BAND_LABEL, "bands"),
-    chips(["ai", "fintech", "startup", "investing"], ui.sectors, SECTOR_LABEL, "sectors"),
+    chips(SECTORS, ui.sectors, SECTOR_LABEL, "sectors"),
     h("select", {"aria-label": "Location", onchange: e => { ui.place = e.target.value; saveUi(); render(); }},
       [["", "Any location"], ["NYC", "NYC"], ["Remote US", "Remote (US)"], ["US", "Other US office"]]
         .map(([v, t]) => h("option", {value: v, selected: ui.place === v}, t))),
@@ -385,7 +388,7 @@ function renderList() {
     h("div", {class: "shown"}, `${jobs.length} role${jobs.length === 1 ? "" : "s"}`),
     ...(jobs.length ? jobs.slice(0, 400).map(card)
       : [h("div", {class: "empty"}, ui.tab === "today"
-          ? "Nothing new in the last 3 days matches these filters. Check “All matches”."
+          ? "Nothing new this week matches these filters. Check “All matches”."
           : "No roles match these filters.")]));
 }
 
@@ -437,8 +440,9 @@ function viewCompanies() {
   }
   const rows = D.companies.map(c => ({...c, ...(counts[c.name] || {strong: 0, stretch: 0, look: 0, fresh: 0})}))
     .sort((a, b) => (b.strong * 3 + b.stretch * 2 + b.look) - (a.strong * 3 + a.stretch * 2 + a.look));
-  const boardUrl = c => ({greenhouse: `https://job-boards.greenhouse.io/${c.slug}`,
+  const boardUrl = c => c.board_url || ({greenhouse: `https://job-boards.greenhouse.io/${c.slug}`,
     lever: `https://jobs.lever.co/${c.slug}`, ashby: `https://jobs.ashbyhq.com/${c.slug}`})[c.ats];
+  const empty = D.empty_boards || [];
   const filterTo = name => { ui.tab = "all"; ui.q = name; ui.bands = ["strong", "stretch", "look"]; saveUi(); render(); };
   const table = h("table", {},
     h("thead", {}, h("tr", {}, ["Company", "Sector", "Strong", "Stretch", "Look", "New", "You know", "Links"].map(t => h("th", {}, t)))),
@@ -452,7 +456,9 @@ function viewCompanies() {
     h("tbody", {}, D.manual.map(m => h("tr", {},
       h("td", {}, m.name), h("td", {}, SECTOR_LABEL[m.sector] || ""), h("td", {}, peopleAt(m.name).length || ""),
       h("td", {}, ext(m.url, "Careers page"), " · ", ext(D.outreach[m.name], "Hiring posts"))))));
-  return [table, h("p", {class: "hint", style: "margin:18px 0 8px"},
+  return [empty.length > 0 && h("p", {class: "hint", style: "margin:0 0 10px"},
+      `No open postings right now at: ${empty.join(", ")}. If that persists, the company may have moved job boards.`),
+    table, h("p", {class: "hint", style: "margin:18px 0 8px"},
     "These firms have no public job feed, so the radar can't watch them. Check their careers pages weekly."), manual];
 }
 
@@ -504,7 +510,7 @@ function render() {
   const kpi = (n, label, act) => h("button", {class: "kpi", onclick: act}, h("b", {}, n), h("span", {}, label));
   const go = (tab, patch) => () => { Object.assign(ui, {tab}, patch || {}); saveUi(); render(); };
   document.getElementById("kpis").replaceChildren(
-    kpi(nNew, `new in ${NEW_DAYS} days`, go("today", {bands: ["strong", "stretch", "look"]})),
+    kpi(nNew, "new this week", go("today", {bands: ["strong", "stretch", "look"]})),
     kpi(D.jobs.filter(j => j.band === "strong").length, "strong matches", go("all", {bands: ["strong"]})),
     kpi(D.jobs.filter(j => j.band === "stretch").length, "stretch roles", go("all", {bands: ["stretch"]})),
     kpi(st("applied") + st("interviewing") + st("offer"), "applied / interviewing", go("pipeline")),
@@ -523,6 +529,13 @@ function render() {
   document.getElementById("sub").textContent =
     `Updated ${when.toLocaleString(undefined, {weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"})}` +
     ` · ${D.boards_ok}/${D.boards} career boards · ${D.postings_scanned.toLocaleString()} postings scanned · ${D.jobs.length} matches`;
+  if (D.posted_7d != null) {
+    const found = D.new_this_run ? `Last scan found ${D.new_this_run} new match${D.new_this_run > 1 ? "es" : ""}`
+      : "Last scan found nothing new";
+    const last = D.last_new_at ? ` · newest match first seen ${ago(D.last_new_at)}` : "";
+    document.getElementById("fresh").textContent = `${found}${last} · these boards posted ` +
+      `${D.posted_7d.toLocaleString()} roles in the past 7 days; ${D.matched_7d} fit your profile`;
+  }
   const alerts = [];
   if (days(D.generated_at) > 1.5) alerts.push(`This data is ${Math.floor(days(D.generated_at))} days old. Check that the daily job is running.`);
   if (D.errors.length) alerts.push(`${D.errors.length} board(s) failed this run: ${D.errors.map(e => e.company).join(", ")}.`);

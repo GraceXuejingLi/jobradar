@@ -128,6 +128,7 @@ def test_outreach_links_and_note():
 def test_first_run_seeds_quietly_then_alerts_once(tmp_path, monkeypatch):
     monkeypatch.setattr(radar, "STORE", tmp_path / "seen.json")
     monkeypatch.setattr(radar, "OUT", tmp_path / "jobs.json")
+    monkeypatch.setattr(radar, "CACHE", tmp_path / "cache.json")
     monkeypatch.setattr(radar, "DATA", tmp_path)
     monkeypatch.setattr(radar, "HERE", tmp_path)
     board = [job("Data Scientist, Fraud", RISK, id="1")]
@@ -148,11 +149,11 @@ def test_first_run_seeds_quietly_then_alerts_once(tmp_path, monkeypatch):
 
 
 def test_failed_email_retries_next_run(tmp_path, monkeypatch):
-    for name in ("STORE", "OUT"):
+    for name in ("STORE", "OUT", "CACHE"):
         monkeypatch.setattr(radar, name, tmp_path / f"{name}.json")
     monkeypatch.setattr(radar, "DATA", tmp_path)
     monkeypatch.setattr(radar, "HERE", tmp_path)
-    (tmp_path / "STORE.json").write_text("{}")  # not a first run
+    (tmp_path / "STORE.json").write_text('{"board:fake:acme": "2026-01-01"}')  # not a first run
     monkeypatch.setitem(radar.FETCHERS, "fake", lambda slug: iter([job("Data Scientist, Fraud", RISK, id="9")]))
     cfg = {"companies": [{"name": "Acme", "ats": "fake", "slug": "acme"}]}
 
@@ -161,6 +162,57 @@ def test_failed_email_retries_next_run(tmp_path, monkeypatch):
     monkeypatch.setattr(radar, "send_email_alert", boom)
     radar.run(cfg, email_alert=True, quiet=True)
     assert "9" not in json.loads((tmp_path / "STORE.json").read_text())
+
+
+def test_newly_added_board_seeds_quietly(tmp_path, monkeypatch):
+    for name in ("STORE", "OUT", "CACHE"):
+        monkeypatch.setattr(radar, name, tmp_path / f"{name}.json")
+    monkeypatch.setattr(radar, "DATA", tmp_path)
+    monkeypatch.setattr(radar, "HERE", tmp_path)
+    boards = {"acme": [job("Data Scientist, Fraud", RISK, id="gh:acme:1")],
+              "beta": [job("Data Scientist, Payments Risk", RISK, id="gh:beta:1")]}
+    monkeypatch.setitem(radar.FETCHERS, "fake", lambda slug: iter([dict(j) for j in boards[slug]]))
+    sent = []
+    monkeypatch.setattr(radar, "send_email_alert", lambda jobs: sent.append([j["id"] for j in jobs]))
+    acme = {"name": "Acme", "ats": "fake", "slug": "acme"}
+    radar.run({"companies": [acme]}, email_alert=True, quiet=True)            # first run: seed
+    beta = {"name": "Beta", "ats": "fake", "slug": "beta"}
+    radar.run({"companies": [acme, beta]}, email_alert=True, quiet=True)      # Beta added later
+    assert sent == []                                                          # its old roles don't alert
+    boards["beta"].append(job("Data Scientist, Credit Risk", RISK, id="gh:beta:2"))
+    radar.run({"companies": [acme, beta]}, email_alert=True, quiet=True)
+    assert sent == [["gh:beta:2"]]                                             # its next new role does
+
+
+def test_bank_rank_titles_count_as_individual_roles():
+    vp = job("Vice President, Data Scientist - Fraud", RISK)
+    assert radar.score(vp) is None                       # VP at a startup = executive
+    assert radar.score(vp, sector="finance")             # VP at a bank = mid-level IC
+    assert radar.score(job("Senior Manager, Data Scientist", RISK), sector="finance")
+    assert radar.score(job("Director, Data Science", RISK), sector="finance") is None
+
+
+def test_board_urls():
+    assert radar.parse_board("https://jobs.ashbyhq.com/ramp") == ("ashby", "ramp")
+    assert radar.parse_board("https://job-boards.greenhouse.io/stripe/jobs/123") == ("greenhouse", "stripe")
+    assert radar.parse_board("https://jobs.lever.co/wealthfront") == ("lever", "wealthfront")
+    assert radar.parse_board("https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/x") == \
+        ("workday", "capitalone.wd12/Capital_One")
+    assert radar.parse_board("https://jobs.smartrecruiters.com/Wise") == ("smartrecruiters", "Wise")
+    assert radar.parse_board("https://example.com/careers") is None
+    assert radar.board_url("workday", "visa.wd5/Visa") == "https://visa.wd5.myworkdayjobs.com/Visa"
+
+
+def test_config_accepts_board_urls(tmp_path):
+    cfg = tmp_path / "c.yaml"
+    cfg.write_text("companies:\n  - {name: Visa, board: https://visa.wd5.myworkdayjobs.com/Visa, sector: finance}\n")
+    (c,) = radar.load_config(cfg)["companies"]
+    assert (c["ats"], c["slug"]) == ("workday", "visa.wd5/Visa")
+
+
+def test_location_aliases():
+    assert radar.classify_location(["North America"], None) == "US"
+    assert radar.classify_location(["SF Office"], None) == "US"
 
 
 if __name__ == "__main__":

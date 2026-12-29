@@ -7,6 +7,7 @@ remembers what it has seen, and alerts on what's new.
     python radar.py --email          # …and email new roles (SMTP_* env vars)
     python radar.py --digest out.md  # …and write a markdown digest
     python radar.py --find "Ramp" ramp ramp-network   # find a company's board slug
+    python radar.py --find "Visa" https://visa.wd5.myworkdayjobs.com/Visa   # check a board URL
 
 Then build the dashboard:  python build_site.py
 """
@@ -17,6 +18,7 @@ import os
 import re
 import smtplib
 import sys
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
@@ -29,29 +31,56 @@ HERE = Path(__file__).parent
 DATA = Path(os.environ.get("JOBRADAR_DATA", HERE / "data"))
 STORE = DATA / "seen.json"
 OUT = DATA / "jobs.json"
+CACHE = DATA / "details_cache.json"   # job descriptions fetched one-by-one (Workday, SmartRecruiters)
 UA = {"User-Agent": "job-radar/2.0 (personal job search)"}
 BODY_CHARS = 3500          # description length kept for the dashboard
 
 # ---------------------------------------------------------------- fetchers
 
-_session = None
+_local = threading.local()
 
 
-def _get(url):
-    global _session
+def _http(method, url, payload=None):
     import requests
-    if _session is None:
-        _session = requests.Session()
-        _session.headers.update(UA)
+    s = getattr(_local, "session", None)
+    if s is None:  # one session per thread: requests.Session isn't thread-safe
+        s = _local.session = requests.Session()
+        s.headers.update({**UA, "Accept": "application/json"})
     last = None
     for _ in range(2):  # one retry: board APIs occasionally time out
         try:
-            r = _session.get(url, timeout=25)
+            r = s.request(method, url, json=payload, timeout=25)
             r.raise_for_status()
             return r.json()
         except Exception as e:  # noqa: BLE001 - reported per board
             last = e
     raise last
+
+
+def _get(url):
+    return _http("GET", url)
+
+
+def _post(url, payload):
+    return _http("POST", url, payload)
+
+
+# Descriptions that need one request per job are cached between runs, so a
+# scan only fetches postings it hasn't seen before. Entries unused in a run
+# are dropped when it is saved.
+_cache, _cache_used = {}, set()
+
+
+def _cached(key, fetch):
+    _cache_used.add(key)
+    if key not in _cache:
+        _cache[key] = fetch()
+    return _cache[key]
+
+
+def title_candidate(title):
+    """Cheap pre-filter before fetching a description: could this title match at all?"""
+    return bool(title) and _any(P.TITLE_INCLUDE, title.lower())
 
 
 def fetch_greenhouse(slug):
@@ -130,7 +159,168 @@ def fetch_ashby(slug):
         }
 
 
-FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby}
+def _stub(id_, title, locations, url=""):
+    """A posting whose title can't match: counted as scanned, never fetched in full."""
+    return {"id": id_, "title": title, "locations": locations, "remote": None, "url": url,
+            "apply_url": url, "body": "", "posted": "", "department": "",
+            "salary_min": None, "salary_max": None}
+
+
+def _location_possible(text):
+    """Workday lists say "3 Locations" when there are several; keep those."""
+    t = (text or "").lower()
+    return not t or re.search(r"\d+ locations", t) or classify_location([text], None) is not None
+
+
+def fetch_workday(slug):
+    """slug = "tenant.wdN/site", e.g. "capitalone.wd12/Capital_One".
+
+    Workday has no "list everything with descriptions" call, so this runs a few
+    keyword searches (profile.WORKDAY_SEARCHES), then fetches the description
+    only for roles whose title and location could match.
+    """
+    host, site = slug.split("/", 1)
+    tenant = host.split(".")[0]
+    base = f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}"
+    listed = {}
+    for query in P.WORKDAY_SEARCHES:
+        for page in range(P.WORKDAY_MAX_PAGES):
+            d = _post(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": query})
+            posts = d.get("jobPostings") or []
+            for p in posts:
+                if p.get("externalPath"):
+                    listed.setdefault(p["externalPath"], p)
+            if len(posts) < 20 or (page + 1) * 20 >= (d.get("total") or 0):
+                break
+
+    def detail(path):
+        i = (_get(base + path).get("jobPostingInfo") or {})
+        return {"title": i.get("title", ""), "body": _strip(i.get("jobDescription", ""))[:BODY_CHARS],
+                "locations": _uniq([i.get("location", "")] + list(i.get("additionalLocations") or [])),
+                "posted": i.get("startDate", ""), "url": i.get("externalUrl", ""),
+                "req": i.get("jobReqId", ""), "remote": "remote" in (i.get("remoteType") or "").lower()}
+
+    wanted = [p for p in listed.values()
+              if title_candidate(p.get("title", "")) and _location_possible(p.get("locationsText", ""))]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        infos = list(pool.map(lambda p: _safe(lambda: _cached(f"wd:{tenant}:{p['externalPath']}",
+                                                               lambda: detail(p["externalPath"]))), wanted))
+    for p in listed.values():
+        if p not in wanted:
+            yield _stub(f"wd:{tenant}:{p['externalPath']}", p.get("title", ""), [p.get("locationsText", "")])
+    for p, i in zip(wanted, infos):
+        if not i:
+            continue
+        url = i["url"] or f"https://{host}.myworkdayjobs.com/{site}{p['externalPath']}"
+        lo, hi = salary_from_text(i["body"])
+        yield {
+            "id": f"wd:{tenant}:{i['req'] or p['externalPath']}",
+            "title": i["title"] or p.get("title", ""),
+            "locations": i["locations"] or [p.get("locationsText", "")],
+            "remote": i["remote"] or None,
+            "url": url, "apply_url": url.rstrip("/") + "/apply",
+            "body": i["body"], "posted": i["posted"], "department": "",
+            "salary_min": lo, "salary_max": hi,
+        }
+
+
+def fetch_smartrecruiters(slug):
+    items, offset = [], 0
+    while True:
+        d = _get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset={offset}")
+        batch = d.get("content") or []
+        items += batch
+        offset += 100
+        if not batch or offset >= (d.get("totalFound") or 0) or offset >= 2000:
+            break
+
+    def loc_of(p):
+        l = p.get("location") or {}
+        text = l.get("fullLocation") or ", ".join(filter(None, [l.get("city"), l.get("region"), l.get("country")]))
+        if (l.get("country") or "").lower() == "us":
+            text += ", United States"
+        return [text], bool(l.get("remote"))
+
+    def detail(p):
+        d = _get(p["ref"])
+        sections = ((d.get("jobAd") or {}).get("sections") or {})
+        body = _strip(" ".join((sections.get(k) or {}).get("text", "") for k in
+                               ("jobDescription", "qualifications", "additionalInformation", "companyDescription")))
+        return {"body": body[:BODY_CHARS], "url": d.get("postingUrl", ""), "apply": d.get("applyUrl", "")}
+
+    for p in items:
+        locs, remote = loc_of(p)
+        id_ = f"sr:{slug}:{p.get('id', '')}"
+        if not (title_candidate(p.get("name", "")) and classify_location(locs, remote)):
+            yield _stub(id_, p.get("name", ""), locs)
+            continue
+        i = _safe(lambda: _cached(id_, lambda: detail(p)))
+        if not i:
+            continue
+        lo, hi = salary_from_text(i["body"])
+        yield {"id": id_, "title": p.get("name", ""), "locations": locs, "remote": remote or None,
+               "url": i["url"], "apply_url": i["apply"] or i["url"], "body": i["body"],
+               "posted": p.get("releasedDate", ""), "department": (p.get("department") or {}).get("label", ""),
+               "salary_min": lo, "salary_max": hi}
+
+
+def _safe(fn):
+    try:
+        return fn()
+    except Exception:  # noqa: BLE001 - one bad posting shouldn't sink the board
+        return None
+
+
+FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby,
+            "workday": fetch_workday, "smartrecruiters": fetch_smartrecruiters}
+
+# ---------------------------------------------------------------- board URLs
+
+_BOARD_PATTERNS = [
+    (r"boards-api\.greenhouse\.io/v1/boards/([\w-]+)", "greenhouse"),
+    (r"(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([\w-]+)", "greenhouse"),
+    (r"(?:jobs|api)(?:\.eu)?\.lever\.co/(?:v0/postings/)?([\w.-]+)", "lever"),
+    (r"(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com/posting-api/job-board)/([\w.%-]+)", "ashby"),
+    (r"([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:wday/cxs/[\w-]+/)?(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)", "workday"),
+    (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
+]
+
+
+def parse_board(url):
+    """Careers-board URL → (ats, slug), or None if it isn't a supported board."""
+    for pat, ats in _BOARD_PATTERNS:
+        m = re.search(pat, url or "")
+        if m:
+            return (ats, f"{m.group(1)}.{m.group(2)}/{m.group(3)}") if ats == "workday" else (ats, m.group(1))
+    return None
+
+
+def board_url(ats, slug):
+    if ats == "workday":
+        host, site = slug.split("/", 1)
+        return f"https://{host}.myworkdayjobs.com/{site}"
+    return {"greenhouse": f"https://job-boards.greenhouse.io/{slug}", "lever": f"https://jobs.lever.co/{slug}",
+            "ashby": f"https://jobs.ashbyhq.com/{slug}",
+            "smartrecruiters": f"https://jobs.smartrecruiters.com/{slug}"}.get(ats, "")
+
+
+def load_config(path):
+    """Read config.yaml; a company may give `board: <careers URL>` instead of ats + slug."""
+    import yaml
+    cfg = yaml.safe_load(Path(path).read_text()) or {}
+    companies = []
+    for c in cfg.get("companies") or []:
+        c = dict(c)
+        if c.get("board") and not c.get("ats"):
+            parsed = parse_board(c["board"])
+            if not parsed:
+                raise SystemExit(f"config.yaml: can't read the board URL for {c.get('name')}: {c['board']}")
+            c["ats"], c["slug"] = parsed
+        c["board_url"] = board_url(c.get("ats"), c.get("slug", "")) if c.get("slug") else c.get("board", "")
+        companies.append(c)
+    cfg["companies"] = companies
+    cfg["manual"] = cfg.get("manual") or []
+    return cfg
 
 
 def _strip(s):
@@ -239,12 +429,21 @@ def boilerplate_skills(jobs, share=0.5):
     return frozenset(common)
 
 
-def score(job, boilerplate=frozenset()):
+def title_ok(title, sector=""):
+    title = title.lower()
+    if not _any(P.TITLE_INCLUDE, title):
+        return False
+    if sector in P.RANK_TITLE_SECTORS:  # bank "VP" / "Senior Manager" are mid-level individual roles
+        title = re.sub(P.BANK_RANK_TITLES, " ", title)
+    return not _any(P.TITLE_EXCLUDE, title)
+
+
+def score(job, boilerplate=frozenset(), sector=""):
     title = job["title"].lower()
     body = job.get("body", "").lower()
     text = f"{title} {body}"
 
-    if not _any(P.TITLE_INCLUDE, title) or _any(P.TITLE_EXCLUDE, title):
+    if not title_ok(title, sector):
         return None
     if _any(P.BODY_EXCLUDE, body):
         return None
@@ -319,23 +518,43 @@ def dedupe(hits):
     return list(merged.values())
 
 
+_ID_PREFIX = {"greenhouse": "gh", "lever": "lv", "ashby": "ab", "workday": "wd", "smartrecruiters": "sr"}
+
+
+def board_key(c):
+    return f"board:{c.get('ats')}:{c.get('slug')}"
+
+
+def board_is_known(c, seen):
+    """Has this board been scanned before? New boards seed quietly instead of
+    alerting on every role they already had open."""
+    if board_key(c) in seen:
+        return True
+    slug = str(c.get("slug", ""))
+    prefix = f"{_ID_PREFIX.get(c.get('ats'), '')}:{slug.split('.')[0] if c.get('ats') == 'workday' else slug}:"
+    return any(k.startswith(prefix) for k in seen)
+
+
 def scan_company(c):
     f = FETCHERS.get(c.get("ats"))
     if not f:
-        return c, [], 0, f"unknown ats '{c.get('ats')}'"
+        return c, [], 0, f"unknown ats '{c.get('ats')}'", 0
     try:
         jobs = list(f(c["slug"]))
     except Exception as e:  # noqa: BLE001
-        return c, [], 0, f"{type(e).__name__}: {str(e)[:160]}"
+        return c, [], 0, f"{type(e).__name__}: {str(e)[:160]}", 0
     hits = []
-    common = boilerplate_skills(jobs)
+    common = boilerplate_skills([j for j in jobs if j.get("body")])
+    recent = 0
+    week_ago = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     for job in jobs:
         job["posted"] = _iso(job.get("posted") or "")
-        s = score(job, common)
+        recent += job["posted"] >= week_ago
+        s = score(job, common, c.get("sector", ""))
         if s:
             s.update(company=c["name"], sector=c.get("sector", ""))
             hits.append(s)
-    return c, hits, len(jobs), None
+    return c, hits, len(jobs), None, recent
 
 
 def run(cfg, email_alert=False, digest=None, quiet=False):
@@ -347,29 +566,40 @@ def run(cfg, email_alert=False, digest=None, quiet=False):
     now = datetime.now(timezone.utc)
     now_iso = now.isoformat(timespec="seconds")
 
+    _cache.clear(), _cache_used.clear()
+    try:
+        _cache.update(json.loads(CACHE.read_text()))
+    except (OSError, ValueError):
+        pass
     companies = cfg.get("companies", [])
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=16) as pool:
         results = list(pool.map(scan_company, companies))
+    CACHE.write_text(json.dumps({k: v for k, v in _cache.items() if k in _cache_used and v},
+                                separators=(",", ":"), sort_keys=True))
 
-    hits, errors, scanned, per_company = [], [], 0, {}
-    for c, h, n, err in results:
+    hits, errors, empty, scanned, per_company, posted_7d = [], [], [], 0, {}, 0
+    for c, h, n, err, recent in results:
         scanned += n
+        posted_7d += recent
         hits += h
         per_company[c["name"]] = len(h)
         if err:
             errors.append({"company": c["name"], "error": err})
+        elif n == 0:
+            empty.append(c["name"])
 
     jobs = dedupe(hits)
-    new_ids = set()
+    fresh_boards = {c["name"] for c in companies if not board_is_known(c, seen)}
     for j in jobs:
         known = [seen[i] for i in j["ids"] if i in seen]
         if known:
             j["first_seen"], j["is_new"] = min(known), False
+        elif bootstrap or j["company"] in fresh_boards:
+            # First scan of this board: date roles by their posting date, alert on nothing.
+            j["first_seen"] = min(j["posted"], now_iso) if j.get("posted") else now_iso
+            j["is_new"] = False
         else:
-            # First-ever run: date roles by their posting date, alert on nothing.
-            j["first_seen"] = (min(j["posted"], now_iso) if bootstrap and j.get("posted") else now_iso)
-            j["is_new"] = not bootstrap
-            new_ids.update(j["ids"])
+            j["first_seen"], j["is_new"] = now_iso, True
         j["team"] = network.team_phrase(j["title"])
         j["body"] = j["body"][:BODY_CHARS]
 
@@ -379,9 +609,12 @@ def run(cfg, email_alert=False, digest=None, quiet=False):
     if not quiet:
         print(f"checked {scanned} postings on {len(companies) - len(errors)}/{len(companies)} boards "
               f"→ {len(jobs)} matches, {len(new)} new"
-              + (" (first run: seeded history, no alerts)" if bootstrap else ""))
+              + (" (first run: seeded history, no alerts)" if bootstrap else
+                 f" ({len(fresh_boards)} newly added board(s) seeded quietly)" if fresh_boards else ""))
     for e in errors:
         print(f"  ! {e['company']}: {e['error']}", file=sys.stderr)
+    if empty:
+        print(f"  ? no open postings (board may have moved): {', '.join(empty)}", file=sys.stderr)
 
     email_ok = True
     if email_alert and new:
@@ -397,16 +630,28 @@ def run(cfg, email_alert=False, digest=None, quiet=False):
         if not j["is_new"] or email_ok:
             for i in j["ids"]:
                 seen.setdefault(i, j["first_seen"])
+    failed = {e["company"] for e in errors}
+    for c in companies:
+        if c["name"] not in failed:
+            seen.setdefault(board_key(c), now_iso)
     STORE.write_text(json.dumps(seen, indent=0, sort_keys=True))
 
+    week_ago = (now - timedelta(days=7)).isoformat()
     payload = {
         "generated_at": now_iso,
         "boards": len(companies),
         "boards_ok": len(companies) - len(errors),
         "postings_scanned": scanned,
+        # Freshness: lets the dashboard say "boards posted 249 roles this week, 6 fit"
+        "new_this_run": len(new),
+        "last_new_at": max((j["first_seen"] for j in jobs), default=""),
+        "posted_7d": posted_7d,
+        "matched_7d": sum((j.get("posted") or "") >= week_ago for j in jobs),
         "errors": errors,
+        "empty_boards": empty,
         "companies": [{"name": c["name"], "sector": c.get("sector", ""), "ats": c["ats"],
-                       "slug": c["slug"], "matches": per_company.get(c["name"], 0),
+                       "board_url": c.get("board_url") or board_url(c["ats"], c["slug"]),
+                       "matches": per_company.get(c["name"], 0),
                        "keys": sorted(network.company_keys(c))} for c in companies],
         "manual": [{**m, "keys": sorted(network.company_keys(m))} for m in cfg.get("manual", [])],
         "jobs": jobs,
@@ -514,24 +759,28 @@ def send_email_alert(new_jobs):
 # ---------------------------------------------------------------- helpers
 
 def find_board(name, guesses):
-    """Try each guess on every ATS and print the ones that answer."""
+    """Check a board URL, or try slug guesses on Greenhouse, Lever and Ashby."""
     guesses = guesses or [re.sub(r"[^a-z0-9]", "", name.lower())]
     found = False
-    for slug in guesses:
-        for ats, f in FETCHERS.items():
+    for g in guesses:
+        parsed = parse_board(g) if "/" in g or "." in g else None
+        tries = [parsed] if parsed else [(ats, g) for ats in ("greenhouse", "lever", "ashby")]
+        for ats, slug in tries:
             try:
-                n = sum(1 for _ in f(slug))
+                n = sum(1 for _ in FETCHERS[ats](slug))
             except Exception:  # noqa: BLE001
                 continue
             if n:
                 found = True
-                print(f"  - {{name: {name}, ats: {ats}, slug: {slug}, sector: ???}}   # {n} open roles")
+                where = f"board: {board_url(ats, slug)}" if ats in ("workday", "smartrecruiters") \
+                    else f"ats: {ats}, slug: {slug}"
+                print(f"  - {{name: {name}, {where}, sector: ???}}   # {n} postings read")
     if not found:
-        print(f"no public Greenhouse/Lever/Ashby board found for {name}; add it under manual:")
+        print(f"no readable board found for {name}. Paste its careers URL if it's on Workday or "
+              f"SmartRecruiters; otherwise add it under manual:")
 
 
 if __name__ == "__main__":
-    import yaml
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--email", action="store_true", help="email new matches using SMTP_* env vars")
     ap.add_argument("--digest", help="also write a markdown digest to this path")
@@ -542,5 +791,5 @@ if __name__ == "__main__":
     if a.find:
         find_board(a.find[0], a.find[1:])
         sys.exit(0)
-    result = run(yaml.safe_load(Path(a.config).read_text()), a.email, a.digest, a.quiet)
+    result = run(load_config(a.config), a.email, a.digest, a.quiet)
     sys.exit(1 if result["boards_ok"] == 0 else 0)
