@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T21:56:45+00:00",
+ "generated_at": "2026-12-29T05:17:33+00:00",
  "boards": 79,
  "boards_ok": 79,
- "postings_scanned": 9726,
+ "postings_scanned": 9715,
  "errors": [],
  "companies": [
   {
@@ -501,7 +501,7 @@
    "sector": "startup",
    "ats": "greenhouse",
    "slug": "databricks",
-   "matches": 25,
+   "matches": 16,
    "keys": [
     "databricks"
    ]
@@ -8428,11 +8428,11 @@
    "remote": null,
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4725509005",
    "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4725509005",
-   "body": "Join the team shaping the future of AI at Scale. Scale builds RL environments: sandboxed replicas of the digital spheres where real knowledge work occurs and built from the operating data of the companies that actually hold it. As the Data Acquisition Lead , you will own the commercial motion that gets us that data end to end. You will figure out which companies sit on the data for the next domain worth owning and then go and get it. This is a zero-to-one function with no playbook. You should be prepared to wear many hats, from thesis-driven dealmaker to hands-on operator to technical translator between commercial and Research teams. You will: Map the supply side. Work backwards from where labs are pushing to the specific organizations holding the underlying data. Build a thesis on which domains are worth owning and in what order. Invent the deal structures. You'll work with Scale\u2019s legal team to define the first version of how these transactions get priced. Close. Own it from cold outreach to signature. Close the loop with the technical side. You need to hold a real conversation about what makes a dataset trainable and become an expert in what makes this underlying data valuable. Build the machine. Do the work by hand first, then turn what you learn into a repeatable pipeline. Ideally, you\u2019d have: 5+ years across some mix of business development, corp dev, commercial strategy, or early-stage GTM. The label matters less than a track record of building a commercial motion that didn't exist before you got there A strong track record of managing important external relationships Strong business judgment and the ability to evaluate partnership value quickly Clear communication skills and comfort working with senior stakeholders Ability to operate independently while staying closely connected to cross-functional teams A practical, hands-on approach to building new functions from the ground up Comfort working in fast-moving, ambiguous environments Experience in AI, data infrastructure, marketplaces, platforms, or high-growth technology companies Familiarity with post-training, RL, evals, or synthetic data Experience with data licensing, IP, or regulated data Experience partnering closely with Legal and Finance on complex agreements Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You'll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend. Please reference the job posting's subtitle for where this position will be located. For pay transparency purposes, the base salary range for this full-time position in th",
+   "body": "Join the team shaping the future of AI at Scale. Scale builds RL environments: sandboxed replicas of the digital spheres where real knowledge work occurs and built from the operating data of the companies that actually hold it. As the Data Acquisition Lead , you will own the commercial motion that gets us that data end to end. You will figure out which companies sit on the data for the next domain worth owning and then go and get it. This is a zero-to-one function with no playbook. You should be prepared to wear many hats, from thesis-driven dealmaker to hands-on operator to technical translator between commercial and Research teams. You will: Map the supply side. Work backwards from where labs are pushing to the specific organizations holding the underlying data. Build a thesis on which domains are worth owning and in what order. Invent the deal structures. You'll work with Scale\u2019s legal team to define the first version of how these transactions get priced. Close. Own it from cold outreach to signature. Close the loop with the technical side. You need to hold a real conversation about what makes a dataset trainable and become an expert in what makes this underlying data valuable. Build the machine. Do the work by hand first, then turn what you learn into a repeatable pipeline. Ideally, you\u2019d have: 5+ years across some mix of business development, corp dev, commercial strategy, or early-stage GTM. The label matters less than a track record of building a commercial motion that didn't exist before you got there A strong track record of managing important external relationships Strong business judgment and the ability to evaluate partnership value quickly Clear communication skills and comfort working with senior stakeholders Ability to operate independently while staying closely connected to cross-functional teams A practical, hands-on approach to building new functions from the ground up Comfort working in fast-moving, ambiguous environments Experience in AI, data infrastructure, marketplaces, platforms, or high-growth technology companies Familiarity with post-training, RL, evals, or synthetic data Experience with data licensing, IP, or regulated data Experience partnering closely with Legal and Finance on complex agreements Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You\u2019ll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend. Please reference the job posting\u2019s subtitle for where this position will be located. For pay transparency purposes, the base salary range for this full-time position in th",
    "posted": "2026-08-21T19:04:22+00:00",
    "department": "Gen AI Operations",
-   "salary_min": 212800,
-   "salary_max": 266000,
+   "salary_min": 182400,
+   "salary_max": 228000,
    "place": "NYC",
    "score": 15,
    "band": "stretch",
@@ -8956,8 +8956,8 @@
    "sector": "ai",
    "ids": [
     "gh:gleanwork:4651990005",
-    "gh:gleanwork:4651991005",
-    "gh:gleanwork:4659412005"
+    "gh:gleanwork:4659412005",
+    "gh:gleanwork:4651991005"
    ],
    "first_seen": "2026-01-21T19:55:52+00:00",
    "is_new": false,
@@ -10087,64 +10087,6 @@
    "first_seen": "2026-11-19T16:33:50+00:00",
    "is_new": false,
    "team": "machine learning"
-  },
-  {
-   "id": "gh:databricks:8592942002",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-   "locations": [
-    "Boston, Massachusetts",
-    "Remote - California",
-    "Washington, D.C.",
-    "Charlotte, North Carolina",
-    "Dallas, Texas",
-    "Central - United States",
-    "New York City, New York",
-    "Chicago, Illinois",
-    "Atlanta, Georgia",
-    "Philadelphia, Pennsylvania"
-   ],
-   "remote": null,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
-   "body": "CSQ327R59 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDEs deliver with customer empathy, integrating with client systems, training, and other technical needs to help customers get most value out of their data. This is a hands-on, customer-facing role for builders who thrive at the intersection of technology and business impact. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. FDEs are billable and know how to complete projects according to specification with exceptional customer empathy. The impact you will have: Production Solution Delivery: Lead impactful customer technical projects by delivering production-grade systems, designing and building reference architectures, custom applications and data ingestion and ML/AI model integration Transformational Impact: Guide strategic customers as they implement transformational big data projects including end-to-end design, build and deployment of industry-leading big data and AI applications. Work with engagement managers to scope technical delivery work with input from the customer Empower Customers: Guide customers on architecture and design; bootstrap or implement customer projects which leads to a customers' successful understanding, evaluation and adoption of Databricks. Own the Architecture: Lead architecture and design decisions, ensuring solutions are secure, scalable, and aligned with both customer needs and Databricks best practices. Work with the Databricks technical team, Project Manager, Architect and Customer team to ensure the technical components of the engagement are delivered to meet customer's needs. Work with Engineering and Databricks Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement specific product and support issues. Customer Immersion: Embed with customer teams, engaging with stakeholders from technical ICs to executives to deeply understand challenges and deliver impact. Reusable Assets & Scale: Contribute accelerators, frameworks, and best practices that scale impact across accounts and influence the Databricks product roadmap. What we look for: 6+ years experience in data engineering, data platforms & analytics, or software engineering Bachelor\u2019s degree in Computer Science, Data Science, Information Systems, Applied Science, Mathematics, Engineering, or equivalent relevant years of experience in an Engineering function Comfortable writing code in either Python, Scala, JavaScript/TypeScript, and modern frameworks Working knowledge of two or more common Cloud ecosystems (AWS, Azure, GCP) with expertise in at least one Deep experience with distributed computing with Apache Spark\u2122 and knowledge of Spark runtime internals Familiarity with CI/CD for production deployments Working knowledge of MLOps, ML/AI models and AI APIs Design and deployment of performant production end-to-end data architectures and applications that combine data pipelines, ML/AI models, and user-fac",
-   "posted": "2026-06-22T15:56:16+00:00",
-   "department": "Professional Services Operations",
-   "salary_min": 182000,
-   "salary_max": 250208,
-   "place": "NYC",
-   "score": 13,
-   "band": "look",
-   "core": [
-    "agents",
-    "pipelines",
-    "stakeholders",
-    "python",
-    "snowflake/spark"
-   ],
-   "stretch": [
-    "customer-facing AI"
-   ],
-   "core_pts": 7,
-   "stretch_pts": 4,
-   "years_required": 6,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Databricks",
-   "sector": "startup",
-   "ids": [
-    "gh:databricks:8592937002",
-    "gh:databricks:8592952002",
-    "gh:databricks:8592951002",
-    "gh:databricks:8592928002",
-    "gh:databricks:8438791002",
-    "gh:databricks:8592942002",
-    "gh:databricks:8592938002",
-    "gh:databricks:8592908002",
-    "gh:databricks:8592939002"
-   ],
-   "first_seen": "2026-06-22T15:56:16+00:00",
-   "is_new": false,
-   "team": "data science"
   },
   {
    "id": "gh:databricks:8341313002",
@@ -13596,20 +13538,20 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:brex:8783482002",
+   "id": "gh:brex:8735070002",
    "title": "Data Scientist II, Applied ML",
    "locations": [
-    "San Francisco, California, United States",
-    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil"
+    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+    "San Francisco, California, United States"
    ],
    "remote": null,
-   "url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
-   "apply_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
-   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Compensation The expected salary range for this role is $152,000 - $190,000 + equity. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Brex LLC is a wholly owned subsidiary of Capital One, N.A. Please be aware, job-seekers may be at r",
+   "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
+   "apply_url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
+   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
    "posted": "2026-08-21T03:09:34+00:00",
    "department": "Engineering",
-   "salary_min": 152000,
-   "salary_max": 190000,
+   "salary_min": null,
+   "salary_max": null,
    "place": "US",
    "score": 11,
    "band": "look",
@@ -13631,8 +13573,8 @@
    "company": "Brex",
    "sector": "fintech",
    "ids": [
-    "gh:brex:8783482002",
-    "gh:brex:8735070002"
+    "gh:brex:8735070002",
+    "gh:brex:8783482002"
    ],
    "first_seen": "2026-08-21T03:09:34+00:00",
    "is_new": false,
@@ -14303,15 +14245,15 @@
    "team": "quantitative research"
   },
   {
-   "id": "gh:janestreet:8576928002",
+   "id": "gh:janestreet:4276720002",
    "title": "Machine Learning Researcher",
    "locations": [
     "New York, New York, United States"
    ],
    "remote": null,
-   "url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
-   "apply_url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
-   "body": "About the Position We\u2019re looking for smart and curious individuals to join our growing team and drive our ML work. On our Machine Learning team, you'll build the deep learning models that power our trading strategies, supported by our rapidly growing computing cluster with tens of thousands of high-end GPUs. Trading poses unusual challenges\u2014large models and nonstationary datasets in a competitive multi-agent environment\u2014that force us to search for novel techniques. At Jane Street, our researchers, engineers, and traders sit a few feet away from each other and work together to train models, architect systems, and run trading strategies. Depending on the day, we might be diving deep into market data, tuning hyperparameters, debugging distributed training performance, or studying how our model likes to trade in production. We\u2019ll rely on your in-depth knowledge of the machine learning landscape and understanding of a variety of approaches\u2014drawn from LLMs, image models, RL agents, recommendation systems, or classical ML methods\u2014to shape the future of ML at Jane Street. You\u2019ll train models for the next generation of our deep learning-based trading strategies, and build the fundamental understanding we need to tackle new markets and situations. You\u2019ll also be hiring new colleagues, attending conferences, and teaching techniques to teammates\u2014all of which we consider to be real and impactful parts of the job. About You If you\u2019ve never thought about a career in finance, you\u2019re in good company. Many of us were in the same position before working here. If you have a curious mind and a passion for solving interesting problems, we have a feeling you\u2019ll fit right in. There\u2019s no fixed set of skills we are looking for, but you should bring: Practical experience working on empirical ML problems The ability to apply logical and mathematical thinking to all kinds of problems Intellectual curiosity and excitement about state-of-the-art research across many ML problem domains Fluency with a versatile set of models and tricks The hands-on coding skills needed to rapidly implement and iterate on your ideas, in Python and your favorite ML framework An eagerness to ask questions, admit mistakes, and learn new things If you\u2019d like to learn more, you can read about our interview process and meet some of the team . If you're a recruiting agency and want to partner with us, please reach out to agency-partnerships@janestreet.com.",
+   "url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
+   "apply_url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
+   "body": "About the position We\u2019re looking for smart and curious individuals to join our growing team and drive our ML work. On our Machine Learning team, you'll build the deep learning models that power our trading strategies, supported by our rapidly growing computing cluster with tens of thousands of high-end GPUs. Trading poses unusual challenges\u2014large models and nonstationary datasets in a competitive multi-agent environment\u2014that force us to search for novel techniques. At Jane Street, our researchers, engineers, and traders sit a few feet away from each other and work together to train models, architect systems, and run trading strategies. Depending on the day, we might be diving deep into market data, tuning hyperparameters, debugging distributed training performance, or studying how our model likes to trade in production. We\u2019ll rely on your in-depth knowledge of the machine learning landscape and understanding of a variety of approaches\u2014drawn from LLMs, image models, RL agents, recommendation systems, or classical ML methods\u2014to shape the future of ML at Jane Street. You\u2019ll train models for the next generation of our deep learning-based trading strategies, and build the fundamental understanding we need to tackle new markets and situations. You\u2019ll also be hiring new colleagues, attending conferences, and teaching techniques to teammates\u2014all of which we consider to be real and impactful parts of the job. About you If you\u2019ve never thought about a career in finance, you\u2019re in good company. Many of us were in the same position before working here. If you have a curious mind and a passion for solving interesting problems, we have a feeling you\u2019ll fit right in. There\u2019s no fixed set of skills we are looking for, but you should bring: Practical experience working on empirical ML problems An ability to apply logical and mathematical thinking to all kinds of problems Intellectual curiosity and excitement about state-of-the-art research across many ML problem domains Fluency with a versatile set of models and tricks The hands-on coding skills needed to rapidly implement and iterate on your ideas in Python and your favorite ML framework An eagerness to ask questions, admit mistakes, and learn new things If you're a recruiting agency and want to partner with us, please reach out to agency-partnerships@janestreet.com .",
    "posted": "2019-05-02T20:55:45+00:00",
    "department": "Machine Learning",
    "salary_min": null,
@@ -14333,8 +14275,8 @@
    "company": "Jane Street",
    "sector": "investing",
    "ids": [
-    "gh:janestreet:8576928002",
-    "gh:janestreet:4276720002"
+    "gh:janestreet:4276720002",
+    "gh:janestreet:8576928002"
    ],
    "first_seen": "2019-05-02T20:55:45+00:00",
    "is_new": false,
