@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T23:37:14+00:00",
+ "generated_at": "2026-12-30T06:23:48+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20733,
+ "postings_scanned": 20743,
  "new_this_run": 2,
- "last_new_at": "2026-12-29T23:37:14+00:00",
- "posted_7d": 500,
- "matched_7d": 7,
+ "last_new_at": "2026-12-30T06:23:48+00:00",
+ "posted_7d": 496,
+ "matched_7d": 9,
  "errors": [
   {
    "company": "Adobe",
@@ -1356,7 +1356,7 @@
    "sector": "fintech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/robinhood",
-   "matches": 9,
+   "matches": 10,
    "keys": [
     "robinhood"
    ]
@@ -6296,6 +6296,53 @@
    "team": "data science"
   },
   {
+   "id": "gh:robinhood:8506673",
+   "title": "Senior Data Scientist, Finance & Strategy",
+   "locations": [
+    "Menlo Park, CA"
+   ],
+   "remote": null,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673",
+   "body": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. The Finance and Strategy Data Science team's mission is to help Robinhood make better business decisions, faster. We run the company's Net Promoter Score (NPS) programs, benchmark Robinhood against competitors, and build the AI and data foundations that turn those signals into trusted, self-serve insight for leadership. This work reflects our value of Radical Customer Focus: we measure how customers feel about our products, and we make sure that voice reaches the CEO, CFO, and general managers (GMs). We are a small, hands-on team in Robinhood's Finance and Strategy organization, working next to Analytics Engineers who build the data pipelines and AI agents around our analysis. We also partner with Product, Customer Support, UX Research, Lifecycle Marketing, Compliance, and Data Engineering. Our goal for every NPS score is simple: it is trusted, and every customer is represented. As a Senior Data Scientist you will own how Robinhood listens to its customers. You will lead the science behind our company-wide NPS programs: who we survey, how we sample, and how confident we are in every score. You will build a customer listening system that connects what customers tell us in surveys with how they use our products and when they contact Customer Support. It will track the customer journey end to end and explain what moves each score. You will turn those findings into clear recommendations for product leaders and executives. When product teams set goals on NPS, your work will help make sure those goals reflect real customer experience. You will have direct visibility to the CEO, CFO, and GMs! This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams. What you\u2019ll do Own the method and quality bar for our NPS programs: who we survey, how large each sample is, how well the people who respond represent our customers, and when a change in a score is real. Assess how our programs work today, proactively identify the biggest opportunities to improve them, and lead those changes from hypothesis to rollout, testing with experiments and robust evaluation. Combine survey answers with product usage, retention, and Customer Support data to explain what moves NPS, serve as the voice of customers and share your analysis directly with GMs and executives. Use AI tools to speed up analysis, automate reporting and program health checks, detect and alert on anomalies, and evaluate the work of our AI",
+   "posted": "2026-12-29T23:46:39+00:00",
+   "department": "Corporate Strategy",
+   "salary_min": 139000,
+   "salary_max": 210000,
+   "place": "US",
+   "score": 25,
+   "band": "strong",
+   "core": [
+    "anomaly detection",
+    "agents",
+    "pipelines",
+    "stakeholders",
+    "python",
+    "sql",
+    "snowflake/spark",
+    "statistical modeling"
+   ],
+   "stretch": [
+    "experimentation",
+    "causal inference",
+    "benchmarks",
+    "product analytics"
+   ],
+   "core_pts": 15,
+   "stretch_pts": 10,
+   "years_required": 5,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Robinhood",
+   "sector": "fintech",
+   "ids": [
+    "gh:robinhood:8506673"
+   ],
+   "first_seen": "2026-12-30T06:23:48+00:00",
+   "is_new": true,
+   "team": "data strategy"
+  },
+  {
    "id": "gh:scaleai:4687052005",
    "title": "Frontier Data Strategist",
    "locations": [
@@ -9062,7 +9109,7 @@
    "remote": true,
    "url": "https://jobs.ashbyhq.com/baseten/11ab2593-6648-4943-ab4a-284fe7e89720",
    "apply_url": "https://jobs.ashbyhq.com/baseten/11ab2593-6648-4943-ab4a-284fe7e89720/application",
-   "body": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in \u2013 from controls designed to protect data and secure workloads to setting boundaries for agents \u2013 Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors. THE ROLE Forward Deployed Engineers work directly with the largest and fastest-growing AI companies in the world, owning their technical outcomes on Baseten and taking on the hardest problems in serving and improving models at scale. The work spans the model lifecycle: inference, post-training, and the systems that tighten the loop between them. - Act as each account's de facto CTO on Baseten, with final accountability for how their workloads are designed, run, and scaled. - Take customer objectives from vague to shipped: frame the problem, define the spec and success criteria, build the PoC, and carry it through to production quickly, using the right tools for the problem. - Design the evals and benchmarks that isolate where quality or performance falls short, then close the gap yourself, whether that means optimizing inference, improving the model through post-training, or reworking the eval itself. - Be the first responder to mission-critical failures including triage, owning the fix directly or route to the owning team and stay accountable until it ships. - Build internal systems so that each engagement is faster than the last. This includes tooling and automation for eval and deployment infrastructure, and the recipes and reference implementations that make the product more self-serve. - Shape the product itself, channeling what your accounts need into the roadmap and shipping fixes and features into Baseten's codebase yourself. - Do all of this across multiple accounts at once, sequencing the work, pulling in the right people at the right time, and keeping customers and internal stakeholders aligned on status and risk. REQUIREMENTS - Minimum 1-2 years of software engineering experience, shipping and maintaining code in large production systems, ideally with breadth across the stack - Experience debugging complex production issues - working through logs, metrics, and traces to root-cause problems in unfamiliar systems - Confidence owning ambiguous technical problems. This includes triaging, making decisions under uncertainty, and knowing when to pull in other engineers who own the underlying systems - Motivation beyond pure engineering. An interest in wanting to work directly with customers, understand their problems firsthand, and influence the product - Clear communication on complex technical topics, whether you're talking to a customer's engineers or their leadership - Genuine curiosity about AI inference and training, and a drive to become an expert in the infrastructure powering it - Willingness to respond to customers outside regular working hours and participate in an on-call rotation - Excitement about solving problems for some of the largest and fastest-growing companies in the world running mission-critical AI workloads WHAT YOU'LL BRING We ",
+   "body": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in \u2013 from controls designed to protect data and secure workloads to setting boundaries for agents \u2013 Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors. THE ROLE Forward Deployed Engineers work directly with the largest and fastest-growing AI companies in the world, owning their technical outcomes on Baseten and taking on the hardest problems in serving and improving models at scale. The work spans the model lifecycle: inference, post-training, and the systems that tighten the loop between them. - Act as each account's de facto CTO on Baseten, with final accountability for how their workloads are designed, run, and scaled. - Take customer objectives from vague to shipped: frame the problem, define the spec and success criteria, build the PoC, and carry it through to production quickly, using the right tools for the problem. - Design the evals and benchmarks that isolate where quality or performance falls short, then close the gap yourself, whether that means optimizing inference, improving the model through post-training, or reworking the eval itself. - Be the first responder to mission-critical failures including triage, owning the fix directly or route to the owning team and stay accountable until it ships. - Build internal systems so that each engagement is faster than the last. This includes tooling and automation for eval and deployment infrastructure, and the recipes and reference implementations that make the product more self-serve. - Shape the product itself, channeling what your accounts need into the roadmap and shipping fixes and features into Baseten's codebase yourself. - Do all of this across multiple accounts at once, sequencing the work, pulling in the right people at the right time, and keeping customers and internal stakeholders aligned on status and risk. REQUIREMENTS - Minimum 1+ years of software engineering experience, shipping and maintaining code in large production systems, ideally with breadth across the stack - Experience debugging complex production issues - working through logs, metrics, and traces to root-cause problems in unfamiliar systems - Confidence owning ambiguous technical problems. This includes triaging, making decisions under uncertainty, and knowing when to pull in other engineers who own the underlying systems - Motivation beyond pure engineering. An interest in wanting to work directly with customers, understand their problems firsthand, and influence the product - Clear communication on complex technical topics, whether you're talking to a customer's engineers or their leadership - Genuine curiosity about AI inference and training, and a drive to become an expert in the infrastructure powering it - Willingness to respond to customers outside regular working hours and participate in an on-call rotation - Excitement about solving problems for some of the largest and fastest-growing companies in the world running mission-critical AI workloads WHAT YOU'LL BRING We d",
    "posted": "2026-08-19T04:56:43+00:00",
    "department": "Post-Training",
    "salary_min": 200000,
@@ -9862,22 +9909,22 @@
    "team": "data science"
   },
   {
-   "id": "gh:lyft:8806580002",
+   "id": "gh:lyft:8806969002",
    "title": "Senior AI Software Engineer, Risk - Insurance Claims Management",
    "locations": [
-    "San Francisco, CA",
+    "Seattle, WA",
     "San Francisco, California, United States",
     "Seattle, Washington, United States",
-    "Seattle, WA"
+    "San Francisco, CA"
    ],
    "remote": null,
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
-   "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
+   "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
    "body": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. The Risk Tech engineering organization is committed to tangibly reducing accident frequency, saving lives, and managing costs to enhance the safety and affordability of rides. Claim Management is a core financial function for Lyft. Each claim touches complex workflows, multiple stakeholders, sensitive data, financial reserves, regulatory processes, and significant financial liabilities. This role offers the opportunity to define a leading claims management system for the industry. Our vision is to establish a single, Unified Risk Platform where comprehensive claims workflows across all business lines are efficiently administered, communications are consolidated, and data is structured to facilitate data-driven insights and decisions. This enables cost-efficient claims operations, mitigates risks and expenses as Lyft scales, and ensures people receive assistance proactively and accurately. We are seeking a Senior Software Engineer to contribute to the technical direction, drive architectural decisions, and lead the development of a highly reliable, scalable, and intelligent Risk Management Information System that powers our insurance platform. You will collaborate with passionate colleagues from Engineering, Data Science, Product and Claim Operations to deliver end-to-end solutions. Responsibilities: Define and drive the long-term technical roadmap for claims management systems, aligning priorities with Product, Claim Operations, Data Science, and other stakeholders. Provide architectural leadership, make informed design tradeoffs, and guide strategic decisions across multiple engineering teams. Understand claim handling workflows, identify bottlenecks and multiply their productivity by driving platform innovations and resolving pain points with AI automation solutions Deliver scalable, reliable, high quality and well-tested solutions and code. Collaborate closely with Lyft internal teams and external insurance partners to ensure technical alignment and scalable integrations. Lead code reviews, design reviews, production on-call support and incident triaging process. Invest in the engineering community through knowledge sharing via brown bags, tech talks, and suggesting improvements to team processes and engineering practices. Experience: B.S., M.S. in Computer Science or related technical field or relevant work experience. 6+ years of professional experience building scalable distributed systems with high availability, observability and reliability requirements. Proven ability to build end-to-end products and platforms, collaborating effectively with various stakeholders e.g. Backend, Frontend, Data Engineering, Data Science, Claim Operations, and Product teams. Strong ability to reason about tradeoffs in system design, architecture, domain modeling, and operational cost. Experience developing AI features using multimodal LLMs, RAG pipelines, agentic workflows, and other relevant AI frameworks. Experience driving AI adoption or AI automation tools to enhance development efficiency Experience improving performance with robust evals,agent tracing tools, fine-tuning LLMs, optimizing RAG pipelines and implementing feedback loops. Proficiency in Python. Knowledge of React/Next.js and data analysis is a plus. Experience with data processing frameworks and tools like Spark, Kaf",
    "posted": "2026-09-14T21:09:48+00:00",
    "department": "Risk Solutions",
-   "salary_min": 148000,
-   "salary_max": 185000,
+   "salary_min": 136160,
+   "salary_max": 170200,
    "place": "US",
    "score": 22,
    "band": "strong",
@@ -9899,12 +9946,12 @@
    "stretch_pts": 7,
    "years_required": 6,
    "reach": false,
-   "salary_flag": false,
+   "salary_flag": true,
    "company": "Lyft",
    "sector": "tech",
    "ids": [
-    "gh:lyft:8806580002",
-    "gh:lyft:8806969002"
+    "gh:lyft:8806969002",
+    "gh:lyft:8806580002"
    ],
    "first_seen": "2026-09-14T21:09:48+00:00",
    "is_new": false,
@@ -11878,20 +11925,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5318858007",
+   "id": "gh:andurilindustries:5318860007",
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril\u2019s Battlespace Awareness Command and Control Software team solves complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Our Research Scientists develop state-of-the-art algorithms and software that address scientific problems with real-world applications. Operating in small, innovative teams, we push the boundaries of what\u2019s possible to deliver advanced technologies with mission-critical applications. Our commitment doesn\u2019t end with a journal paper, conference paper, or proof-of-concept experiment. Our work is complete when our technology has been deployed in mission-critical systems and our customers in government and industry are successful. That work spans cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d We are seeking talented \u201cmagicians\u201d to join our common struggle of expanding the boundary of what\u2019s possible. ABOUT THE JOB We are looking for a Machine Learning Research Scientist to join our Battlespace Awareness team and help develop ML and AI capabilities for our software. You will combine statistical rigor with solid engineering to build real-time models that make reliable predictions under uncertainty and whose behavior people can understand and trust, taking your work from prototype through deployment in a collaborative and fast-paced engineering environment. WHAT YOU\u2019LL DO Implement and evaluate real-time ML models that quantify their own uncertainty and are understandable to the people who rely on them. Develop methods that learn from limited, noisy, or simulated data and generalize to new conditions. Evaluate model quality, including calibration, robustness, and regression testing. Use high-fidelity simulation and flexible compute clusters to measure model quality and the benefit of our technology. Apply anom",
    "posted": "2026-12-07T18:52:40+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 167000,
-   "salary_max": 222000,
+   "salary_min": 144000,
+   "salary_max": 192000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -11916,8 +11963,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5318858007",
-    "gh:andurilindustries:5318860007"
+    "gh:andurilindustries:5318860007",
+    "gh:andurilindustries:5318858007"
    ],
    "first_seen": "2026-12-07T18:52:40+00:00",
    "is_new": false,
@@ -17668,7 +17715,7 @@
     "gh:faire:8996138002"
    ],
    "first_seen": "2026-12-29T23:37:14+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -20841,7 +20888,7 @@
    "apply_url": "https://job-boards.greenhouse.io/alphasense/jobs/9002817002",
    "body": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents \u2014 including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit www.alpha-sense.com . Come join us. About the Team: AlphaSense\u2019s Product team stands at the forefront of innovation, developing AI-powered solutions that enable professionals to make smarter, faster, and more informed decisions. Our team, a diverse and global collective of operators, craftspeople, innovators, and visionaries, shares a passion for solving complex problems and delivering exceptional user experiences. Within Product, the SuperAnalyst team builds agentic finance capabilities, and our Forward Deployed team is how they reach customers\u2014ex-practitioners who embed with priority accounts as trusted partners, calibrate skills to each firm\u2019s methodology, and drive hands-on adoption. If you\u2019re passionate about creating industry-leading AI applications that shape the future of finance, we\u2019d love to meet you. About the Role: As an AI Deployment Lead, you are AlphaSense\u2019s industry professional defining and driving product roadmap by working directly with marquee financial services clients. You have front-office finance experience, intuition for how to use AI in your workflows, and interest in blending product development and forward deployed adoption of AI. You\u2019ll work cross-functionally across Product and GTM, leading AlphaSense\u2019s effort to reinvent the workflows of investment banks into agentic capabilities and applications on top of our platform. This means scoping core client processes & work product, building trusted client relationships, designing new AI use cases, and driving adoption. In marquee engagements, you drive towards the goal of having SuperAnalyst \u201cfully deployed\u201d for each bank by making SuperAnalyst core to how their teams research, pitch, model, and execute. What You\u2019ll Do: Be the trusted expert in the room: Lead forward-deployed client engagements to build bespoke AI applications and fine-tune our product for specific workflows and outcomes. Lead GTM demos that show clients what SuperAnalyst does for their real work (company research, financial modeling, valuation, and deliverables). Build the relationships that drive partnership and product adoption: As the domain voice in the earliest conversations, anticipate how bankers think and build the trusted, consultative relationships that establish AlphaSense\u2019s credibility and carry an evaluation toward a decision. Own the proof-of-value: Scope evaluations that feel bespoke to each bank, build and calibrate custom skills to their coverage groups, product areas, and deal workflows. Set success criteria with the prospect up front, tie them to the outcomes leadership cares about, and produce th",
    "posted": "2026-12-29T19:21:43+00:00",
-   "department": "Product",
+   "department": "Engineering",
    "salary_min": 145000,
    "salary_max": 200000,
    "place": "NYC",
@@ -20868,7 +20915,7 @@
     "gh:alphasense:9002817002"
    ],
    "first_seen": "2026-12-29T23:37:14+00:00",
-   "is_new": true,
+   "is_new": false,
    "team": "machine learning"
   },
   {
@@ -23604,20 +23651,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5209006007",
+   "id": "gh:andurilindustries:5322215007",
    "title": "Machine Learning Tracking Engineer",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualifications Ty",
    "posted": "2026-12-09T22:14:30+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 191000,
-   "salary_max": 254000,
+   "salary_min": 165000,
+   "salary_max": 219000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23640,8 +23687,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5209006007",
-    "gh:andurilindustries:5322215007"
+    "gh:andurilindustries:5322215007",
+    "gh:andurilindustries:5209006007"
    ],
    "first_seen": "2026-12-09T22:14:30+00:00",
    "is_new": false,
@@ -25810,6 +25857,49 @@
     "gh:point72:7297513002"
    ],
    "first_seen": "2024-08-15T21:09:55+00:00",
+   "is_new": false,
+   "team": "quantitative research"
+  },
+  {
+   "id": "gh:point72:7825863002",
+   "title": "Quantitative Software Developer",
+   "locations": [
+    "New York",
+    "New York, New York, United States"
+   ],
+   "remote": null,
+   "url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "apply_url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "body": "About Cubist: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. About our Team: KEPL is a fast-growing team at Cubist Systematic Strategies. We are specialized in medium-frequency statistical arbitrage strategies with high Sharpe. The team is made up of people from top universities and top tier trading and tech firms, including: D.E. Shaw, Two Sigma, Citadel, Meta, Google, etc. We have an open and collaborative culture, and we value rigorous research and innovative technologies. Please send CVs to kepl-talent@cubistsystematic.com with \u201c2026 KEPL QD Application\u201d in the subject line. Role: We are looking for a quantitative software developer to join our team and contribute to multiple initiatives that aim to expand our business. The candidate should be passionate about financial market, data and technology. In this team, the candidate will gain full-stack exposure and build expertise in multiple aspects of quantitative trading. Responsibilities: Improve data ETL pipeline and build tools to analyze new data efficiently. Build technologies to bolster research & trading efficiency. Expand to new markets and asset classes. Manage day-to-day operations in a fast-paced environment. Requirements Master/PhD degree in math, computer science, engineering, or other related fields. 1-3 years of professional experience in software development or data science/analytics. Strong combination of quantitative skills and programming skills. Proficiency in Python; knowledge of common data analytics tools (e.g., SQL, pandas) is a plus. Familiarity with the Linux environment. Excellent written and verbal communication skills. Willing to work in a fast-paced start-up environment. Commitment to the highest ethical standards.",
+   "posted": "2025-01-22T22:03:37+00:00",
+   "department": "Quant Management",
+   "salary_min": null,
+   "salary_max": null,
+   "place": "NYC",
+   "score": 13,
+   "band": "look",
+   "core": [
+    "anomaly detection",
+    "pipelines",
+    "python",
+    "sql"
+   ],
+   "stretch": [
+    "portfolio math",
+    "alpha research"
+   ],
+   "core_pts": 7,
+   "stretch_pts": 4,
+   "years_required": 1,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Point72",
+   "sector": "investing",
+   "ids": [
+    "gh:point72:7825863002",
+    "gh:point72:8032153002"
+   ],
+   "first_seen": "2025-01-22T22:03:37+00:00",
    "is_new": false,
    "team": "quantitative research"
   },
@@ -28065,48 +28155,6 @@
    "team": "quantitative research"
   },
   {
-   "id": "gh:point72:8032153002",
-   "title": "Quantitative Software Developer",
-   "locations": [
-    "New York",
-    "New York, New York, United States"
-   ],
-   "remote": null,
-   "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "apply_url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "body": "ABOUT CUBIST: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. RESPONSIBILITIES: Building components for both live trading and simulation Refining and increasing automation and robustness of the research infrastructure including alpha estimation, risk modeling, and backtesting components Building tools for signal blending, simulation, portfolio construction, the research framework, and dashboards Maintaining and updating the platform, ensuring its stability, robustness, and security Developing robust data checking and storage procedures Troubleshooting and resolving any systems related issues and handle the release of code fixes and enhancements REQUIREMENTS: Bachelor\u2019s degree or higher in computer science or other STEM discipline Advanced proficiency in Python and its ecosystem (numpy, pandas, polars, scikit-learn), with an understanding of Python and library internals Experience contributing to core Python numerical libraries is a huge plus (numpy, tensorflow, torch, jax) Proficiency with Linux Hands-on experience with software architecture and engineering best practices (testing, CI/CD, monitoring, profiling, version control) Strong quantitative and analytical skills; command of linear algebra, statistics, and machine learning would be helpful Proficiency with C/C++ is a plus Experience with designing and implementing trading systems is a plus Commitment to the highest ethical standards",
-   "posted": "2025-01-22T22:03:37+00:00",
-   "department": "Quant Management",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 12,
-   "band": "look",
-   "core": [
-    "risk",
-    "anomaly detection",
-    "python"
-   ],
-   "stretch": [
-    "portfolio math",
-    "alpha research"
-   ],
-   "core_pts": 6,
-   "stretch_pts": 4,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Point72",
-   "sector": "investing",
-   "ids": [
-    "gh:point72:8032153002",
-    "gh:point72:7825863002"
-   ],
-   "first_seen": "2025-01-22T22:03:37+00:00",
-   "is_new": false,
-   "team": "quantitative research"
-  },
-  {
    "id": "gh:reddit:8029120",
    "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
    "locations": [
@@ -28722,17 +28770,17 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5308619007",
+   "id": "gh:andurilindustries:5340377007",
    "title": "Radar Research Scientist",
    "locations": [
     "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
     "Fort Collins, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308619007?gh_jid=5308619007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308619007?gh_jid=5308619007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340377007?gh_jid=5340377007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5340377007?gh_jid=5340377007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About Anduril Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century's most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril's family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team The Battlespace Awareness (BA) Radar team develops radar systems that address national security challenges for America and its allies. We own the full product lifecycle, from concepts and architectures through fielding and sustainment. Working across hardware, software, and firmware, in both the RF and digital domains, we turn raw sensor data into detections, measurements, tracks, and useful mission decisions. You will work with an interdisciplinary team to develop new capabilities, test prototypes, and mature those prototypes into products. About the Job We are looking for a Radar Research Scientist to develop mathematically principled algorithms, physics-based models, and analysis tools that improve radar performance. You will turn a mission or engineering question into a tractable technical problem, build a working prototype or simulation, and use data to determine whether the result holds up. The work connects propagation and scattering, antenna and RF behavior, waveforms, signal processing, detection, and tracking. You might investigate a discrepancy between simulation and field data, model the effect of multipath or hardware impairments, or evaluate a new detection or estimation method. Your results will help hardware and software engineers understand what limits performance and decide what to build next. Our modeling and analysis code is primarily Python. Strong mathematical foundations, thoughtful experimentation, and clear explanations matter more than prior radar experience. Candidates from communications, physics, applied mathematics, or related sensing fields can bring valuable perspectives. This is a hands-on scientific-computing role, not a requirement to own production C++, CUDA, or RTL. What You'll Do Formulate mathematical and physical models that answer practical questions about radar performance, with explicit assumptions and limitations. Prototype signal-processing, detection, estimation, array-processing, or tracking algorithms and compare them against existing method",
-   "posted": "2026-11-24T20:02:05+00:00",
+   "posted": "2026-12-30T00:19:07+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering",
    "salary_min": 165000,
    "salary_max": 218000,
@@ -28758,10 +28806,10 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5308619007"
+    "gh:andurilindustries:5340377007"
    ],
-   "first_seen": "2026-11-24T20:02:05+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-30T06:23:48+00:00",
+   "is_new": true,
    "team": "machine learning"
   },
   {
