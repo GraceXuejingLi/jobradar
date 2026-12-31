@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T06:20:02+00:00",
+ "generated_at": "2026-12-31T19:49:54+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20715,
+ "postings_scanned": 20707,
  "new_this_run": 0,
  "last_new_at": "2026-12-31T01:43:34+00:00",
- "posted_7d": 342,
+ "posted_7d": 319,
  "matched_7d": 7,
  "errors": [
   {
@@ -224,7 +224,7 @@
    "sector": "ai",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/cresta",
-   "matches": 6,
+   "matches": 5,
    "keys": [
     "cresta"
    ]
@@ -4259,8 +4259,8 @@
    "body": "About the Team Agentic Foundations, part of New Verticals ML, builds the core AI/ML intelligence that powers high-quality, scalable agents at DoorDash, and proves it through flagship agent experiences such as the Ask grocery assistant. We operate as a closed loop: new models, evals, and representations make our agents better, and real-world agent usage surfaces the gaps that drive our next foundations work. About the Role We\u2019re looking for a Senior Machine Learning Engineer to join Agentic Foundations with a primary focus on Vertical Agent Development. You will own the continuous improvement of our flagship agents, starting with the Ask Assistant, using an eval-driven loop to make them faster, more cost-efficient, and more reliable for millions of customers. You will also help us bring this approach to new agentic experiences for Merchants and Dashers, turning promising ideas into production-ready agents. This is a chance to work at the intersection of LLMs, agents, post-training, and evals on problems that ship. You will partner closely with engineers working on agentic memory, agent-compatible product representations, and post-training of small language models (SLMs), so that what we learn from production agents feeds directly back into our foundations, and what we build there makes our agents better. You will report into the engineering lead on our New Verticals AI/ML team. We expect this role to be hybrid with some time in-office and some time remote. You\u2019re excited about this opportunity because you will\u2026 Raise the quality of our Consumer agents: build and refine our eval harness-optimization loop to pinpoint failure modes, then iterate on prompts, tools, skills, and context, and measure the impact on real customer tasks. Find the best balance of quality, latency, and cost: run rigorous experiments, including fine-tuning open-weights models and deploying small language models (SLMs) where they can replace or augment larger LLMs. Launch new agents: take agentic opportunities for Merchants and Dashers from early exploration to production. Turn foundations into product impact: work with teammates on agentic memory, agent-compatible product representations, and post-training SLMs for steerable generative recommendation, and bring those capabilities into production agents. Shape the roadmap: partner with engineering, product, and business leaders to define an ML-driven strategy for our fast-growing grocery and retail delivery business. We\u2019re excited about you because you have\u2026 3+ years of industry ML experience, including hands-on work building and shipping LLM-based agents (tool use, context management, prompting, guardrails) and improving them with evals and data Experience with post-training or fine-tuning of open-weights models (e.g., SFT, preference optimization, or RL), ideally including small language models, and sound judgment on quality, latency, and cost trade-offs Strong foundation in NLP and machine learning, with proficiency in Python and frameworks such as PyTorch or TensorFlow M.S. or PhD in Computer Science, Statistics, Math, or another quantitative field, or equivalent practical experience, plus a collaborative, growth-minded approach and a drive for measurable impact Compensation The successful candidate\u2019s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base sa",
    "posted": "2026-10-13T17:38:05+00:00",
    "department": "341 Executive Engineering",
-   "salary_min": 167800,
-   "salary_max": 246800,
+   "salary_min": 175400,
+   "salary_max": 258000,
    "place": "US",
    "score": 29,
    "band": "strong",
@@ -6840,52 +6840,6 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:cresta:5486727008",
-   "title": "Applied Data Scientist ",
-   "locations": [
-    "United States (Remote)",
-    "US (Remote)"
-   ],
-   "remote": null,
-   "url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
-   "apply_url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
-   "body": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta\u2019s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world\u2019s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to power world-class customer experiences every day. Born from the Stanford AI Lab, Cresta has raised more than $270 million from the world\u2019s leading investors, including a16z, Greylock, and Sequoia. Cresta\u2019s leadership includes some of the leading minds in AI today. Our CEO, Ping Wu , founded and led Google's Contact Center AI and Vertex AI platforms before joining Cresta to build the future of AI-driven customer experiences. Over the next few years, AI is going to redefine how people all over the world interact with businesses every day. Come build that future at Cresta. About the Role: As an Applied Data Scientist on our Insights team, you will help pioneer the next generation of Cresta features that power how enterprises understand and optimize every customer interaction. You\u2019ll partner directly with Product Managers, Machine Learning Engineers, other Data Scientists, and a set of strategic design-partner customers to solve their biggest challenges. If you love working from first principles in a rapid iteration loop with customers - this is your chance to have an outsized impact on the customer experience industry. What You\u2019ll Do: Co-develop new capabilities with a small number of high-impact enterprise customers along with our product, engineering, and design teams; using their real workflows and constraints as your testbed Communicate effectively across all levels of the organization Plan and run short, focused design-partner engagements (days to weeks) where you ship early versions, collect structured feedback, and iterate quickly Generalize learnings from each design partner into reusable, productized capabilities rather than one-off bespoke models Partner with domain experts to curate high-quality eval guidelines and datasets for domains such as CSAT prediction and outcome prediction (across both human<>human and human<>AI interactions) Use the best tools + models for the job (simple and interpretable where it matters, sophisticated where it can drive outsized value Write clear specs and experiment reports that make tradeoffs and assumptions explicit Stay close to the research frontier in ML/AI, LLMs, and evals , translating promising ideas into pragmatic, shippable improvements Where applicable, help translate your solutions into publications, whitepapers, technical blogs, etc. What We\u2019re Looking For: 1-3 years building and shipping models for real-world business applications, ideally in NLP and LLM-based systems Strong proficiency in Python and standard ML / data tooling (e.g., SQL, data pipelines, experiment frameworks) World-class first principles thinking and ML intuition Ability to turn ambiguous product asks into crisp problem statements, eval specs, metrics, and hypotheses Experience working directly with customers or internal stakeholders to understand constraints, explain tradeoffs, and iterate on solutions Comfort working with design-partner style engagements where requirements evolve rapidly and you\u2019re expected to co-create the solution Track record of building evaluation suites that go beyond sing",
-   "posted": "2026-11-18T17:29:52+00:00",
-   "department": "Product",
-   "salary_min": 155000,
-   "salary_max": 185000,
-   "place": "Remote US",
-   "score": 24,
-   "band": "strong",
-   "core": [
-    "anomaly detection",
-    "LLM work",
-    "agents",
-    "NLP",
-    "pipelines",
-    "stakeholders",
-    "python",
-    "sql"
-   ],
-   "stretch": [
-    "experimentation",
-    "evals"
-   ],
-   "core_pts": 17,
-   "stretch_pts": 7,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Cresta",
-   "sector": "ai",
-   "ids": [
-    "gh:cresta:5486727008"
-   ],
-   "first_seen": "2026-11-18T17:29:52+00:00",
-   "is_new": false,
-   "team": "data science"
-  },
-  {
    "id": "ab:dave:a32abb6b-b928-46e5-9eaf-9f5503aca22c",
    "title": "Senior Data Analyst",
    "locations": [
@@ -7831,8 +7785,8 @@
    "body": "About the Role DoorDash is building an AI Research org from the ground up, and we're hiring our founding researchers. This is not a role inside an existing team \u2014 it's a role that defines what the team becomes. You'll have an outsized influence on the research agenda, hiring, culture, infrastructure choices, and how research connects to the rest of DoorDash. DoorDash sits on a uniquely valuable substrate for AI research: a real-world, multi-sided marketplace operating at massive scale, with millions of consumers, merchants, and Dashers generating data that no academic lab and few companies can access. We want to build a research org that takes that seriously \u2014 one that produces work the broader field cares about, and that fundamentally reshapes how local commerce works. You should apply if you want to do ambitious, publishable research in an environment with the data, compute, and operational reach to actually deploy what you build. What You'll Do Set the research agenda for one or more areas of DoorDash AI Research, in close collaboration with the founding team and leadership Lead high-impact research projects end-to-end \u2014 from problem framing through publication and, where appropriate, production deployment Help build the team \u2014 interview, recruit, and mentor researchers, engineers, and fellows joining the org Shape the org's culture and operating model \u2014 how we publish, how we collaborate with product teams, how we balance open research with proprietary work Partner across DoorDash with ML platform, product, and operations teams to identify the highest-leverage research bets and translate findings into real-world impact What You'll Have Access To Novel proprietary data at marketplace scale \u2014 logistics traces, merchant operations, consumer behavior, real-time supply and demand signals, and longitudinal data unavailable anywhere else Scalable data collection \u2014 ability to design and run structured data collection, leveraging DoorDash\u2019s world-class operational scale, from in-the-wild image and video capture to operational task demonstrations and human-in-the-loop annotation, at a scale and physical-world coverage no other org can match High compute budgets for training and inference, sized to support frontier-scale experimentation including large-model pre-training and post-training, RL training runs, and large-scale evaluation sweeps Full research infrastructure \u2014 DoorDash's internal RL stack, RL environments built on real operational systems, training and evaluation pipelines, and agent evaluation harnesses, with engineering support to extend them as your research demands Direct access to leadership \u2014 a seat at the table for the decisions that shape the research org, with the autonomy to operate as a principal-level researcher Publication freedom \u2014 we expect and support publication at top venues (NeurIPS, ICML, ICLR, RSS, CoRL, KDD, etc.) with a fast, supportive internal review process Compute and data for external collaborators \u2014 budget to bring in academic collaborators, fellows, and visiting researchers as your agenda requires Research Areas We are broadly interested in researchers across the following areas, though the right candidate may reshape this list: Agentic systems for logistics and local commerce \u2014 long-horizon planning, tool use, multi-agent coordination, and evaluation methodologies for agents operating in physical-world marketplaces Memory and personalization \u2014 transfer RL, continual learning, harness-based improvements",
    "posted": "2026-08-04T16:00:31+00:00",
    "department": "341 Executive Engineering",
-   "salary_min": 203500,
-   "salary_max": 299300,
+   "salary_min": 215600,
+   "salary_max": 317000,
    "place": "US",
    "score": 23,
    "band": "stretch",
@@ -10805,9 +10759,9 @@
    "id": "gh:block:5434325008",
    "title": "Senior Analytics Engineer, AI & DX Analytics",
    "locations": [
-    "Bay Area, CA, United States of America",
+    "New York, NY, United States of America",
     "US - NH - Remote",
-    "New York, NY, United States of America"
+    "Bay Area, CA, United States of America"
    ],
    "remote": null,
    "url": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
@@ -10841,8 +10795,8 @@
    "company": "Block",
    "sector": "fintech",
    "ids": [
-    "gh:block:5424561008",
-    "gh:block:5434325008"
+    "gh:block:5434325008",
+    "gh:block:5424561008"
    ],
    "first_seen": "2026-09-17T16:08:50+00:00",
    "is_new": false,
@@ -12465,8 +12419,8 @@
    "body": "About the Team DoorDash's MDX team sits within Machine Learning Platform and builds the shared foundation that ML engineers across DoorDash, Wolt, and Deliveroo rely on to build and run ML-powered products. We work across the full ML lifecycle: feature engineering, training, evaluation, deployment, serving, and monitoring. Our mission is to increase the velocity and reliability of ML-driven business impact across the company. A central pillar of that work is agentic infrastructure. We are building systems that let agents accelerate and operate the ML workflow itself, including auto research, where agents explore and iterate on modeling ideas, and self-healing systems that detect, diagnose, and remediate failures in ML pipelines and production models with minimal human intervention. About the Role You will join a small, high-leverage team building the agentic layer of DoorDash's ML infrastructure. You'll design and build the systems that let agents accelerate how ML engineers across DoorDash, Wolt, and Deliveroo develop, ship, and operate models. That includes auto research systems that explore and iterate on modeling ideas, and agentic developer support that helps ML engineers move through training, evaluation, deployment, and debugging faster. You'll own well-scoped components end to end, from design through production, working across agent orchestration, tooling and integrations with our ML platform, evaluation of agent behavior, and observability. This role is ideal for an engineer with a strong backend foundation who is excited to apply AI agents to real engineering workflows, learns quickly, and wants to grow into technical leadership in a fast-moving area where model capabilities, tooling, and best practices change month to month. You're excited about this opportunity because you will\u2026 Build agentic systems that increase the velocity of ML development across DoorDash, Wolt, and Deliveroo, helping ML engineers get from idea to production model faster. Design and implement infrastructure that lets agents propose, run, and evaluate modeling experiments. Build agentic developer support for the ML lifecycle, such as agents that help engineers set up training jobs, debug failing pipelines, review model deployments, and navigate our platform. Develop evaluation and observability for agent behavior, so we can measure whether agents are actually helping, catch regressions early, and build the trust needed to give them more autonomy. Work with production standards in mind, including reliability, safety guardrails, cost controls, monitoring, and clear playbooks, so that agentic workflows can run against real ML systems. Partner closely with ML engineers, data scientists, and platform teams to understand where their time goes and turn those workflows into durable, reusable platform capabilities. Grow quickly in a fast-moving area, with the chance to shape how agents are used to build and operate ML systems at a company of this scale. We're excited about you because\u2026 B.S., M.S., or PhD in Computer Science or equivalent 2+ years of industry experience in software engineering Hands-on experience building ML infrastructure in production including feature engineering and feature stores, data pipelines for ML, training and experimentation platforms, model evaluation, deployment, serving and inference, or monitoring Strong backend engineering fundamentals, especially in Python and distributed systems Experience operating systems in production, inclu",
    "posted": "2026-10-15T00:31:07+00:00",
    "department": "313 Infrastructure Engineering",
-   "salary_min": 130600,
-   "salary_max": 192000,
+   "salary_min": 136000,
+   "salary_max": 200000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -18898,7 +18852,7 @@
    "remote": null,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-   "body": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. Applications are now open for our January cohort - apply here by October 30. Anthropic Fellows Program overview The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to promising technical talent - regardless of previous experience. Fellows will primarily use external infrastructure (e.g. open-source models, public APIs) to work on an empirical project aligned with our research priorities, with the goal of producing a public output (e.g. a paper submission). In one of our earlier cohorts, over 80% of fellows produced papers. We run multiple cohorts of Fellows each year and review applications on a rolling basis. What to expect 4 months of full-time research Direct mentorship from Anthropic researchers Access to a shared workspace (in either Bay Area, California, Toronto, Canada, or London, UK) Connection to the broader AI safety and security research community Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR + benefits (these vary by country) Funding for compute (~$15k/month) and other research expenses Interview process The interview process will include an initial application & reference check, technical assessments & interviews, and a research discussion. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Compensation The expected base stipend for this role is 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR per week, with an expectation of 40 hours per week for 4 months (with possible extension). Across the workstreams, you may be a good fit if you: Are motivated by making sure AI is safe and beneficial for society as a whole Are excited to transition into empirical AI research and would be interested in a full-time role at Anthropic Have a strong technical background in computer science, mathematics, or physics Thrive in fast-paced, collaborative environments Can implement ideas quickly and communicate clearly Strong candidates may also have: Strong background in a discipline relevant to a specific Fellows workstream (e.g. economics, social sciences, or cybersecurity) Experience in areas of research or engineering related to their workstream Candidates must be: Fluent in Python programming Available to work full-time on the Fellows program AI Safety Fellows Mentors, research areas, & past projects Fellows will undergo a project selection & mentor matching process. Potential mentors include: Alex Tamkin Nina Panickssery Trenton Bricken Collin Burns Fabien Roger Samuel Marks Kyle Fish Ethan Perez Our mentors will",
+   "body": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. Anthropic Fellows Program overview The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to promising technical talent - regardless of previous experience. Fellows will primarily use external infrastructure (e.g. open-source models, public APIs) to work on an empirical project aligned with our research priorities, with the goal of producing a public output (e.g. a paper submission). In one of our earlier cohorts, over 80% of fellows produced papers. We run multiple cohorts of Fellows each year and review applications on a rolling basis. Apply at the bottom of this page. We are accepting applications on a rolling basis for upcoming cohorts. What to expect 4 months of full-time research Direct mentorship from Anthropic researchers Access to a shared workspace Connection to the broader AI safety and security research community Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD + benefits (these vary by country) Funding for compute (~$15k/month) and other research expenses Interview process The interview process will include an initial application, assessments, and interviews. We may ask for references later in the process as well. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Compensation The expected base stipend for this role is 4,615 USD / 3,440 GBP / 6,470 CAD per week, with an expectation of 40 hours per week for 4 months (with possible extension). Across the workstreams, you may be a good fit if you: Are motivated by making sure AI is safe and beneficial for society as a whole Are excited to transition into empirical AI research and would be interested in a full-time role at Anthropic Have a strong technical background in computer science, mathematics, or physics Thrive in fast-paced, collaborative environments Can implement ideas quickly and communicate clearly Strong candidates may also have: Strong background in a discipline relevant to a specific Fellows workstream (e.g. economics, social sciences, or cybersecurity) Experience in areas of research or engineering related to their workstream Candidates must be: Fluent in Python programming Available to work full-time on the Fellows program AI Safety Fellows Mentors, research areas, & past projects Fellows will undergo a project selection & mentor matching process. Potential mentors include: Alex Tamkin Nina Panickssery Trenton Bricken Collin Burns Fabien Roger Samuel Marks Kyle Fish Ethan Perez Note: You may research mentors' prior work, but all applications must go ",
    "posted": "2026-04-10T00:28:23+00:00",
    "department": "AI Research & Engineering",
    "salary_min": null,
@@ -18941,7 +18895,7 @@
    "remote": null,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-   "body": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. Anthropic Fellows Program overview The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to promising technical talent - regardless of previous experience. Fellows will primarily use external infrastructure (e.g. open-source models, public APIs) to work on an empirical project aligned with our research priorities, with the goal of producing a public output (e.g. a paper submission). In one of our earlier cohorts, over 80% of fellows produced papers. We run multiple cohorts of Fellows each year and review applications on a rolling basis. Apply at the bottom of this page. We are accepting applications on a rolling basis for upcoming cohorts. What to expect 4 months of full-time research Direct mentorship from Anthropic researchers Access to a shared workspace Connection to the broader AI safety and security research community Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR + benefits (these vary by country) Funding for compute (~$15k/month) and other research expenses Interview process The interview process will include an initial application, assessments, and interviews. We may ask for references later in the process as well. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Compensation The expected base stipend for this role is 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR per week, with an expectation of 40 hours per week for 4 months (with possible extension). ML Systems & Performance Fellows Mentors, research areas, & past projects Fellows will undergo a project selection & mentor matching process. Potential mentors include: Alwin Peng Zygi Straznickas Note: You may research mentors' prior work, but all applications must go through the official form, not the mentors. For a past example of an engineering-heavy project, see: AI agents find $4.6M in blockchain smart contract exploits Projects in this workstream may include: Building a CPU simulator for accelerator workloads Adding backends for different accelerators on an open source project Building on demand infrastructure for other infrastructure heavy fellows projects Building complex synthetic data or environment pipelines Unique candidate criteria You might be a particularly great fit for this workstream if you: Have strong software engineering skills with experience building complex ML systems Can balance research exploration with engineering rigor and operational reliability Enjoy collaborating across research and engineering disciplines Are comfortabl",
+   "body": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. Anthropic Fellows Program overview The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to promising technical talent - regardless of previous experience. Fellows will primarily use external infrastructure (e.g. open-source models, public APIs) to work on an empirical project aligned with our research priorities, with the goal of producing a public output (e.g. a paper submission). In one of our earlier cohorts, over 80% of fellows produced papers. We run multiple cohorts of Fellows each year and review applications on a rolling basis. Apply at the bottom of this page. We are accepting applications on a rolling basis for upcoming cohorts. What to expect 4 months of full-time research Direct mentorship from Anthropic researchers Access to a shared workspace Connection to the broader AI safety and security research community Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD + benefits (these vary by country) Funding for compute (~$15k/month) and other research expenses Interview process The interview process will include an initial application, assessments, and interviews. We may ask for references later in the process as well. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Compensation The expected base stipend for this role is 4,615 USD / 3,440 GBP / 6,470 CAD per week, with an expectation of 40 hours per week for 4 months (with possible extension). ML Systems & Performance Fellows Mentors, research areas, & past projects Fellows will undergo a project selection & mentor matching process. Potential mentors include: Alwin Peng Zygi Straznickas Note: You may research mentors' prior work, but all applications must go through the official form, not the mentors. For a past example of an engineering-heavy project, see: AI agents find $4.6M in blockchain smart contract exploits Projects in this workstream may include: Building a CPU simulator for accelerator workloads Adding backends for different accelerators on an open source project Building on demand infrastructure for other infrastructure heavy fellows projects Building complex synthetic data or environment pipelines Unique candidate criteria You might be a particularly great fit for this workstream if you: Have strong software engineering skills with experience building complex ML systems Can balance research exploration with engineering rigor and operational reliability Enjoy collaborating across research and engineering disciplines Are comfortable working with large-sca",
    "posted": "2026-04-10T00:30:30+00:00",
    "department": "AI Research & Engineering",
    "salary_min": null,
@@ -19314,7 +19268,7 @@
    "title": "Associate, Strategy and Operations Fraud",
    "locations": [
     "United States - Remote",
-    "New York City, NY"
+    "New York"
    ],
    "remote": null,
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502135",
@@ -19322,8 +19276,8 @@
    "body": "About the Team The Fraud team is looking for a Strategy & Operations Associate to reduce the cost of fraud and build solutions to protect our platform from would-be fraudsters. You\u2019ll specifically be focused on creating our strategy and executing against ambitious goals around reducing Dasher fraud, sitting at the intersection between understanding dasher behavior that suggests fraud and the appropriate enforcements and working with our growth teams on scaling new verticals safely. You'll investigate cases of fraud and brainstorm solutions to reduce fraud in the long-term. Most importantly, you'll help promote the delicate balance between providing our users the best experience possible while keeping bad actors at bay. About the Role You are a data-driven truth seeker and strategic operator. You combine business context and analytics to identify problem areas and implement tailored solutions, while aligning others, empowering teams, and driving collaboration across the company. Sound like you? Read on\u2026 You're excited about this opportunity because you will\u2026 Have a chance to define and implement DoorDash\u2019s strategy in Dasher fraud and be responsible for delivering direct business impact to DoorDash Analyze fraud vectors across DoorDash's platform \u2013 complete end-to-end analysis that allows us to better identify the bad actors on our platform and improve the experience of good users Influence and engage across the company \u2013 partner with the product, engineering, analytics, and cross-functional teams to establish goals and build strategic programs Improve through experimentation \u2013 Use data-driven decision-making to run tests on everything to reduce fraud while accelerating growth We're excited about you because you have\u2026 Bachelor\u2019s Degree 2+ years of experience in consulting, strategy, operations, technology, investment banking, analytics or related experience; high-growth experience preferred Interest operating in a fast-paced, ownership-driven environment Experience contributing to large projects, hitting goals, and succeeding in a team environment Proven problem solving and analytical skills; proficiency in SQL and expertise in Excel (can maintain complex spreadsheets/sheets) are required Ability to thoughtfully consider multiple perspectives and effectively communicate them to drive understanding and alignment We expect this position to be filled by 02/19/2027 Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, prior relevant experience, and specific work location. Base salary is localized according to employee work location. DoorDash cares about you and your overall well-being. That\u2019s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours wor",
    "posted": "2026-12-18T20:39:49+00:00",
    "department": "621 Support Management",
-   "salary_min": 74800,
-   "salary_max": 110000,
+   "salary_min": 78200,
+   "salary_max": 115000,
    "place": "NYC",
    "score": 15,
    "band": "look",
@@ -19362,8 +19316,8 @@
    "body": "About the Team DoorDash\u2019s mission is to empower local economies. In the Applied AI role, you will be at the absolute forefront of agentic technology, building sophisticated AI agents end-to-end to help businesses grow, create deeply personalized customer experiences, and optimize our global logistics system at an unprecedented scale. We have an applied AI lab at DoorDash, which is a team that is small, highly motivated, and focused on engineering excellence. This team is for builders who want to see their work directly impact millions of consumers, merchants, and dashers every day. We operate with a flat structure - everyone is expected to be hands-on and contribute directly to the mission. Initiative and consistent delivery are how people grow and lead here. About the Role You'll work directly with our cofounder with direct ownership over the direction of AI research at DoorDash. In this role, you will build sophisticated AI agents end-to-end and develop robust evaluation methods to measure and improve agent performance. You will design systems and algorithms to enhance capability, as well as collect and curate human and synthetic data to optimize the behavior of these agent systems. This is hands-on work with immediate product impact at real-world scale. You're excited about this opportunity because you will\u2026 Work directly with leadership and see your research deployed at real-world scale - small team, massive reach. Move fast without bureaucracy - rapid iteration, high autonomy, and no layers of politics. Have access to global data scale, robust compute, and a platform primed for AI transformation. Shape how AI transforms commerce, building intelligent and adaptive experiences for millions of Consumers, Merchants, and Dashers. We're excited about you because you have\u2026 Experience with the latest AI tools building AI products Familiarity with building agent solutions, including context management, defining evals, measuring performance Shipped a production AI agent or something similar Experience at frontier labs (OpenAI, Anthropic, DeepMind) or top AI startups. A builder mindset - you're energized by experimentation, move quickly, and stay close to the work Strong cross-functional instincts and a natural ability to bring research and product teams together. Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Gem. How it works: Gem assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Gem or other AI-enabled tool in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. Data Retention, Privacy & Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Gem is publicly available for review at our Careers Page . Compensation The successful candidate\u2019s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience,",
    "posted": "2026-08-04T16:00:32+00:00",
    "department": "341 Executive Engineering",
-   "salary_min": 203500,
-   "salary_max": 299300,
+   "salary_min": 215600,
+   "salary_max": 317000,
    "place": "US",
    "score": 15,
    "band": "stretch",
@@ -28840,47 +28794,6 @@
    "team": "machine learning"
   },
   {
-   "id": "wd:capitalone:R1008007",
-   "title": "Sr. Data Analyst - Retail Bank",
-   "locations": [
-    "McLean, VA",
-    "Richmond, VA"
-   ],
-   "remote": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1",
-   "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1/apply",
-   "body": "Sr. Data Analyst - Retail Bank At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged by three types of work \u2013 Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within Snowflake services Basic Qualifications: Currently has, or is in the process of obtaining a Bachelor\u2019s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master\u2019s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master\u2019s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies \u2013 Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. This role is designated as a hybrid position. You are expected to adhere to Capital On",
-   "posted": "2026-12-21T00:00:00+00:00",
-   "department": "",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "US",
-   "score": 11,
-   "band": "look",
-   "core": [
-    "unstructured text",
-    "data quality",
-    "python",
-    "sql",
-    "snowflake/spark",
-    "statistical modeling"
-   ],
-   "stretch": [],
-   "core_pts": 11,
-   "stretch_pts": 0,
-   "years_required": 1,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Capital One",
-   "sector": "finance",
-   "ids": [
-    "wd:capitalone:R1008007"
-   ],
-   "first_seen": "2026-12-21T00:00:00+00:00",
-   "is_new": false,
-   "team": "data science"
-  },
-  {
    "id": "wd:capitalone:R1006224",
    "title": "Senior Data Analyst - Commercial Banking",
    "locations": [
@@ -28915,6 +28828,47 @@
    "sector": "finance",
    "ids": [
     "wd:capitalone:R1006224"
+   ],
+   "first_seen": "2026-12-18T00:00:00+00:00",
+   "is_new": false,
+   "team": "data science"
+  },
+  {
+   "id": "wd:capitalone:R1007967",
+   "title": "Senior Data Analyst - Enterprise Services",
+   "locations": [
+    "McLean, VA",
+    "Richmond, VA"
+   ],
+   "remote": null,
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Enterprise-Services_R1007967-1",
+   "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Enterprise-Services_R1007967-1/apply",
+   "body": "Senior Data Analyst - Enterprise Services At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged by three types of work \u2013 Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within Snowflake services Basic Qualifications: Currently has, or is in the process of obtaining a Bachelor\u2019s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master\u2019s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master\u2019s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies \u2013 Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. This role is designated as a hybrid position. You are expected to adhere to",
+   "posted": "2026-12-18T00:00:00+00:00",
+   "department": "",
+   "salary_min": null,
+   "salary_max": null,
+   "place": "US",
+   "score": 11,
+   "band": "look",
+   "core": [
+    "unstructured text",
+    "data quality",
+    "python",
+    "sql",
+    "snowflake/spark",
+    "statistical modeling"
+   ],
+   "stretch": [],
+   "core_pts": 11,
+   "stretch_pts": 0,
+   "years_required": 1,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Capital One",
+   "sector": "finance",
+   "ids": [
+    "wd:capitalone:R1007967"
    ],
    "first_seen": "2026-12-18T00:00:00+00:00",
    "is_new": false,
