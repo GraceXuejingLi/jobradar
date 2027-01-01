@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T01:55:08+00:00",
+ "generated_at": "2027-01-01T06:53:29+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20701,
+ "postings_scanned": 20697,
  "new_this_run": 0,
  "last_new_at": "2026-12-31T01:43:34+00:00",
- "posted_7d": 323,
+ "posted_7d": 324,
  "matched_7d": 7,
  "errors": [
   {
