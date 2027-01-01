@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T06:53:29+00:00",
+ "generated_at": "2027-01-01T19:52:05+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20697,
+ "postings_scanned": 20674,
  "new_this_run": 0,
  "last_new_at": "2026-12-31T01:43:34+00:00",
- "posted_7d": 324,
+ "posted_7d": 326,
  "matched_7d": 7,
  "errors": [
   {
@@ -864,7 +864,7 @@
    "sector": "fintech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/block",
-   "matches": 6,
+   "matches": 5,
    "keys": [
     "block",
     "cash app",
@@ -1826,7 +1826,7 @@
    "sector": "tech",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/roblox",
-   "matches": 13,
+   "matches": 12,
    "keys": [
     "roblox"
    ]
@@ -11836,20 +11836,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5318858007",
+   "id": "gh:andurilindustries:5318860007",
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril\u2019s Battlespace Awareness Command and Control Software team solves complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Our Research Scientists develop state-of-the-art algorithms and software that address scientific problems with real-world applications. Operating in small, innovative teams, we push the boundaries of what\u2019s possible to deliver advanced technologies with mission-critical applications. Our commitment doesn\u2019t end with a journal paper, conference paper, or proof-of-concept experiment. Our work is complete when our technology has been deployed in mission-critical systems and our customers in government and industry are successful. That work spans cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d We are seeking talented \u201cmagicians\u201d to join our common struggle of expanding the boundary of what\u2019s possible. ABOUT THE JOB We are looking for a Machine Learning Research Scientist to join our Battlespace Awareness team and help develop ML and AI capabilities for our software. You will combine statistical rigor with solid engineering to build real-time models that make reliable predictions under uncertainty and whose behavior people can understand and trust, taking your work from prototype through deployment in a collaborative and fast-paced engineering environment. WHAT YOU\u2019LL DO Implement and evaluate real-time ML models that quantify their own uncertainty and are understandable to the people who rely on them. Develop methods that learn from limited, noisy, or simulated data and generalize to new conditions. Evaluate model quality, including calibration, robustness, and regression testing. Use high-fidelity simulation and flexible compute clusters to measure model quality and the benefit of our technology. Apply anom",
    "posted": "2026-12-07T18:52:40+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 167000,
-   "salary_max": 222000,
+   "salary_min": 144000,
+   "salary_max": 192000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -11874,8 +11874,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5318858007",
-    "gh:andurilindustries:5318860007"
+    "gh:andurilindustries:5318860007",
+    "gh:andurilindustries:5318858007"
    ],
    "first_seen": "2026-12-07T18:52:40+00:00",
    "is_new": false,
@@ -15339,52 +15339,6 @@
    "first_seen": "2026-12-11T16:36:36+00:00",
    "is_new": false,
    "team": "data science"
-  },
-  {
-   "id": "gh:block:5442647008",
-   "title": "Senior Data Engineer, Product",
-   "locations": [
-    "Bay Area, CA, United States of America",
-    "US - CO - Denver Metro - Remote"
-   ],
-   "remote": null,
-   "url": "http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008",
-   "apply_url": "http://block.xyz/careers/jobs/5442647008?gh_jid=5442647008",
-   "body": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to our 50+ million monthly active customers. We want to redefine the world\u2019s relationship with money to make it more relatable, instantly available, and universally accessible. Today, Cash App has thousands of employees working globally across office and remote locations, with a culture geared toward innovation, collaboration and impact. We\u2019ve been a distributed team since day one, and many of our roles can be done remotely from the countries where Cash App operates. No matter the location, we tailor our experience to ensure our employees are creative, productive, and happy. The Role As a Data Engineer, you will handle everything from data architecture and modeling to data pipeline tooling and dashboarding. You will enable a range of other engineering and business teams to make impactful business decisions by laying the foundation of our large and unique datasets that span across multiple products. This role will support the product data engineering team. The Product Data Engineering Team at Block builds and maintains the curated data foundation that powers all of Block's product lines \u2014 Cash App, Square, Afterpay, and Tidal. We transform raw event streams, transactional systems, and operational data into governed, tested, and reliable analytical assets across domains including banking, lending, commerce, investing, checkout, and AI assistants. We partner with Product, Engineering, Data Science, Machine Learning, and Applied AI teams to deliver the metrics, experimentation frameworks, and ML-ready datasets that enable Block's products to grow, improve, and serve customers at scale. You Will Lead the creation and optimization of data models across eventing, customer-level, and process-level data, leveraging AI-assisted development tools to accelerate delivery. Take shared or independent technical ownership of critical data pipelines across Block \u2014 including foundational customer datasets, money transfer and movement pipelines, and the data infrastructure powering Block's experimentation platform. Build monitoring to assess data quality and lineage and further, build AI agents for false positive reduction and automated resolution. Participate in on-call rotation, monitor daily execution, diagnose and log issues, and fix business critical pipelines to ensure SLAs are met with internal stakeholders. Automate this process through AI agents to focus human effort on highest priority tasks. Work with non-technical partners and product teams to understand their needs, translate business requirements into applicable data requirements, and develop automated end-to-end solutions. You Have A minimum of 10 years of related experience with a Bachelor\u2019s degree; or 8 years and a Master\u2019s degree; or equivalent experience. High proficiency in SQL, Python, and Dbt Experience designing medium-to-large data engineering solutions and responsible for the entire lifecycle of projects including scoping, design, development, testing, deployment, and documentation Experience with ETL scheduling technologies with dependency checking, such as Airflow or Prefect, as well as Experience in schema design and dimensional data modeling Experience with ",
-   "posted": "2026-10-08T21:28:47+00:00",
-   "department": "10418 Engineering - Data & Data Science",
-   "salary_min": 168300,
-   "salary_max": 297000,
-   "place": "Remote US",
-   "score": 17,
-   "band": "stretch",
-   "core": [
-    "transaction data",
-    "payments",
-    "agents",
-    "data quality",
-    "pipelines",
-    "stakeholders",
-    "python",
-    "sql",
-    "snowflake/spark"
-   ],
-   "stretch": [
-    "experimentation"
-   ],
-   "core_pts": 17,
-   "stretch_pts": 3,
-   "years_required": 8,
-   "reach": true,
-   "salary_flag": false,
-   "company": "Block",
-   "sector": "fintech",
-   "ids": [
-    "gh:block:5442647008"
-   ],
-   "first_seen": "2026-10-08T21:28:47+00:00",
-   "is_new": false,
-   "team": "data engineering"
   },
   {
    "id": "gh:block:5481625008",
@@ -19388,10 +19342,10 @@
    "id": "gh:gleanwork:4659412005",
    "title": "Founding Forward Deployed Engineer",
    "locations": [
-    "New York, NY",
-    "Mountain View, California, United States",
     "Remote - US",
+    "Mountain View, California, United States",
     "San Francisco, California, United States",
+    "New York, NY",
     "Mountain View, CA"
    ],
    "remote": null,
@@ -19422,8 +19376,8 @@
    "company": "Glean",
    "sector": "ai",
    "ids": [
-    "gh:gleanwork:4659412005",
     "gh:gleanwork:4651991005",
+    "gh:gleanwork:4659412005",
     "gh:gleanwork:4651990005"
    ],
    "first_seen": "2026-01-21T19:55:52+00:00",
@@ -23387,20 +23341,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5322215007",
+   "id": "gh:andurilindustries:5209006007",
    "title": "Machine Learning Tracking Engineer",
    "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
+    "Waltham, Massachusetts, United States",
+    "Broomfield, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualifications Ty",
    "posted": "2026-12-09T22:14:30+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 165000,
-   "salary_max": 219000,
+   "salary_min": 191000,
+   "salary_max": 254000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23423,8 +23377,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5322215007",
-    "gh:andurilindustries:5209006007"
+    "gh:andurilindustries:5209006007",
+    "gh:andurilindustries:5322215007"
    ],
    "first_seen": "2026-12-09T22:14:30+00:00",
    "is_new": false,
@@ -23520,20 +23474,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5322234007",
+   "id": "gh:andurilindustries:5322230007",
    "title": "Senior Machine Learning Tracking Engineer",
    "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
+    "Waltham, Massachusetts, United States",
+    "Broomfield, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
-   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer- Infrastructure to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Pref",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualificat",
    "posted": "2026-12-09T22:29:46+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 190000,
-   "salary_max": 252000,
+   "salary_min": 220000,
+   "salary_max": 292000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23556,8 +23510,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5322234007",
-    "gh:andurilindustries:5322230007"
+    "gh:andurilindustries:5322230007",
+    "gh:andurilindustries:5322234007"
    ],
    "first_seen": "2026-12-09T22:29:46+00:00",
    "is_new": false,
@@ -30084,49 +30038,6 @@
     "ab:reflectionai:ee258570-a3f9-4276-9bf4-35b2b70dbc61"
    ],
    "first_seen": "2026-06-19T09:42:20+00:00",
-   "is_new": false,
-   "team": "data science"
-  },
-  {
-   "id": "gh:roblox:8127054",
-   "title": "Senior Data Scientist, Consumer Apps",
-   "locations": [
-    "San Mateo, CA, United States"
-   ],
-   "remote": null,
-   "url": "https://careers.roblox.com/jobs/8127054?gh_jid=8127054",
-   "apply_url": "https://careers.roblox.com/jobs/8127054?gh_jid=8127054",
-   "body": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences\u2013 all created by our global community of developers and creators. At Roblox, we\u2019re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We\u2019re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you\u2019ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. WHY DATA SCIENCE & ANALYTICS? The Data Science & Analytics organization's mission is to increase our speed, frequency and acumen of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, experimentation, causal inference, statistical modeling and machine learning. Aligned and partnering with product groups, we use this vast tool belt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products and measure the impact on our community of players and developers. WHY Consumer Apps? Roblox is used by tens of millions of people every day across a wide range of devices, including mobile, desktop, console, TV, and VR. The Consumer Apps team owns the app foundation that makes Roblox feel fast, fluid, and reliable for players and is dedicated to delivering superior performance, reliability, and user experience across all platforms Roblox supports. This team ensures a seamless and engaging user interface that facilitates intuitive interactions while enabling efficient, high-quality experiences across devices. Innovation is at the core of our work, as we continuously enhance features and integrate cutting-edge technologies to solve complex problems. As a Data Scientist on the team, you will help accelerate Roblox\u2019s growth by shaping how we launch and optimize Roblox across the diverse device ecosystems where people connect, play, and co-experience. You will partner with Mobile, Desktop, Console, and emerging-platform teams to identify opportunities and develop platform-specific strategies that make Roblox feel best-in-class on every device. You will use data to guide investments across platform expansion, platform-specific product experiences, and ecosystem partnerships. You will develop measurement and experimentation frameworks to understand both the direct and broader ecosystem impact of these investments, helping teams identify growth opportunities, make informed tradeoffs, and continuously improve the Roblox experience while expanding universal access. You Will: Identify high-potential platform levers and apply causal methods to understand their impact on user behavior, engagement, monetization, and other topline outcomes, translating these insights into platform-specific strategies. Develop deep expertise in the unique dynamics of each platform \u2014 including how the product is experienced, how user cohorts differ, and what drives their behavior \u2014 and proactively bring this perspective to broader research and cross-functional decision-making to identify opportunities and explain di",
-   "posted": "2026-08-24T20:30:47+00:00",
-   "department": "Data Science",
-   "salary_min": 268940,
-   "salary_max": 329280,
-   "place": "US",
-   "score": 11,
-   "band": "stretch",
-   "core": [
-    "stakeholders",
-    "python",
-    "sql",
-    "snowflake/spark",
-    "statistical modeling"
-   ],
-   "stretch": [
-    "experimentation",
-    "causal inference",
-    "product analytics"
-   ],
-   "core_pts": 6,
-   "stretch_pts": 8,
-   "years_required": 8,
-   "reach": true,
-   "salary_flag": false,
-   "company": "Roblox",
-   "sector": "tech",
-   "ids": [
-    "gh:roblox:8127054"
-   ],
-   "first_seen": "2026-08-24T20:30:47+00:00",
    "is_new": false,
    "team": "data science"
   },
