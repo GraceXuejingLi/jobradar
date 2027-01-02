@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T06:11:20+00:00",
+ "generated_at": "2027-01-02T18:24:07+00:00",
  "boards": 234,
  "boards_ok": 215,
  "postings_scanned": 20671,
  "new_this_run": 0,
  "last_new_at": "2027-01-02T01:59:03+00:00",
- "posted_7d": 323,
+ "posted_7d": 320,
  "matched_7d": 7,
  "errors": [
   {
@@ -1909,7 +1909,7 @@
    "sector": "finance",
    "ats": "workday",
    "board_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-   "matches": 83,
+   "matches": 82,
    "keys": [
     "capital one"
    ]
@@ -4474,6 +4474,104 @@
    "team": "data science"
   },
   {
+   "id": "gh:reddit:7131932",
+   "title": "Machine Learning Engineer",
+   "locations": [
+    "Remote - United States",
+    "Remote - Ontario, Canada"
+   ],
+   "remote": null,
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/7131932",
+   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131932",
+   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with the world\u2019s largest collection of human conversations. From powering personalized recommendations and search to optimizing advertising systems and marketplace dynamics, our ML engineers tackle some of the most interesting and impactful problems in large-scale applied machine learning. We hire Machine Learning Engineers across both our Consumer and Ads organizations, giving you the opportunity to work on a wide range of high-impact problems across the Reddit ecosystem. We are looking for Machine Learning Engineers who are excited to build systems end-to-end, from research and modeling to production deployment, \u2014 and who want to help shape the future of discovery, relevance, and monetization at Reddit. If you love working on complex, real-world ML problems at massive scale, this role is for you. What You\u2019ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences across the platform, including: Personalized recommendations, search, and ranking systems that help users discover the most relevant content and communities Intelligent advertising systems including ranking, bidding, measurement, and optimization Content, Advertisers, and User understanding, from building foundational content/user representations to deriving insightful signals Large-scale machine learning pipelines, model serving infrastructure, and real-time decision systems Applied AI and LLM-driven experiences that improve relevance, discovery, and user engagement You\u2019ll work on high-impact systems that operate at internet scale and directly influence user experience, advertiser value, and business outcomes. What You\u2019ll Do Design, build, and deploy production-grade machine learning models and systems at scale Own the full ML lifecycle: from problem definition and feature engineering to training, evaluation, deployment, and monitoring Build scalable data and model pipelines with strong reliability, observability, and automated retraining Work with large-scale datasets to improve ranking, recommendations, search relevance, prediction, content/user understanding, and optimization systems. Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML solutions Improve system performance across latency, throughput, and model quality metrics Research and apply state-of-the-art machine learning and AI techniques, including deep learning, graph & transformers based, and LLM evaluation/alignment Contribute to technical strategy, architecture, and long-term ML roadmap Basic Qualifications 3-5+ years of experience building, deploying, and operating machine learning systems in production Strong programming skills in Python, Java, Go, or similar languages, with solid software engineering fundamentals ML Fundamentals: a strong grasp of algorithms, from classic statistical learning (XGBoost, Random Forest",
+   "posted": "2025-08-14T18:51:26+00:00",
+   "department": "Ads Product & Engineering",
+   "salary_min": 185800,
+   "salary_max": 260100,
+   "place": "Remote US",
+   "score": 29,
+   "band": "strong",
+   "core": [
+    "LLM work",
+    "generative AI",
+    "agents",
+    "RAG",
+    "feature engineering",
+    "stakeholders",
+    "python",
+    "snowflake/spark",
+    "statistical modeling"
+   ],
+   "stretch": [
+    "benchmarks",
+    "evals",
+    "model quality"
+   ],
+   "core_pts": 21,
+   "stretch_pts": 8,
+   "years_required": 3,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Reddit",
+   "sector": "tech",
+   "ids": [
+    "gh:reddit:7131932",
+    "gh:reddit:7131934"
+   ],
+   "first_seen": "2025-08-14T18:51:26+00:00",
+   "is_new": false,
+   "team": "machine learning"
+  },
+  {
+   "id": "gh:reddit:6960831",
+   "title": "Senior Machine Learning Engineer",
+   "locations": [
+    "Remote - United States",
+    "Remote - Ontario, Canada"
+   ],
+   "remote": null,
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
+   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
+   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with the world\u2019s largest collection of human conversations. From powering personalized recommendations and search to optimizing advertising systems and marketplace dynamics, our ML engineers tackle some of the most interesting and impactful problems in large-scale applied machine learning. We hire Machine Learning Engineers across both our Consumer and Ads organizations, giving you the opportunity to work on a wide range of high-impact problems across the Reddit ecosystem. We are looking for Machine Learning Engineers who are excited to build systems end-to-end, from research and modeling to production deployment, \u2014 and who want to help shape the future of discovery, relevance, and monetization at Reddit. If you love working on complex, real-world ML problems at massive scale, this role is for you. What You\u2019ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences across the platform, including: Personalized recommendations, search, and ranking systems that help users discover the most relevant content and communities Intelligent advertising systems including ranking, bidding, measurement, and optimization Content, Advertisers, and User understanding, from building foundational content/user representations to deriving insightful signals Large-scale machine learning pipelines, model serving infrastructure, and real-time decision systems Applied AI and LLM-driven experiences that improve relevance, discovery, and user engagement You\u2019ll work on high-impact systems that operate at internet scale and directly influence user experience, advertiser value, and business outcomes. What You\u2019ll Do Design, build, and deploy production-grade machine learning models and systems at scale Own the full ML lifecycle: from problem definition and feature engineering to training, evaluation, deployment, and monitoring Build scalable data and model pipelines with strong reliability, observability, and automated retraining Work with large-scale datasets to improve ranking, recommendations, search relevance, prediction, content/user understanding, and optimization systems. Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML solutions Improve system performance across latency, throughput, and model quality metrics Research and apply state-of-the-art machine learning and AI techniques, including deep learning, graph & transformers based, and LLM evaluation/alignment Contribute to technical strategy, architecture, and long-term ML roadmap Basic Qualifications 3-5+ years of experience building, deploying, and operating machine learning systems in production Strong programming skills in Python, Java, Go, or similar languages, with solid software engineering fundamentals ML Fundamentals: a strong grasp of algorithms, from classic statistical learning (XGBoost, Random Forest",
+   "posted": "2025-08-14T19:50:35+00:00",
+   "department": "ML & Search",
+   "salary_min": 216700,
+   "salary_max": 303400,
+   "place": "Remote US",
+   "score": 29,
+   "band": "strong",
+   "core": [
+    "LLM work",
+    "generative AI",
+    "agents",
+    "RAG",
+    "feature engineering",
+    "stakeholders",
+    "python",
+    "snowflake/spark",
+    "statistical modeling"
+   ],
+   "stretch": [
+    "benchmarks",
+    "evals",
+    "model quality"
+   ],
+   "core_pts": 21,
+   "stretch_pts": 8,
+   "years_required": 3,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Reddit",
+   "sector": "tech",
+   "ids": [
+    "gh:reddit:6960831",
+    "gh:reddit:6960833"
+   ],
+   "first_seen": "2025-08-14T19:50:35+00:00",
+   "is_new": false,
+   "team": "machine learning"
+  },
+  {
    "id": "gh:scaleai:4750929005",
    "title": "Data Quality & Operations Lead, Gen AI",
    "locations": [
@@ -4651,102 +4749,6 @@
     "gh:datadog:6572669"
    ],
    "first_seen": "2025-01-24T14:48:23+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
-   "id": "gh:reddit:7131934",
-   "title": "Machine Learning Engineer",
-   "locations": [
-    "Remote - Ontario, Canada",
-    "Remote - United States"
-   ],
-   "remote": null,
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
-   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
-   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with the world\u2019s largest collection of human conversations. From powering personalized recommendations and search to optimizing advertising systems and marketplace dynamics, our ML engineers tackle some of the most interesting and impactful problems in large-scale applied machine learning. We hire Machine Learning Engineers across both our Consumer and Ads organizations, giving you the opportunity to work on a wide range of high-impact problems across the Reddit ecosystem. We are looking for Machine Learning Engineers who are excited to build systems end-to-end, from research and modeling to production deployment, \u2014 and who want to help shape the future of discovery, relevance, and monetization at Reddit. If you love working on complex, real-world ML problems at massive scale, this role is for you. What You\u2019ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences across the platform, including: Personalized recommendations, search, and ranking systems that help users discover the most relevant content and communities Intelligent advertising systems including ranking, bidding, measurement, and optimization Content, Advertisers, and User understanding, from building foundational content/user representations to deriving insightful signals Large-scale machine learning pipelines, model serving infrastructure, and real-time decision systems Applied AI and LLM-driven experiences that improve relevance, discovery, and user engagement You\u2019ll work on high-impact systems that operate at internet scale and directly influence user experience, advertiser value, and business outcomes. What You\u2019ll Do Design, build, and deploy production-grade machine learning models and systems at scale Own the full ML lifecycle: from problem definition and feature engineering to training, evaluation, deployment, and monitoring Build scalable data and model pipelines with strong reliability, observability, and automated retraining Work with large-scale datasets to improve ranking, recommendations, search relevance, prediction, content/user understanding, and optimization systems. Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML solutions Improve system performance across latency, throughput, and model quality metrics Research and apply state-of-the-art machine learning and AI techniques, including deep learning, graph & transformers based, and LLM evaluation/alignment Contribute to technical strategy, architecture, and long-term ML roadmap Basic Qualifications 3-5+ years of experience building, deploying, and operating machine learning systems in production Strong programming skills in Python, Java, Go, or similar languages, with solid software engineering fundamentals ML Fundamentals: a strong grasp of algorithms, from classic statistical learning (XGBoost, Random Forest",
-   "posted": "2025-08-14T18:51:26+00:00",
-   "department": "Ads Product & Engineering",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "Remote US",
-   "score": 28,
-   "band": "strong",
-   "core": [
-    "LLM work",
-    "generative AI",
-    "agents",
-    "RAG",
-    "feature engineering",
-    "stakeholders",
-    "python",
-    "snowflake/spark",
-    "statistical modeling"
-   ],
-   "stretch": [
-    "evals",
-    "model quality"
-   ],
-   "core_pts": 21,
-   "stretch_pts": 7,
-   "years_required": 3,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Reddit",
-   "sector": "tech",
-   "ids": [
-    "gh:reddit:7131934",
-    "gh:reddit:7131932"
-   ],
-   "first_seen": "2025-08-14T18:51:26+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
-   "id": "gh:reddit:6960833",
-   "title": "Senior Machine Learning Engineer",
-   "locations": [
-    "Remote - Ontario, Canada",
-    "Remote - United States"
-   ],
-   "remote": null,
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/6960833",
-   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/6960833",
-   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . At Reddit, machine learning sits at the heart of how millions of people discover, connect, and engage with the world\u2019s largest collection of human conversations. From powering personalized recommendations and search to optimizing advertising systems and marketplace dynamics, our ML engineers tackle some of the most interesting and impactful problems in large-scale applied machine learning. We hire Machine Learning Engineers across both our Consumer and Ads organizations, giving you the opportunity to work on a wide range of high-impact problems across the Reddit ecosystem. We are looking for Machine Learning Engineers who are excited to build systems end-to-end, from research and modeling to production deployment, \u2014 and who want to help shape the future of discovery, relevance, and monetization at Reddit. If you love working on complex, real-world ML problems at massive scale, this role is for you. What You\u2019ll Work On As a Machine Learning Engineer at Reddit, you will design and build production ML systems that power core experiences across the platform, including: Personalized recommendations, search, and ranking systems that help users discover the most relevant content and communities Intelligent advertising systems including ranking, bidding, measurement, and optimization Content, Advertisers, and User understanding, from building foundational content/user representations to deriving insightful signals Large-scale machine learning pipelines, model serving infrastructure, and real-time decision systems Applied AI and LLM-driven experiences that improve relevance, discovery, and user engagement You\u2019ll work on high-impact systems that operate at internet scale and directly influence user experience, advertiser value, and business outcomes. What You\u2019ll Do Design, build, and deploy production-grade machine learning models and systems at scale Own the full ML lifecycle: from problem definition and feature engineering to training, evaluation, deployment, and monitoring Build scalable data and model pipelines with strong reliability, observability, and automated retraining Work with large-scale datasets to improve ranking, recommendations, search relevance, prediction, content/user understanding, and optimization systems. Partner cross-functionally with Product, Data Science, Infrastructure, and Engineering teams to translate complex problems into ML solutions Improve system performance across latency, throughput, and model quality metrics Research and apply state-of-the-art machine learning and AI techniques, including deep learning, graph & transformers based, and LLM evaluation/alignment Contribute to technical strategy, architecture, and long-term ML roadmap Basic Qualifications 3-5+ years of experience building, deploying, and operating machine learning systems in production Strong programming skills in Python, Java, Go, or similar languages, with solid software engineering fundamentals ML Fundamentals: a strong grasp of algorithms, from classic statistical learning (XGBoost, Random Forest",
-   "posted": "2025-08-14T19:50:35+00:00",
-   "department": "ML & Search",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "Remote US",
-   "score": 28,
-   "band": "strong",
-   "core": [
-    "LLM work",
-    "generative AI",
-    "agents",
-    "RAG",
-    "feature engineering",
-    "stakeholders",
-    "python",
-    "snowflake/spark",
-    "statistical modeling"
-   ],
-   "stretch": [
-    "evals",
-    "model quality"
-   ],
-   "core_pts": 21,
-   "stretch_pts": 7,
-   "years_required": 3,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Reddit",
-   "sector": "tech",
-   "ids": [
-    "gh:reddit:6960833",
-    "gh:reddit:6960831"
-   ],
-   "first_seen": "2025-08-14T19:50:35+00:00",
    "is_new": false,
    "team": "machine learning"
   },
@@ -7326,56 +7328,6 @@
    "team": "data science"
   },
   {
-   "id": "gh:reddit:8414951",
-   "title": "Learning Architect, AI Readiness",
-   "locations": [
-    "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-    "Chicago",
-    "London, England, United Kingdom",
-    "Los Angeles, CA, United States",
-    "New York, NY, United States",
-    "San Francisco, CA, United States",
-    "London, United Kingdom"
-   ],
-   "remote": null,
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
-   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
-   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . This role sits at the intersection of learning design, applied AI, community building, and change management. You will create the conditions for GTM teams to learn by building, apply what they build to real business problems, and spread what works across the organization. You\u2019ll be equally comfortable designing an applied learning experience, facilitating a working session, driving behavioral change, and helping leaders understand what is changing. You\u2019ll partner with sellers, managers, GTM Enablement, and technical and governance teams to turn promising ideas into practical, responsible solutions that improve how people learn and work. What you\u2019ll do: Architect learning around real work Identify meaningful capability and skill gaps with sellers, managers, GTM leaders, and cross-functional partners. Translate those gaps into clear learning and performance outcomes. Design experiences that move people from understanding to practice to application, including hands-on labs, build sessions, simulations, peer learning, and workflow-based performance support. Develop role-relevant approaches for different audiences and levels of AI experience, from foundational fluency to more advanced application. Embed responsible AI practices, critical evaluation, and human judgment into learning experiences and everyday workflows. Partner with the Readiness team to connect AI-enabled learning and practice to existing role and ramp pathways, competency expectations, and readiness evidence. Build and test AI-enabled Enablement solutions Personally prototype and iterate on AI-enabled learning experiences, assistants, workflows, and lightweight automations using approved tools. Translate a business problem into a testable design: define the user, workflow, inputs, desired output, quality criteria, human review points, and foreseeable failure modes. Configure and test prompts, instructions, knowledge sources, and workflow logic. Use low-code tools, APIs, or scripting where appropriate to the problem and the approved technology environment. Evaluate prototypes with representative users and realistic test cases. Document limitations, refine based on evidence, and recommend whether to scale, revise, or stop. Maintain clear documentation and ownership for solutions the team supports. Partner with technical teams when a use case requires production engineering, integrations, security review, or ongoing operational support. Build a community that learns by doing Create a practical community of practice where sellers can experiment, solve real problems, share examples, and learn from both successes and failures. Facilitate working sessions, build learning labs and seller showcases that produce useful outputs, not just awareness. Identify and support a network of practitioners and champions across roles and segments, making participation accessible to people with different levels of technical confidence. Curate reusable patterns, examples, and lessons learned so that a useful solution discovered by one team can be adapted",
-   "posted": "2026-12-16T17:48:11+00:00",
-   "department": "Sales",
-   "salary_min": 167500,
-   "salary_max": 234500,
-   "place": "NYC",
-   "score": 24,
-   "band": "stretch",
-   "core": [
-    "generative AI",
-    "agents",
-    "stakeholders"
-   ],
-   "stretch": [
-    "experimentation",
-    "benchmarks",
-    "evals",
-    "model quality",
-    "agent evaluation"
-   ],
-   "core_pts": 8,
-   "stretch_pts": 14,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Reddit",
-   "sector": "tech",
-   "ids": [
-    "gh:reddit:8414951",
-    "gh:reddit:8495460"
-   ],
-   "first_seen": "2026-12-16T17:48:11+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
    "id": "ab:reflectionai:075f746b-df26-4738-a44a-82e6d1d615dc",
    "title": "Member of Technical Staff - Evaluations",
    "locations": [
@@ -7997,21 +7949,21 @@
    "team": "data science"
   },
   {
-   "id": "gh:instacart:8474578",
+   "id": "gh:instacart:8474576",
    "title": "Senior AI Applications Engineer, Finance",
    "locations": [
-    "Canada - Remote (ON, AB, BC, or NS Only)",
+    "United States - Remote",
     "Remote - United States",
-    "United States - Remote"
+    "Canada - Remote (ON, AB, BC, or NS Only)"
    ],
    "remote": null,
-   "url": "https://instacart.careers/job/?gh_jid=8474578",
-   "apply_url": "https://instacart.careers/job/?gh_jid=8474578",
+   "url": "https://instacart.careers/job/?gh_jid=8474576",
+   "apply_url": "https://instacart.careers/job/?gh_jid=8474576",
    "body": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. Instacart is a Flex First team There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Why this role is on the menu Most finance teams use AI to do the same work a little faster. We want to build what finance never could. Our goal is an AI-native technology and data platform for Instacart finance: trusted data, instant answers, intelligent finance. We are bringing finance's data together in one governed cloud data platform. Once the data is in one trusted place, finance can talk to it, and AI can take on work that used to take days. That is where you come in. You will be the first dedicated AI applications engineer inside Finance. You will sit with the accountants, analysts and systems engineers who run close, billing, revenue and tax, and build AI applications that work on governed finance data. Our standard is simple: AI does the heavy lifting, and there is a person behind every number. This is a builder's role with a clear mandate and executive backing. Finance AI is sponsored by the CFO and the Chief Accounting Officer, and your work goes straight to the leaders who fund it. You start with a scored backlog of AI ideas, a live intake and teams already asking for help. You will own the hardest end-to-end AI builds on the Finance AI roadmap, set the patterns others reuse, and help an entire finance organization become AI-native. You will work on the same modern data and engineering platforms as Instacart Engineering, inside the team that knows the numbers. Your builds will shape how finance runs at a company that serves millions of customers and thousands of retailers. What you'll cook up in your first year Learn the business (first 90 days). Learn how close, billing, revenue and our finance systems work, and who owns which data. Let finance talk to its data. Build plain-language access to certified finance data, so teams get trusted answers in minutes, not tickets. Keep role-based access and audit lineage intact. Over time, help finance see what's coming, not just what happened. Launch a first \"talk to data\" experience for a pilot group of finance users. Ship high-impact AI end to end. Turn the most valuable ideas from Finance's AI pipeline into production agents and workflows across areas such as billing, revenue, close, reporting and planning. Build the review screens finance users work in to check and approve what AI produces. Ship your first production AI use case, with a person reviewing every output (first 90 day",
    "posted": "2026-12-10T22:27:11+00:00",
    "department": "Accounting & Finance",
-   "salary_min": 144000,
-   "salary_max": 152000,
+   "salary_min": 150000,
+   "salary_max": 190000,
    "place": "Remote US",
    "score": 23,
    "band": "strong",
@@ -8033,12 +7985,12 @@
    "stretch_pts": 2,
    "years_required": null,
    "reach": false,
-   "salary_flag": true,
+   "salary_flag": false,
    "company": "Instacart",
    "sector": "tech",
    "ids": [
-    "gh:instacart:8474578",
-    "gh:instacart:8474576"
+    "gh:instacart:8474576",
+    "gh:instacart:8474578"
    ],
    "first_seen": "2026-12-10T22:27:11+00:00",
    "is_new": false,
@@ -8303,6 +8255,55 @@
     "ab:openai:edfaa3d2-3434-4e51-af74-3945d63ad871"
    ],
    "first_seen": "2026-11-11T19:30:32+00:00",
+   "is_new": false,
+   "team": "machine learning"
+  },
+  {
+   "id": "gh:reddit:8495460",
+   "title": "Learning Architect, AI Readiness",
+   "locations": [
+    "London, United Kingdom",
+    "Chicago",
+    "London, England, United Kingdom",
+    "Los Angeles, CA, United States",
+    "New York, NY, United States",
+    "San Francisco, CA, United States",
+    "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA"
+   ],
+   "remote": null,
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8495460",
+   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8495460",
+   "body": "Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit www.redditinc.com . This role sits at the intersection of learning design, applied AI, community building, and change management. You will create the conditions for GTM teams to learn by building, apply what they build to real business problems, and spread what works across the organization. You\u2019ll be equally comfortable designing an applied learning experience, facilitating a working session, driving behavioral change, and helping leaders understand what is changing. You\u2019ll partner with sellers, managers, GTM Enablement, and technical and governance teams to turn promising ideas into practical, responsible solutions that improve how people learn and work. What you\u2019ll do: Architect learning around real work Identify meaningful capability and skill gaps with sellers, managers, GTM leaders, and cross-functional partners. Translate those gaps into clear learning and performance outcomes. Design experiences that move people from understanding to practice to application, including hands-on labs, build sessions, simulations, peer learning, and workflow-based performance support. Develop role-relevant approaches for different audiences and levels of AI experience, from foundational fluency to more advanced application. Embed responsible AI practices, critical evaluation, and human judgment into learning experiences and everyday workflows. Partner with the Readiness team to connect AI-enabled learning and practice to existing role and ramp pathways, competency expectations, and readiness evidence. Build and test AI-enabled Enablement solutions Personally prototype and iterate on AI-enabled learning experiences, assistants, workflows, and lightweight automations using approved tools. Translate a business problem into a testable design: define the user, workflow, inputs, desired output, quality criteria, human review points, and foreseeable failure modes. Configure and test prompts, instructions, knowledge sources, and workflow logic. Use low-code tools, APIs, or scripting where appropriate to the problem and the approved technology environment. Evaluate prototypes with representative users and realistic test cases. Document limitations, refine based on evidence, and recommend whether to scale, revise, or stop. Maintain clear documentation and ownership for solutions the team supports. Partner with technical teams when a use case requires production engineering, integrations, security review, or ongoing operational support. Build a community that learns by doing Create a practical community of practice where sellers can experiment, solve real problems, share examples, and learn from both successes and failures. Facilitate working sessions, build learning labs and seller showcases that produce useful outputs, not just awareness. Identify and support a network of practitioners and champions across roles and segments, making participation accessible to people with different levels of technical confidence. Curate reusable patterns, examples, and lessons learned so that a useful solution discovered by one team can be adapted",
+   "posted": "2026-12-16T17:48:11+00:00",
+   "department": "Sales",
+   "salary_min": null,
+   "salary_max": null,
+   "place": "NYC",
+   "score": 23,
+   "band": "stretch",
+   "core": [
+    "generative AI",
+    "agents",
+    "stakeholders"
+   ],
+   "stretch": [
+    "experimentation",
+    "evals",
+    "model quality",
+    "agent evaluation"
+   ],
+   "core_pts": 8,
+   "stretch_pts": 13,
+   "years_required": null,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Reddit",
+   "sector": "tech",
+   "ids": [
+    "gh:reddit:8495460",
+    "gh:reddit:8414951"
+   ],
+   "first_seen": "2026-12-16T17:48:11+00:00",
    "is_new": false,
    "team": "machine learning"
   },
@@ -9098,51 +9099,6 @@
    "team": "machine learning"
   },
   {
-   "id": "wd:capitalone:R1007954",
-   "title": "Business Manager, AI Underwriting Infrastructure",
-   "locations": [
-    "New York, NY",
-    "McLean, VA",
-    "Richmond, VA"
-   ],
-   "remote": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager--AI-Underwriting-Infrastructure_R1007954-1",
-   "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Business-Manager--AI-Underwriting-Infrastructure_R1007954-1/apply",
-   "body": "Business Manager, AI Underwriting Infrastructure Capital One's Commercial Bank is reinventing how it underwrites loans with agentic AI. Commercial lending is exactly the kind of complex, document-heavy, judgment-driven work where AI agents can change how the job gets done: today, a single deal can move through 100+ steps and touch as many as 45 people. The newly formed Commercial AI Underwriting Platform team is building an AI-native underwriting platform from the ground up. The platform's aim is to augment our underwriters' and credit officers' capabilities by running the end-to-end underwriting workflow, while leaving them free to shape credit policy and override the system when necessary. Role Description & What You'd Be Doing: We are seeking a Business Manager, AI Underwriting Infrastructure to build and scale the agentic workflows and evaluation infrastructure that power our platform. You will sit at the intersection of credit judgment and frontier AI: hands-on prototyping agentic workflows, defining what \"great\" underwriting looks like through rigorous evaluations, and systematically improving output quality across the underwriting lifecycle. This is a high-ownership, 0-to-1 builder role where you'll start with foundational commercial deal types and prove out how to generalize our workflows across the full breadth of the Commercial Bank. You'll work directly alongside Underwriting, Credit Risk Management, Tech, Data Science, and Product Management to turn complex credit processes into high-performing, reliable automations. Key Responsibilities: Build & Iterate on Agentic Workflows: Lead hands-on prototyping of agentic workflows across the underwriting process, directly driving prompt, workflow, and model iterations. Diagnose failure modes and identify where deterministic tools or dedicated models can unlock step-change improvements in performance. Establish Underwriting Evaluation Frameworks: Build evaluation rubrics, quality metrics, and ground-truth datasets from the ground up where limited frameworks exist today. Partner closely with Underwriting and Credit Risk Management to translate nuanced credit judgment into clear, testable standards. Drive Quality Through Systematic \"Hill Climbing\": Own end-to-end evaluations for underwriting workflows and outputs, running disciplined error analysis and iterating relentlessly to drive up underwriting quality. Partner with Tech to stand up scalable testing pipelines that make running and tracking evaluations seamless. Scale Workflows Across Commercial Deal Types: Validate initial workflows using standard commercial deal types, followed by tailoring and broadening coverage to handle more complex deal structures. Coordinate Cross-Functional Delivery: Gather input across Underwriting, Credit Risk Management, and Process Management and translate them into high-quality requirements. Coordinate with dedicated Product, Tech and Data Science partners to engineer and deploy scalable solutions. Key Competencies: Hands-On Technical & AI Builder: Proficient in Python, SQL, GitHub, and frontier LLMs (e.g., Claude) to rapidly prototype and iterate on prompts and agentic workflows. Brings strong technical intuition for knowing when to solve a problem with a prompt change, a deterministic tool, or a dedicated ML model. Deep Credit Acumen: Grounded in credit fundamentals and risk judgment, with commercial lending exposure as a strong plus. Translates subjective underwriting judgment into clear, testable c",
-   "posted": "2026-12-18T00:00:00+00:00",
-   "department": "",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 22,
-   "band": "strong",
-   "core": [
-    "risk",
-    "LLM work",
-    "agents",
-    "stakeholders",
-    "python",
-    "sql"
-   ],
-   "stretch": [
-    "evals",
-    "model quality"
-   ],
-   "core_pts": 13,
-   "stretch_pts": 7,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Capital One",
-   "sector": "finance",
-   "ids": [
-    "wd:capitalone:R1007954"
-   ],
-   "first_seen": "2026-12-18T00:00:00+00:00",
-   "is_new": false,
-   "team": "machine learning"
-  },
-  {
    "id": "wd:capitalone:R1005454",
    "title": "Manager, Data Analyst - AML",
    "locations": [
@@ -9277,16 +9233,16 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:earnin:7926941",
+   "id": "gh:earnin:7926939",
    "title": "Senior AI Builder",
    "locations": [
     "Mountain View, US",
     "Mountain View, California, United States"
    ],
    "remote": null,
-   "url": "https://job-boards.greenhouse.io/earnin/jobs/7926941",
-   "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7926941",
-   "body": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their money without mandatory fees, interest rates, or credit checks. We\u2019re fortunate to have an incredibly experienced leadership team, combined with world-class funding partners like A16Z, Matrix Partners, DST, Ribbit Capital, and a very healthy core business with a tremendous runway. We\u2019re growing fast and excited to bring on world-class talent to help shape the next chapter of our growth journey. EarnIn is becoming an AI-native company, embedding AI agents into how we build, analyze, and operate across every function. Teams use AI Agents to move from ideas to execution faster. By letting agents handle repetitive tasks, our people can focus on judgment, creativity, and hard problems. We pair this experimentation with the strict review and security guardrails our regulated financial environment requires, always focusing on privacy and the people who rely on our products. As a company, we are becoming AI-native, and we encourage you to use AI tools throughout much of your interview process. If you use AI during the live interview, just say so; a quick, natural mention of how it helped and why you are using it is all we need. We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved. Some rounds, particularly those focused on your career history and past experiences, will not allow AI, and we'll let you know in advance. When in doubt, ask your recruiter or interviewer directly. POSITION SUMMARY EarnIn is making AI-native engineering a core capability \u2014 not an initiative, but how we design, build, and ship. We're not hiring a software engineer who dabbles in AI. We're hiring an AI builder who also writes great software \u2014 someone who looks at every step of how we design, build, test, and ship, and asks: why isn't an agent doing this? This is not a side project. The agents and harnesses you build here will run in production, making real decisions for real people \u2014 people who depend on EarnIn to access their pay when it matters most. If that bar excites you rather than intimidates you, keep reading. You'll work at the intersection of platform engineering, developer experience, and applied AI \u2014 partnering with architects, domain leads,, and product engineers to build the tools, patterns, and guardrails that make AI adoption fast, safe, and durable. The Mountain View base salary range for this full-time position is $228,000-$279,000, plus equity and benefits. Our salary ranges are determined by role, level, and location. This hybrid position in Mountain View requires in-office work 2 days a week. WHAT YOU'LL DO Agents that take real actions. You'll design how agents think \u2014 prompts, reasoning chains, tool calls, and the full architecture beneath them. From MCP servers and agent scaffolding to context harnesses and a Skills Marketplace, you're building the layer every squad at EarnIn builds on. Not a proof of concept. Production infrastructure. A PDLC that doesn't look like 2022. The product development lifecycle is overdue for a rethink. You'll challenge each stage \u2014 from scoping and design through to review, testing, deployment, and monitoring \u2014 and replace manual friction with agentic workflows wher",
+   "url": "https://job-boards.greenhouse.io/earnin/jobs/7926939",
+   "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/7926939",
+   "body": "ABOUT EARNIN As one of the first pioneers of earned wage access, our passion at EarnIn is building products that deliver real-time financial flexibility for people living paycheck to paycheck. Our community members access their earnings as they earn them, with options to spend, save, and grow their money without mandatory fees, interest rates, or credit checks. We\u2019re fortunate to have an incredibly experienced leadership team, combined with world-class funding partners like A16Z, Matrix Partners, DST, Ribbit Capital, and a very healthy core business with a tremendous runway. We\u2019re growing fast and excited to bring on world-class talent to help shape the next chapter of our growth journey. EarnIn is becoming an AI-native company, embedding AI agents into how we build, analyze, and operate across every function. Teams use AI Agents to move from ideas to execution faster. By letting agents handle repetitive tasks, our people can focus on judgment, creativity, and hard problems. We pair this experimentation with the strict review and security guardrails our regulated financial environment requires, always focusing on privacy and the people who rely on our products. As a company, we are becoming AI-native, and we encourage you to use AI tools throughout much of your interview process. If you use AI during the live interview, just say so; a quick, natural mention of how it helped and why you are using it is all we need. We're evaluating your judgment, reasoning, and ability to own and defend your work, not whether AI was involved. Some rounds, particularly those focused on your career history and past experiences, will not allow AI, and we'll let you know in advance. When in doubt, ask your recruiter or interviewer directly. POSITION SUMMARY EarnIn is making AI-native engineering a core capability \u2014 not an initiative, but how we design, build, and ship. We're not hiring a software engineer who dabbles in AI. We're hiring an AI builder who also writes great software \u2014 someone who looks at every step of how we design, build, test, and ship, and asks: why isn't an agent doing this? This is not a side project. The agents and harnesses you build here will run in production, making real decisions for real people \u2014 people who depend on EarnIn to access their pay when it matters most. If that bar excites you rather than intimidates you, keep reading. You'll work at the intersection of platform engineering, developer experience, and applied AI \u2014 partnering with architects, domain leads, and product engineers to build the tools, patterns, and guardrails that make AI adoption fast, safe, and durable. The Mountain View base salary range for this full-time position is $228,000-$279,000, plus equity and benefits. Our salary ranges are determined by role, level, and location. This hybrid position in Mountain View requires in-office work 2 days a week. WHAT YOU'LL DO Agents that take real actions. You'll design how agents think \u2014 prompts, reasoning chains, tool calls, and the full architecture beneath them. From MCP servers and agent scaffolding to context harnesses and a Skills Marketplace, you're building the layer every squad at EarnIn builds on. Not a proof of concept. Production infrastructure. A PDLC that doesn't look like 2022. The product development lifecycle is overdue for a rethink. You'll challenge each stage \u2014 from scoping and design through to review, testing, deployment, and monitoring \u2014 and replace manual friction with agentic workflows where",
    "posted": "2026-07-09T22:20:35+00:00",
    "department": "Engineering",
    "salary_min": 228000,
@@ -9314,8 +9270,8 @@
    "company": "Earnin",
    "sector": "fintech",
    "ids": [
-    "gh:earnin:7926941",
-    "gh:earnin:7926939"
+    "gh:earnin:7926939",
+    "gh:earnin:7926941"
    ],
    "first_seen": "2026-07-09T22:20:35+00:00",
    "is_new": false,
@@ -9642,22 +9598,22 @@
    "team": "data science"
   },
   {
-   "id": "gh:lyft:8806580002",
+   "id": "gh:lyft:8806969002",
    "title": "Senior AI Software Engineer, Risk - Insurance Claims Management",
    "locations": [
-    "San Francisco, CA",
+    "Seattle, WA",
     "San Francisco, California, United States",
     "Seattle, Washington, United States",
-    "Seattle, WA"
+    "San Francisco, CA"
    ],
    "remote": null,
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
-   "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
+   "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
    "body": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. The Risk Tech engineering organization is committed to tangibly reducing accident frequency, saving lives, and managing costs to enhance the safety and affordability of rides. Claim Management is a core financial function for Lyft. Each claim touches complex workflows, multiple stakeholders, sensitive data, financial reserves, regulatory processes, and significant financial liabilities. This role offers the opportunity to define a leading claims management system for the industry. Our vision is to establish a single, Unified Risk Platform where comprehensive claims workflows across all business lines are efficiently administered, communications are consolidated, and data is structured to facilitate data-driven insights and decisions. This enables cost-efficient claims operations, mitigates risks and expenses as Lyft scales, and ensures people receive assistance proactively and accurately. We are seeking a Senior Software Engineer to contribute to the technical direction, drive architectural decisions, and lead the development of a highly reliable, scalable, and intelligent Risk Management Information System that powers our insurance platform. You will collaborate with passionate colleagues from Engineering, Data Science, Product and Claim Operations to deliver end-to-end solutions. Responsibilities: Define and drive the long-term technical roadmap for claims management systems, aligning priorities with Product, Claim Operations, Data Science, and other stakeholders. Provide architectural leadership, make informed design tradeoffs, and guide strategic decisions across multiple engineering teams. Understand claim handling workflows, identify bottlenecks and multiply their productivity by driving platform innovations and resolving pain points with AI automation solutions Deliver scalable, reliable, high quality and well-tested solutions and code. Collaborate closely with Lyft internal teams and external insurance partners to ensure technical alignment and scalable integrations. Lead code reviews, design reviews, production on-call support and incident triaging process. Invest in the engineering community through knowledge sharing via brown bags, tech talks, and suggesting improvements to team processes and engineering practices. Experience: B.S., M.S. in Computer Science or related technical field or relevant work experience. 6+ years of professional experience building scalable distributed systems with high availability, observability and reliability requirements. Proven ability to build end-to-end products and platforms, collaborating effectively with various stakeholders e.g. Backend, Frontend, Data Engineering, Data Science, Claim Operations, and Product teams. Strong ability to reason about tradeoffs in system design, architecture, domain modeling, and operational cost. Experience developing AI features using multimodal LLMs, RAG pipelines, agentic workflows, and other relevant AI frameworks. Experience driving AI adoption or AI automation tools to enhance development efficiency Experience improving performance with robust evals,agent tracing tools, fine-tuning LLMs, optimizing RAG pipelines and implementing feedback loops. Proficiency in Python. Knowledge of React/Next.js and data analysis is a plus. Experience with data processing frameworks and tools like Spark, Kaf",
    "posted": "2026-09-14T21:09:48+00:00",
    "department": "Risk Solutions",
-   "salary_min": 148000,
-   "salary_max": 185000,
+   "salary_min": 136160,
+   "salary_max": 170200,
    "place": "US",
    "score": 22,
    "band": "strong",
@@ -9679,12 +9635,12 @@
    "stretch_pts": 7,
    "years_required": 6,
    "reach": false,
-   "salary_flag": false,
+   "salary_flag": true,
    "company": "Lyft",
    "sector": "tech",
    "ids": [
-    "gh:lyft:8806580002",
-    "gh:lyft:8806969002"
+    "gh:lyft:8806969002",
+    "gh:lyft:8806580002"
    ],
    "first_seen": "2026-09-14T21:09:48+00:00",
    "is_new": false,
@@ -11835,20 +11791,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5318858007",
+   "id": "gh:andurilindustries:5318860007",
    "title": "Machine Learning Research Scientist, Battlespace Awareness",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril\u2019s Battlespace Awareness Command and Control Software team solves complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Our Research Scientists develop state-of-the-art algorithms and software that address scientific problems with real-world applications. Operating in small, innovative teams, we push the boundaries of what\u2019s possible to deliver advanced technologies with mission-critical applications. Our commitment doesn\u2019t end with a journal paper, conference paper, or proof-of-concept experiment. Our work is complete when our technology has been deployed in mission-critical systems and our customers in government and industry are successful. That work spans cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d We are seeking talented \u201cmagicians\u201d to join our common struggle of expanding the boundary of what\u2019s possible. ABOUT THE JOB We are looking for a Machine Learning Research Scientist to join our Battlespace Awareness team and help develop ML and AI capabilities for our software. You will combine statistical rigor with solid engineering to build real-time models that make reliable predictions under uncertainty and whose behavior people can understand and trust, taking your work from prototype through deployment in a collaborative and fast-paced engineering environment. WHAT YOU\u2019LL DO Implement and evaluate real-time ML models that quantify their own uncertainty and are understandable to the people who rely on them. Develop methods that learn from limited, noisy, or simulated data and generalize to new conditions. Evaluate model quality, including calibration, robustness, and regression testing. Use high-fidelity simulation and flexible compute clusters to measure model quality and the benefit of our technology. Apply anom",
    "posted": "2026-12-07T18:52:40+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 167000,
-   "salary_max": 222000,
+   "salary_min": 144000,
+   "salary_max": 192000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -11873,28 +11829,28 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5318858007",
-    "gh:andurilindustries:5318860007"
+    "gh:andurilindustries:5318860007",
+    "gh:andurilindustries:5318858007"
    ],
    "first_seen": "2026-12-07T18:52:40+00:00",
    "is_new": false,
    "team": "machine learning"
   },
   {
-   "id": "gh:andurilindustries:5318757007",
+   "id": "gh:andurilindustries:5318758007",
    "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
    "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
+    "Waltham, Massachusetts, United States",
+    "Broomfield, Colorado, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318757007?gh_jid=5318757007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril\u2019s Battlespace Awareness Command and Control Software team solves complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Our Research Scientists develop state-of-the-art algorithms and software that address scientific problems with real-world applications. Operating in small, innovative teams, we push the boundaries of what\u2019s possible to deliver advanced technologies with mission-critical applications. Our commitment doesn\u2019t end with a journal paper, conference paper, or proof-of-concept experiment. Our work is complete when our technology has been deployed in mission-critical systems and our customers in government and industry are successful. That work spans cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. As science fiction writer Arthur Clarke wrote, \u201cAny sufficiently advanced technology is indistinguishable from magic.\u201d We are seeking talented \u201cmagicians\u201d to join our common struggle of expanding the boundary of what\u2019s possible. ABOUT THE JOB We are looking for a Senior Machine Learning Research Scientist to join our Battlespace Awareness team and lead the development of ML and AI capabilities for our software. You will combine statistical rigor with strong engineering to take ideas from research to deployment: real-time models that make reliable predictions under uncertainty and whose behavior people can understand and trust, backed by sound methods for evaluating and improving them. This is a senior individual-contributor role with significant influence on the team\u2019s technical direction. WHAT YOU\u2019LL DO Contribute significantly to the technical direction for ML on the team, including where learned models add value over classical methods and how they are validated. Design, prototype, and deploy real-time ML models that quantify their own uncertainty and are understandable to the people who rely on them. Develop methods that learn from ",
    "posted": "2026-12-07T17:48:16+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 165000,
-   "salary_max": 219000,
+   "salary_min": 191000,
+   "salary_max": 254000,
    "place": "US",
    "score": 19,
    "band": "strong",
@@ -11919,8 +11875,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5318757007",
-    "gh:andurilindustries:5318758007"
+    "gh:andurilindustries:5318758007",
+    "gh:andurilindustries:5318757007"
    ],
    "first_seen": "2026-12-07T17:48:16+00:00",
    "is_new": false,
@@ -13976,23 +13932,23 @@
    "team": "machine learning"
   },
   {
-   "id": "gh:invisibletech:4697599101",
+   "id": "gh:invisibletech:4979550101",
    "title": "Software Engineer (Forward Deployed)",
    "locations": [
-    "New York - Hybrid; San Francisco Bay Area - Hybrid",
+    "London - Hybrid",
     "London, England, United Kingdom",
     "New York, United States",
     "San Francisco, California, United States",
-    "London - Hybrid"
+    "New York - Hybrid; San Francisco Bay Area - Hybrid"
    ],
    "remote": null,
-   "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4697599101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4697599101",
-   "body": "About Invisible Invisible is an Applied AI research company closing the gap between frontier models and the enterprise. We provide the platform infrastructure that makes AI work in production at scale: unify fragmented data, map complex processes, orchestrate and evaluate agents, and stand up hyper-personalized workflow applications fast for companies like Grubhub, Alliance Global, and Thomson Reuters. Where models fall short, we build RL environments and data to fix them. The result: a virtuous cycle between enterprise deployment and model training. Recognized as Best Predictive Analytics Platform of the Year at the 2026 AI Breakthrough Awards, Invisible makes AI work. About The Role As a Software Engineer, Forward Deployed Engineer (FDE) you'll work directly with clients and our internal delivery teams to build and deploy AI-powered solutions that transform how work gets done. You\u2019ll own projects end-to-end: scoping ambiguous problems, prototyping AI workflows, and deploying scalable systems on top of our products \u2014 all while interfacing with technical and non-technical stakeholders. This is a hybrid role: equal parts AI engineer, software builder, and technical consultant. It's perfect for someone who wants to be hands-on with models and close to the impact they generate. What You\u2019ll Do Collaborate with delivery leaders to scope technical solutions to operational problems Identify workflow optimizations through deep engagement with customer problems and work to build into a stable and scalable solution Design and implement AI-powered workflows using LLMs, embedding models, retrieval systems, and automation tools Translate messy real-world constraints (e.g., inconsistent data, latency requirements) into elegant engineering solutions Iterate quickly based on real-time feedback from operators and clients Build reusable tooling and infrastructure that accelerates future deployments What We Need Hands-on experience in software engineering or ML engineering \u2014 through professional roles, internships, or coursework/research projects Strong Python skills and familiarity with libraries like PyTorch, Hugging Face, LangChain, or OpenAI APIs Solid understanding of data pipelines, APIs, and production deployment (e.g., Docker, FastAPI, GCP/AWS) Experience building usable systems from messy data and ambiguous requirements Strong communication skills \u2014 you can explain technical decisions to delivery teams and client stakeholders Entrepreneurial mindset and comfort working in fast-moving, unstructured environments Be willing to be on-call for our customers when situations arise Travel: Willingness to travel for on-site client engagements as needed Onsite: Available to work from the office a few days per week, depending on team needs What\u2019s In It For You Invisible is committed to fair and competitive pay, ensuring that compensation reflects both market conditions and the value each team member brings. Our salary structure accounts for regional differences in cost of living while maintaining internal equity. The annual salary range for this position, depending on level, is: $93,000 - $217,000 USD Bonus and equity is included in all full-time, non commission offers. Final compensation is determined by a combination of factors, including location, job-related experience, skills, knowledge, internal pay equity, and overall market conditions. Because of this, every offer is unique. Additional details on total compensation and benefits will be discussed dur",
+   "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4979550101",
+   "body": "About Invisible Invisible is an Applied AI research company closing the gap between frontier models and the enterprise. We provide the platform infrastructure that makes AI work in production at scale: unify fragmented data, map complex processes, orchestrate and evaluate agents, and stand up hyper-personalized workflow applications fast for companies like Grubhub, Alliance Global, and Thomson Reuters. Where models fall short, we build RL environments and data to fix them. The result: a virtuous cycle between enterprise deployment and model training. Recognized as Best Predictive Analytics Platform of the Year at the 2026 AI Breakthrough Awards, Invisible makes AI work. About The Role As a Software Engineer, Forward Deployed Engineer (FDE) you'll work directly with clients and our internal delivery teams to build and deploy AI-powered solutions that transform how work gets done. You\u2019ll own projects end-to-end: scoping ambiguous problems, prototyping AI workflows, and deploying scalable systems on top of our products \u2014 all while interfacing with technical and non-technical stakeholders. This is a hybrid role: equal parts AI engineer, software builder, and technical consultant. It's perfect for someone who wants to be hands-on with models and close to the impact they generate. What You\u2019ll Do Collaborate with delivery leaders to scope technical solutions to operational problems Identify workflow optimizations through deep engagement with customer problems and work to build into a stable and scalable solution Design and implement AI-powered workflows using LLMs, embedding models, retrieval systems, and automation tools Translate messy real-world constraints (e.g., inconsistent data, latency requirements) into elegant engineering solutions Iterate quickly based on real-time feedback from operators and clients Build reusable tooling and infrastructure that accelerates future deployments What We Need Hands-on experience in software engineering or ML engineering \u2014 through professional roles, internships, or coursework/research projects Strong Python skills and familiarity with libraries like PyTorch, Hugging Face, LangChain, or OpenAI APIs Solid understanding of data pipelines, APIs, and production deployment (e.g., Docker, FastAPI, GCP/AWS) Experience building usable systems from messy data and ambiguous requirements Strong communication skills \u2014 you can explain technical decisions to delivery teams and client stakeholders Entrepreneurial mindset and comfort working in fast-moving, unstructured environments Be willing to be on-call for our customers when situations arise Travel: Willingness to travel for on-site client engagements as needed Onsite: Available to work from the office a few days per week, depending on team needs What\u2019s In It For You Invisible is committed to fair and competitive pay, ensuring that compensation reflects both market conditions and the value each team member brings. Our salary structure accounts for regional differences in cost of living while maintaining internal equity. The annual salary range for this position, depending on level, is: \u00a357,000 - \u00a3132,000 GBP Bonus and equity is included in all full-time, non commission offers. Final compensation is determined by a combination of factors, including location, job-related experience, skills, knowledge, internal pay equity, and overall market conditions. Because of this, every offer is unique. Additional details on total compensation and benefits will be discussed dur",
    "posted": "2025-10-22T06:44:10+00:00",
    "department": "Field Engineering",
-   "salary_min": 93000,
-   "salary_max": 217000,
+   "salary_min": null,
+   "salary_max": null,
    "place": "NYC",
    "score": 18,
    "band": "strong",
@@ -14017,8 +13973,8 @@
    "company": "Invisible Technologies",
    "sector": "ai",
    "ids": [
-    "gh:invisibletech:4697599101",
-    "gh:invisibletech:4979550101"
+    "gh:invisibletech:4979550101",
+    "gh:invisibletech:4697599101"
    ],
    "first_seen": "2025-10-22T06:44:10+00:00",
    "is_new": false,
@@ -19382,10 +19338,10 @@
    "id": "gh:gleanwork:4659412005",
    "title": "Founding Forward Deployed Engineer",
    "locations": [
-    "New York, NY",
-    "Mountain View, California, United States",
     "Remote - US",
+    "Mountain View, California, United States",
     "San Francisco, California, United States",
+    "New York, NY",
     "Mountain View, CA"
    ],
    "remote": null,
@@ -19416,8 +19372,8 @@
    "company": "Glean",
    "sector": "ai",
    "ids": [
-    "gh:gleanwork:4659412005",
     "gh:gleanwork:4651991005",
+    "gh:gleanwork:4659412005",
     "gh:gleanwork:4651990005"
    ],
    "first_seen": "2026-01-21T19:55:52+00:00",
@@ -19684,23 +19640,23 @@
    "team": "data science"
   },
   {
-   "id": "gh:invisibletech:4697590101",
+   "id": "gh:invisibletech:4984239101",
    "title": "Senior Software Engineer (Forward Deployed)",
    "locations": [
-    "New York - Hybrid; San Francisco Bay Area - Hybrid",
+    "London - Hybrid",
     "London, England, United Kingdom",
     "New York, United States",
     "San Francisco, California, United States",
-    "London - Hybrid"
+    "New York - Hybrid; San Francisco Bay Area - Hybrid"
    ],
    "remote": null,
-   "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4697590101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4697590101",
-   "body": "About Invisible Invisible is an Applied AI research company closing the gap between frontier models and the enterprise. We provide the platform infrastructure that makes AI work in production at scale: unify fragmented data, map complex processes, orchestrate and evaluate agents, and stand up hyper-personalized workflow applications fast for companies like Grubhub, Alliance Global, and Thomson Reuters. Where models fall short, we build RL environments and data to fix them. The result: a virtuous cycle between enterprise deployment and model training. Recognized as Best Predictive Analytics Platform of the Year at the 2026 AI Breakthrough Awards, Invisible makes AI work. About The Role As a Senior Software Engineer, Forward Deployed Engineer (FDE) you'll work directly with clients and our internal delivery teams to build and deploy AI-powered solutions that transform how work gets done. You\u2019ll own projects end-to-end: scoping ambiguous problems, prototyping AI workflows, and deploying scalable systems on top of our products \u2014 all while interfacing with technical and non-technical stakeholders. This is a hybrid role: equal parts AI engineer, software builder, and technical consultant. It's perfect for someone who wants to be hands-on with models and close to the impact they generate. What You\u2019ll Do Collaborate with delivery leaders to scope technical solutions to operational problems Identify workflow optimizations through deep engagement with customer problems and work to build into a stable and scalable solution Design and implement AI-powered workflows using LLMs, embedding models, retrieval systems, and automation tools Translate messy real-world constraints (e.g., inconsistent data, latency requirements) into elegant engineering solutions Iterate quickly based on real-time feedback from operators and clients Build reusable tooling and infrastructure that accelerates future deployments What We Need 6+ years of software engineering experience, including significant time spent building data, ML, or backend systems Python & ML/LLM Frameworks: Deep proficiency in Python with hands-on experience using Hugging Face, LangChain, OpenAI, Pinecone, and related ecosystems Deployment & Infrastructure: Skilled in full-stack and API-based deployment patterns, including Docker, FastAPI, Kubernetes, and cloud environments (GCP, AWS) Platform Orchestration: Experienced with workflow orchestration libraries, pub/sub systems (Kafka), and schema governance Data Management: Expertise in data governance and operations, including Unity Catalog and policy management, cluster/job orchestration, data contracts and quality enforcement, Delta/ETL pipelines, and replay processes Strong product and system design instincts \u2014 you understand business needs and how to translate them into technical architecture Experience building usable systems from messy data and ambiguous requirements Excellent communication and client-facing skills; you\u2019ve led conversations with technical and non-technical stakeholders alike Proven experience owning projects from scoping through deployment in ambiguous, high-stakes environments Be willing to be on-call for our customers when situations arise Travel: Willingness to travel for on-site client engagements as needed Onsite: Available to work from the office a few days per week, depending on team needs \u2014 some NYC-based teams require 3 days per week onsite; your specific requirement will depend on the team you're placed with What\u2019s In It ",
+   "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
+   "body": "About Invisible Invisible is an Applied AI research company closing the gap between frontier models and the enterprise. We provide the platform infrastructure that makes AI work in production at scale: unify fragmented data, map complex processes, orchestrate and evaluate agents, and stand up hyper-personalized workflow applications fast for companies like Grubhub, Alliance Global, and Thomson Reuters. Where models fall short, we build RL environments and data to fix them. The result: a virtuous cycle between enterprise deployment and model training. Recognized as Best Predictive Analytics Platform of the Year at the 2026 AI Breakthrough Awards, Invisible makes AI work. About The Role As a Senior Software Engineer, Forward Deployed Engineer (FDE) you'll work directly with clients and our internal delivery teams to build and deploy AI-powered solutions that transform how work gets done. You\u2019ll own projects end-to-end: scoping ambiguous problems, prototyping AI workflows, and deploying scalable systems on top of our products \u2014 all while interfacing with technical and non-technical stakeholders. This is a hybrid role: equal parts AI engineer, software builder, and technical consultant. It's perfect for someone who wants to be hands-on with models and close to the impact they generate. What You\u2019ll Do Collaborate with delivery leaders to scope technical solutions to operational problems Identify workflow optimizations through deep engagement with customer problems and work to build into a stable and scalable solution Design and implement AI-powered workflows using LLMs, embedding models, retrieval systems, and automation tools Translate messy real-world constraints (e.g., inconsistent data, latency requirements) into elegant engineering solutions Iterate quickly based on real-time feedback from operators and clients Build reusable tooling and infrastructure that accelerates future deployments What We Need 6+ years of software engineering experience, including significant time spent building data, ML, or backend systems Python & ML/LLM Frameworks: Deep proficiency in Python with hands-on experience using Hugging Face, LangChain, OpenAI, Pinecone, and related ecosystems Deployment & Infrastructure: Skilled in full-stack and API-based deployment patterns, including Docker, FastAPI, Kubernetes, and cloud environments (GCP, AWS) Platform Orchestration: Experienced with workflow orchestration libraries, pub/sub systems (Kafka), and schema governance Data Management: Expertise in data governance and operations, including Unity Catalog and policy management, cluster/job orchestration, data contracts and quality enforcement, Delta/ETL pipelines, and replay processes Strong product and system design instincts \u2014 you understand business needs and how to translate them into technical architecture Experience building usable systems from messy data and ambiguous requirements Excellent communication and client-facing skills; you\u2019ve led conversations with technical and non-technical stakeholders alike Proven experience owning projects from scoping through deployment in ambiguous, high-stakes environments Be willing to be on-call for our customers when situations arise Travel: Willingness to travel for on-site client engagements as needed Onsite: Available to work from the office a few days per week, depending on team needs What\u2019s In It For You Invisible is committed to fair and competitive pay, ensuring that compensation reflects both market conditions and t",
    "posted": "2025-10-22T06:09:35+00:00",
    "department": "Field Engineering",
-   "salary_min": 180000,
-   "salary_max": 264000,
+   "salary_min": null,
+   "salary_max": null,
    "place": "NYC",
    "score": 15,
    "band": "stretch",
@@ -19724,8 +19680,8 @@
    "company": "Invisible Technologies",
    "sector": "ai",
    "ids": [
-    "gh:invisibletech:4697590101",
-    "gh:invisibletech:4984239101"
+    "gh:invisibletech:4984239101",
+    "gh:invisibletech:4697590101"
    ],
    "first_seen": "2025-10-22T06:09:35+00:00",
    "is_new": false,
@@ -23381,20 +23337,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5209006007",
+   "id": "gh:andurilindustries:5322215007",
    "title": "Machine Learning Tracking Engineer",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualifications Ty",
    "posted": "2026-12-09T22:14:30+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 191000,
-   "salary_max": 254000,
+   "salary_min": 165000,
+   "salary_max": 219000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23417,8 +23373,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5209006007",
-    "gh:andurilindustries:5322215007"
+    "gh:andurilindustries:5322215007",
+    "gh:andurilindustries:5209006007"
    ],
    "first_seen": "2026-12-09T22:14:30+00:00",
    "is_new": false,
@@ -23514,20 +23470,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5322230007",
+   "id": "gh:andurilindustries:5322234007",
    "title": "Senior Machine Learning Tracking Engineer",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
-   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualificat",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
+   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer- Infrastructure to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Pref",
    "posted": "2026-12-09T22:29:46+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 220000,
-   "salary_max": 292000,
+   "salary_min": 190000,
+   "salary_max": 252000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23550,8 +23506,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5322230007",
-    "gh:andurilindustries:5322234007"
+    "gh:andurilindustries:5322234007",
+    "gh:andurilindustries:5322230007"
    ],
    "first_seen": "2026-12-09T22:29:46+00:00",
    "is_new": false,
@@ -23920,20 +23876,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:brex:8735070002",
+   "id": "gh:brex:8783482002",
    "title": "Data Scientist II, Applied ML",
    "locations": [
-    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-    "San Francisco, California, United States"
+    "San Francisco, California, United States",
+    "S\u00e3o Paulo, S\u00e3o Paulo, Brazil"
    ],
    "remote": null,
-   "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "apply_url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a brex.com domain. Any outreach claiming to be from Brex via other sources should be ignored.",
+   "url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "apply_url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
+   "body": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex\u2019s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We\u2019re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career. Data at Brex The Data organization develops infrastructure, statistical models, and products using financial data. Our Scientists and Engineers work together to make data \u2014and insights derived from data \u2014 a core asset across the company. Our work is ingrained in Brex\u2019s decision-making process, in the efficiency of our operations, in our risk management policies, and in the second-to-none experience we provide our consumers. What You\u2019ll Do Our Data Scientists are responsible for the entire model development lifecycle, from conception with stakeholders, through model development and productionization, to following through to see that the desired business impact is achieved \u2014 including circling back with stakeholders to make product or strategic decisions. Responsibilities Drive Data & AI solutions from inception to deployment to efficiently manage risk and/or improve customer experience. Be responsible for the full machine learning lifecycle \u2014 problem identification, model design, training, productionization, and monitoring. Partner with cross-functional teams (Ops, Engineering, Product, Fraud, Compliance, and Credit). Requirements 3+ years of experience in Data Science/ML roles, or 2+ years with a PhD in a quantitative field Demonstrated ability to own end-to-end model development, including productionization Expertise in Python programming, SQL queries, and ML-related frameworks Ability to apply statistical techniques such as hypothesis testing and A/B testing, and to approach problems with a statistical mindset Strong software engineering fundamentals, including experience with API development and integrating ML systems into production services Strong communication skills and the ability to collaborate with various stakeholders, both technical and non-technical Nice to Have Experience working with real-time models Advanced degree (MSc/PhD) or published research in Machine Learning or a related field Previous experience in the risk domain (fraud, AML, and/or credit) or building customer-facing ML models (suggestions/automations) Experience in the fintech industry Compensation The expected salary range for this role is $152,000 - $190,000 + equity. However, the starting base pay will depend on a number of factors including the candidate\u2019s location, skills, experience, market demands, and internal pay parity. Brex LLC is a wholly owned subsidiary of Capital One, N.A. Please be aware, job-seekers may be at r",
    "posted": "2026-08-21T03:09:34+00:00",
    "department": "Engineering",
-   "salary_min": null,
-   "salary_max": null,
+   "salary_min": 152000,
+   "salary_max": 190000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23956,8 +23912,8 @@
    "company": "Brex",
    "sector": "fintech",
    "ids": [
-    "gh:brex:8735070002",
-    "gh:brex:8783482002"
+    "gh:brex:8783482002",
+    "gh:brex:8735070002"
    ],
    "first_seen": "2026-08-21T03:09:34+00:00",
    "is_new": false,
@@ -24171,9 +24127,9 @@
    "id": "gh:databricks:8341313002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
    "locations": [
-    "Boston, Massachusetts",
+    "New York City, New York",
     "Remote - Texas",
-    "New York City, New York"
+    "Boston, Massachusetts"
    ],
    "remote": null,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
@@ -24204,8 +24160,8 @@
    "company": "Databricks",
    "sector": "startup",
    "ids": [
-    "gh:databricks:8494154002",
-    "gh:databricks:8341313002"
+    "gh:databricks:8341313002",
+    "gh:databricks:8494154002"
    ],
    "first_seen": "2025-12-17T18:09:09+00:00",
    "is_new": false,
@@ -25462,6 +25418,49 @@
     "gh:point72:7297513002"
    ],
    "first_seen": "2024-08-15T21:09:55+00:00",
+   "is_new": false,
+   "team": "quantitative research"
+  },
+  {
+   "id": "gh:point72:7825863002",
+   "title": "Quantitative Software Developer",
+   "locations": [
+    "New York",
+    "New York, New York, United States"
+   ],
+   "remote": null,
+   "url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "apply_url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
+   "body": "About Cubist: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. About our Team: KEPL is a fast-growing team at Cubist Systematic Strategies. We are specialized in medium-frequency statistical arbitrage strategies with high Sharpe. The team is made up of people from top universities and top tier trading and tech firms, including: D.E. Shaw, Two Sigma, Citadel, Meta, Google, etc. We have an open and collaborative culture, and we value rigorous research and innovative technologies. Please send CVs to kepl-talent@cubistsystematic.com with \u201c2026 KEPL QD Application\u201d in the subject line. Role: We are looking for a quantitative software developer to join our team and contribute to multiple initiatives that aim to expand our business. The candidate should be passionate about financial market, data and technology. In this team, the candidate will gain full-stack exposure and build expertise in multiple aspects of quantitative trading. Responsibilities: Improve data ETL pipeline and build tools to analyze new data efficiently. Build technologies to bolster research & trading efficiency. Expand to new markets and asset classes. Manage day-to-day operations in a fast-paced environment. Requirements Master/PhD degree in math, computer science, engineering, or other related fields. 1-3 years of professional experience in software development or data science/analytics. Strong combination of quantitative skills and programming skills. Proficiency in Python; knowledge of common data analytics tools (e.g., SQL, pandas) is a plus. Familiarity with the Linux environment. Excellent written and verbal communication skills. Willing to work in a fast-paced start-up environment. Commitment to the highest ethical standards.",
+   "posted": "2025-01-22T22:03:37+00:00",
+   "department": "Quant Management",
+   "salary_min": null,
+   "salary_max": null,
+   "place": "NYC",
+   "score": 13,
+   "band": "look",
+   "core": [
+    "anomaly detection",
+    "pipelines",
+    "python",
+    "sql"
+   ],
+   "stretch": [
+    "portfolio math",
+    "alpha research"
+   ],
+   "core_pts": 7,
+   "stretch_pts": 4,
+   "years_required": 1,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Point72",
+   "sector": "investing",
+   "ids": [
+    "gh:point72:7825863002",
+    "gh:point72:8032153002"
+   ],
+   "first_seen": "2025-01-22T22:03:37+00:00",
    "is_new": false,
    "team": "quantitative research"
   },
@@ -27840,48 +27839,6 @@
     "gh:point72:7297643002"
    ],
    "first_seen": "2026-12-29T16:06:02+00:00",
-   "is_new": false,
-   "team": "quantitative research"
-  },
-  {
-   "id": "gh:point72:8032153002",
-   "title": "Quantitative Software Developer",
-   "locations": [
-    "New York",
-    "New York, New York, United States"
-   ],
-   "remote": null,
-   "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "apply_url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "body": "ABOUT CUBIST: Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources. RESPONSIBILITIES: Building components for both live trading and simulation Refining and increasing automation and robustness of the research infrastructure including alpha estimation, risk modeling, and backtesting components Building tools for signal blending, simulation, portfolio construction, the research framework, and dashboards Maintaining and updating the platform, ensuring its stability, robustness, and security Developing robust data checking and storage procedures Troubleshooting and resolving any systems related issues and handle the release of code fixes and enhancements REQUIREMENTS: Bachelor\u2019s degree or higher in computer science or other STEM discipline Advanced proficiency in Python and its ecosystem (numpy, pandas, polars, scikit-learn), with an understanding of Python and library internals Experience contributing to core Python numerical libraries is a huge plus (numpy, tensorflow, torch, jax) Proficiency with Linux Hands-on experience with software architecture and engineering best practices (testing, CI/CD, monitoring, profiling, version control) Strong quantitative and analytical skills; command of linear algebra, statistics, and machine learning would be helpful Proficiency with C/C++ is a plus Experience with designing and implementing trading systems is a plus Commitment to the highest ethical standards",
-   "posted": "2025-01-22T22:03:37+00:00",
-   "department": "Quant Management",
-   "salary_min": null,
-   "salary_max": null,
-   "place": "NYC",
-   "score": 12,
-   "band": "look",
-   "core": [
-    "risk",
-    "anomaly detection",
-    "python"
-   ],
-   "stretch": [
-    "portfolio math",
-    "alpha research"
-   ],
-   "core_pts": 6,
-   "stretch_pts": 4,
-   "years_required": null,
-   "reach": false,
-   "salary_flag": false,
-   "company": "Point72",
-   "sector": "investing",
-   "ids": [
-    "gh:point72:8032153002",
-    "gh:point72:7825863002"
-   ],
-   "first_seen": "2025-01-22T22:03:37+00:00",
    "is_new": false,
    "team": "quantitative research"
   },
