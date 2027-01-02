@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T19:52:05+00:00",
+ "generated_at": "2027-01-02T01:59:03+00:00",
  "boards": 234,
  "boards_ok": 215,
- "postings_scanned": 20674,
- "new_this_run": 0,
- "last_new_at": "2026-12-31T01:43:34+00:00",
- "posted_7d": 326,
+ "postings_scanned": 20672,
+ "new_this_run": 1,
+ "last_new_at": "2027-01-02T01:59:03+00:00",
+ "posted_7d": 323,
  "matched_7d": 7,
  "errors": [
   {
@@ -1556,7 +1556,7 @@
    "sector": "startup",
    "ats": "greenhouse",
    "board_url": "https://job-boards.greenhouse.io/fivetran",
-   "matches": 1,
+   "matches": 2,
    "keys": [
     "fivetran"
    ]
@@ -10759,9 +10759,9 @@
    "id": "gh:block:5434325008",
    "title": "Senior Analytics Engineer, AI & DX Analytics",
    "locations": [
-    "New York, NY, United States of America",
+    "Bay Area, CA, United States of America",
     "US - NH - Remote",
-    "Bay Area, CA, United States of America"
+    "New York, NY, United States of America"
    ],
    "remote": null,
    "url": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
@@ -10795,8 +10795,8 @@
    "company": "Block",
    "sector": "fintech",
    "ids": [
-    "gh:block:5434325008",
-    "gh:block:5424561008"
+    "gh:block:5424561008",
+    "gh:block:5434325008"
    ],
    "first_seen": "2026-09-17T16:08:50+00:00",
    "is_new": false,
@@ -19299,6 +19299,47 @@
    "team": "machine learning"
   },
   {
+   "id": "gh:fivetran:8204090003",
+   "title": "People Systems Engineer, AI Transformation",
+   "locations": [
+    "Oakland, California, United States",
+    "Oakland, California, United States, AMER"
+   ],
+   "remote": null,
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8204090003",
+   "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8204090003",
+   "body": "From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We\u2019re proud that more organizations continue to leverage our technology every day to become truly data-driven. About the Role We're looking for a Senior People Systems Engineer to help shape how AI transforms our People Systems and employee experiences. You'll bring working knowledge of the Workday and Greenhouse ecosystems and a record of turning AI and automation opportunities into secure, useful production workflows. You'll work across People, Engineering, Security, and business teams to build the integrations, automations, and agentic workflows that connect our People platforms. This role is scoped at the feature level: you'll independently design and deliver team-level features, contribute to architecture discussions, and develop subsystems with guidance from senior technical leaders. You'll also help establish patterns for safe and reliable AI use and move teams from experimentation to measurable results. What You'll Do Design, build, and operationalize agentic workflows and custom applications connecting systems and processes across Workday, Greenhouse, Pigment and others. Independently write designs for team-level feature requests, seek feedback early, and incorporate it. Participate in design reviews, identify design deficiencies, and propose solutions that weigh the tradeoffs. Contribute to architecture discussions for integrations and solutions, and develop subsystems with supervision from senior technical leads. Partner with People teams to identify high-value use cases and turn them into scoped, measurable delivery plans. Independently structure project plans and execute on them; write technical specs and document common components. Apply and contribute to reusable patterns for agent permissions, human review, auditability, privacy, testing, and production monitoring. Produce configuration and code that serves as an example for teammates; coach peers and help ensure accepted technical practices are followed. Manage dev infrastructure and environments on cloud and automation platforms. Track emerging Workday, Greenhouse, and AI capabilities and share recommendations on where to adopt, extend, or integrate them. Monitor workflow quality, reliability, and adoption, and report on business impact. Communicate technical options, risks, and tradeoffs clearly to stakeholders and cross-functional teams. Skills We're Looking For Solid technical experience with Workday and ATS platforms, including integrations and the systems' roles across the employee lifecycle. Experience building and delivering AI or agentic workflows, or comparable automations, that address real business needs. Strong integration and automation experience, including APIs, web services, middleware, or custom applications. Experience working with cloud platforms and managing dev infrastructure. Ability to independently write designs and technical specs for team-level features, and to actively seek and apply feedback. Experience handling sensitive employee or recruiting data in a secure, reliable way. Good judgment in evaluating AI solutions, including quality, failure modes, human oversight, and operational support needs. Clear written and verbal communication, strong documentation habits, and a collabora",
+   "posted": "2026-11-18T22:05:56+00:00",
+   "department": "Systems Engineering Department",
+   "salary_min": 176430,
+   "salary_max": 220537,
+   "place": "US",
+   "score": 15,
+   "band": "stretch",
+   "core": [
+    "LLM work",
+    "agents",
+    "stakeholders"
+   ],
+   "stretch": [
+    "experimentation",
+    "model quality"
+   ],
+   "core_pts": 9,
+   "stretch_pts": 6,
+   "years_required": null,
+   "reach": false,
+   "salary_flag": false,
+   "company": "Fivetran",
+   "sector": "startup",
+   "ids": [
+    "gh:fivetran:8204090003"
+   ],
+   "first_seen": "2027-01-02T01:59:03+00:00",
+   "is_new": true,
+   "team": "machine learning"
+  },
+  {
    "id": "gh:gemini:8122744",
    "title": "Associate, Fraud Operations (Contractor)",
    "locations": [
@@ -23341,20 +23382,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5209006007",
+   "id": "gh:andurilindustries:5322215007",
    "title": "Machine Learning Tracking Engineer",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
    "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualifications Ty",
    "posted": "2026-12-09T22:14:30+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 191000,
-   "salary_max": 254000,
+   "salary_min": 165000,
+   "salary_max": 219000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23377,8 +23418,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5209006007",
-    "gh:andurilindustries:5322215007"
+    "gh:andurilindustries:5322215007",
+    "gh:andurilindustries:5209006007"
    ],
    "first_seen": "2026-12-09T22:14:30+00:00",
    "is_new": false,
@@ -23474,20 +23515,20 @@
    "team": "data science"
   },
   {
-   "id": "gh:andurilindustries:5322230007",
+   "id": "gh:andurilindustries:5322234007",
    "title": "Senior Machine Learning Tracking Engineer",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Broomfield, Colorado, United States"
+    "Broomfield, Colorado, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": null,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
-   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
-   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Preferred Qualificat",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
+   "body": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team At Anduril, our Battlespace Awareness Command and Control Software team specializes in solving complex, real-world problems through cutting-edge algorithms and intelligent software integrations. Operating in small, innovative teams, we push the boundaries of what's possible to deliver advanced technologies with mission-critical applications. Our commitment doesn't end with academic research or proof-of-concept experiments; we measure our success by the real-world impact of our deployed solutions. Our work involves cutting-edge algorithms and high-performance software for multi-target tracking, data fusion, battle management, autonomous robotic control, and mission planning. We are currently seeking talented technologists to join our mission and redefine the future of defense technology. About the Job We are looking to hire a Senior Software Engineer- Infrastructure to join our growing Battlespace Awareness team. In this role, you'll provide software engineering and development support for several of the team's core tools, and for candidates with an ML background, help stand up new ML infrastructure that improves how the team optimizes system parameters and detects performance regressions in CI. Required Qualifications Professional experience in one or more of Python, Rust, C++, or C, with a clear track record of using these languages professionally Solid software engineering fundamentals, including object-oriented programming, functional programming, and REST API design Experience building low-latency or real-time software Experience with software testing, including Robot Framework testing and integration test development Comfortable using AI coding assistants (Claude or Codex) as part of your day-to-day workflow Experience with GitHub and CI/CD pipelines Machine learning background particularly in: Hyperparameter optimization Anomaly detection Explainable ML (e.g., Bayesian ML) Must be authorized to work in the United States Eligible to obtain and maintain an active U.S. Secret security clearance Pref",
    "posted": "2026-12-09T22:29:46+00:00",
    "department": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "salary_min": 220000,
-   "salary_max": 292000,
+   "salary_min": 190000,
+   "salary_max": 252000,
    "place": "US",
    "score": 13,
    "band": "look",
@@ -23510,8 +23551,8 @@
    "company": "Anduril",
    "sector": "tech",
    "ids": [
-    "gh:andurilindustries:5322230007",
-    "gh:andurilindustries:5322234007"
+    "gh:andurilindustries:5322234007",
+    "gh:andurilindustries:5322230007"
    ],
    "first_seen": "2026-12-09T22:29:46+00:00",
    "is_new": false,
